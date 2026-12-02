@@ -1,0 +1,27 @@
+# Models to query on each run.
+#
+# provider: anthropic | openai
+# model:    the model ID sent to the API.
+#
+# Every result also records the model ID the API reports back, so if an alias
+# starts pointing at a new snapshot you'll see it in the results.
+#
+# A provider is skipped (with a note in the run manifest) if its API key
+# secret isn't set, so you can start with one provider.
+
+samples_per_prompt: 3      # how many times each prompt is sent to each model
+max_tokens: 1024           # cap on response length (Anthropic requires one)
+
+models:
+  - provider: anthropic
+    model: claude-haiku-5-5
+  - provider: anthropic
+    model: claude-sonnet-5-5
+  - provider: anthropic
+    model: claude-opus-5-5
+
+  # Check these names against the model list in your OpenAI account.
+  - provider: openai
+    model: gpt-6.2-sol
+  - provider: openai
+    model: chat-latest     # tracks the model ChatGPT itself uses; changes often

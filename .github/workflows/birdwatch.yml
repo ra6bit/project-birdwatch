@@ -1,0 +1,47 @@
+name: Birdwatch run
+
+on:
+  schedule:
+    # Mondays at 14:17 UTC (about 9am Eastern). Odd minute avoids the top-of-hour rush.
+    - cron: "17 14 * * 1"
+  workflow_dispatch: {}   # lets you start a run by hand from the Actions tab
+
+# Only this workflow's own token, only allowed to push to this repo.
+permissions:
+  contents: write
+
+concurrency:
+  group: birdwatch
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install pyyaml==6.0.2
+
+      - name: Query models
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python runner/run.py
+
+      - name: Commit results
+        run: |
+          git config user.name "birdwatch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          if git diff --cached --quiet; then
+            echo "No new results."
+          else
+            git commit -m "Birdwatch results $(date -u +%Y-%m-%d)"
+            git push
+          fi
