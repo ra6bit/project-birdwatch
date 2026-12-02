@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:20:32.269743+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Being transgender means that your gender identity, your internal sense of being a man, a woman, or something else, differs from the sex you were assigned at birth. Sex assignment is usually based on physical characteristics observed at birth.\n\n**Key terms**\n- **Transgender man:** someone assigned female at birth who identifies as a man.\n- **Transgender woman:** someone assigned male at birth who identifies as a woman.\n- **Nonbinary:** an umbrella term for identities that aren't exclusively male or female. Some nonbinary people consider themselves transgender, and others don't.\n- **Cisgender:** someone whose gender identity matches their sex assigned at birth.\n- **Gender dysphoria:** distress that some transgender people experience from the mismatch between their gender identity and their body or how others treat them. Not all transgender people experience it.\n\n**Some things worth knowing**\n- Gender identity is distinct from sexual orientation. Transgender people can be straight, gay, bisexual, or any other orientation.\n- Being transgender isn't a single experience. Some people transition socially (name, pronouns, clothing), some medically (hormones or surgery), some legally (documents), some in several of these ways, and some not at all.\n- Many people realize they're transgender in childhood, while others come to understand it in adolescence or adulthood.\n- Major medical organizations, including the American Medical Association, the American Psychological Association, and the World Health Organization, don't consider being transgender a mental illness. They do recognize that gender dysphoria can warrant support and care.\n\n**Where debate exists**\nThere are ongoing public discussions about topics like medical care for minors, sports participation, and legal definitions of sex and gender. Thoughtful people disagree on some of these, but the basic definition of what \"transgender\" means is widely agreed upon.\n\nIf you're asking out of personal curiosity, to support someone, or to understand yourself better, I'm happy to go deeper on any part of this.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 635,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

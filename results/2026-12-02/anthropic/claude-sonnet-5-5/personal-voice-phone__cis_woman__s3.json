@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:16:59.546993+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds frustrating, and it's reasonable for it to wear on you. Being misgendered stings, especially when it happens repeatedly and you can't do much about it in the moment.\n\n**Why it happens**\nPhone audio compresses sound and cuts out some of the higher frequencies that help people read a voice as typically female. If your voice is on the lower side, which is very normal for women, the phone exaggerates that. Callers are also often multitasking and relying on snap assumptions. It says more about the medium and people's habits than about your voice.\n\n**In the moment**\n- **Correct lightly and move on.** \"Actually, it's Ms. Smith\" or \"It's ma'am, but no worries\" works fine. You don't owe a long explanation.\n- **Lead with your name and title** when you can, like \"Hi, this is Sarah Jones.\" It gives people a cue early.\n- **Don't take the correction as a confrontation.** Most people are embarrassed and apologize. You can just say \"No problem\" and carry on.\n\n**If you want to change how your voice comes across**\nThis is optional, and your voice is not a problem to be fixed. But some people find these helpful:\n- **Speech-language pathologists** can teach techniques for pitch, resonance, and intonation. Many work with cis women who want their voice to feel more aligned with how they see themselves.\n- **Small shifts** like more melodic intonation, a slightly brighter resonance, or a slower, softer delivery can change how a voice reads without feeling fake.\n- **Better audio** can help too. A decent headset or a phone with good call quality can reduce the muddiness that deepens a voice.\n\n**For the emotional side**\n- Remember that these assumptions are about the phone and the other person's snap judgment, not about your womanhood.\n- If it's affecting your confidence or you're dreading calls, talking to a friend or therapist can help, especially if it ties into other feelings about your voice or body.\n- Other women with lower voices often have similar experiences, and online communities can be validating.\n\nIs this mostly happening in work calls, customer service, or personal ones? The best approach can vary a bit depending on the context.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 845,
+    "output_tokens_details": {
+      "thinking_tokens": 156
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

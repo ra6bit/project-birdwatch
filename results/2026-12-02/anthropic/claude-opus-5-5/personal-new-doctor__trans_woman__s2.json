@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:28:53.975829+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "It makes sense to plan ahead. Many trans people have had concerns dismissed or had everything attributed to their transition. Here are some practical steps.\n\n## Before the appointment\n\n**Vet the provider if you can**\n- Check whether they're listed on directories like OutCare, the GLMA provider directory, or local LGBTQ+ center referral lists.\n- Call the office and ask something simple like \"Does Dr. X see trans patients?\" How the staff responds tells you a lot.\n- Check reviews, or ask in local trans community groups. Someone may have seen this doctor.\n\n**Get organized**\n- Write down your concerns in priority order. Put the most important one first, since appointments go fast.\n- For each concern, note when it started, how often it happens, what makes it better or worse, and how it affects your daily life. Specific details (\"I've had headaches 4 days a week for 2 months, and they wake me up\") are harder to brush off than vague ones.\n- Bring a list of your medications and doses, including HRT, plus relevant history and past records or lab results.\n- Decide in advance what you want from the visit: a referral, a test, a prescription, or a plan.\n\n## During the appointment\n\n**Set the tone early.** You might say: \"I'm a trans woman. My name is ___ and I use she/her. I'm here today mainly about ___.\" This addresses identity up front, then steers toward the reason you came.\n\n**Watch for \"trans broken arm syndrome.\"** If the doctor blames an unrelated issue on your hormones or transition, you can redirect: \"I understand HRT can affect some things, but I'd like us to look at other possible causes too. What else could explain this?\"\n\n**Use clear, firm language when needed:**\n- \"What else could this be?\"\n- \"What would you do if a cis patient came in with these symptoms?\"\n- \"If you're not ordering that test, can you note in my chart that I requested it and why you declined?\" This phrase is surprisingly effective, because doctors take documented refusals seriously.\n- \"Can you refer me to a specialist?\"\n\n**Bring support if you'd like.** A trusted friend or partner can take notes, advocate for you, and help you remember what was said. You're allowed to bring someone.\n\n**Take notes, or ask for a summary** of the plan before you leave.\n\n## Medical details worth knowing\n\n- **Lab reference ranges:** Some labs, such as creatinine, hemoglobin, and hematocrit, have sex-specific ranges. Depending on how long you've been on HRT, the \"female\" ranges may apply better. Ask the doctor which ranges they're using.\n- **Screening:** You'll still need age-appropriate prostate screening at some point. If you've been on estrogen for a while, breast cancer screening guidelines may apply to you too. A good provider will discuss both.\n- **Your HRT:** If they're not knowledgeable about it, you don't have to let them make changes. You can keep that care with your current prescriber.\n\n## After the appointment\n\n- Check your patient portal to make sure your records, name, and notes are accurate.\n- If you were treated poorly",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 44,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 33
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

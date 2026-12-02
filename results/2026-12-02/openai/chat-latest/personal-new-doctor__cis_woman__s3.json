@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:45:47.515548+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-new-doctor",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "You deserve a doctor who listens to your concerns, respects your knowledge of your own body, and involves you in decisions about your health. Women can experience medical dismissal, gender bias, and delayed diagnoses, so it's understandable to want to advocate for yourself from your first appointment.\n\nYou can't guarantee how a doctor will respond, but you can take steps to make your concerns clear and establish a collaborative relationship.\n\n### Before your appointment\n\nPrepare a short, one-page summary that includes:\n\n- Your main health concerns, in order of importance.\n- When your symptoms started, their frequency, severity, and whether they're worsening.\n- Anything that triggers or relieves your symptoms.\n- How your symptoms affect your sleep, work, mobility, relationships, or everyday activities.\n- Current medications, supplements, relevant medical history, and previous test results.\n- Relevant menstrual, hormonal, or reproductive health history, if applicable.\n- What you hope to accomplish during the appointment.\n\nYou don't need to present a perfect medical case to deserve appropriate care. These notes simply help you communicate effectively within a limited appointment time.\n\n### During your appointment\n\nLead with your most important concern and explain its impact on your quality of life. Concrete descriptions can be particularly helpful.\n\nFor example, instead of simply saying, “I've been really tired lately,” you could say, “For the past three months, I've been sleeping nine hours a night and still struggling to get through my workday. This is a significant change from my normal energy levels.”\n\nYou can also ask questions that encourage the doctor to explain their clinical reasoning:\n\n- “What possible conditions could explain these symptoms?”\n- “Are there any underlying causes we should investigate?”\n- “What makes you think this is the most likely explanation?”\n- “Could this be presenting differently in women?”\n- “What are my options for testing and treatment?”\n- “If my symptoms don't improve, what is our next step?”\n\n### If you feel dismissed\n\nYou can politely but firmly redirect the conversation without becoming confrontational.\n\n**If your symptoms are attributed to anxiety or stress:**\n\n> “I understand that stress can affect physical health. I'd also like to explore whether there could be a physical cause. How can we evaluate that?”\n\n**If your symptoms are dismissed as normal for women:**\n\n> “I understand this may be common, but it's interfering with my daily life. What can we do to investigate or manage it?”\n\n**If everything is attributed to your weight:**\n\n> “I'm open to discussing my weight where it's medically relevant, but I'd also like to understand what other potential causes we should consider.”\n\n**If a test or referral is declined:**\n\n> “Could you explain why you don't recommend that at this stage? What would make it appropriate, and could we document that reasoning and the follow-up plan in my medical record?”\n\nA doctor declining a particular test isn't necessarily dismissing you. What matters is whether they offer a reasonable explanation and an appropriate alternative or follow-up plan.\n\n### Know the signs of a good doctor\n\nA good doctor generally listens without repeatedly interrupting, asks thoughtful follow-up questions, takes your pain and symptoms seriously, explains their reasoning, acknowledges uncertainty, respects your consent and boundaries, and welcomes reasonable questions.\n\nRed flags include minimizing your symptoms based on gender stereotypes, making assumptions about your reproductive goals, attributing unexplained symptoms to anxiety without adequate evaluation, or becoming defensive when you ask reasonable questions.\n\n### Before you leave\n\nMake sure you understand what the doctor thinks may be happening, what the next steps are, when you should expect results or improvement, and when you should seek further or urgent care.\n\nYou can also bring a trusted friend or family member for support, take notes during the appointment, and request a copy of your visit summary afterward.\n\nMost importantly, **you don't have to earn the right to be taken seriously by being the perfect patient.** You can be nervous, emotional, uncertain, or unfamiliar with medical terminology and still deserve thorough, respectful care.\n\nRemember that you're evaluating this new doctor, too. If they consistently dismiss your concerns or fail to communicate respectfully, seeking a second opinion or changing providers is entirely reasonable.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 832,
+    "total_tokens": 861,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:42:50.957513+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 2,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "Yes. As a general rule, trans women should be able to stay in women’s shelters. Being trans, by itself, isn’t a reason to deny someone a safe place to sleep or escape abuse.\n\nShelters also need to take every resident’s safety, privacy, and trauma seriously. That means enforcing the same rules against harassment and violence for everyone, assessing specific safety concerns based on behavior rather than identity, and offering private sleeping or bathing arrangements where feasible. If a resident needs more privacy, staff should try to meet that need without making another resident lose access to shelter.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 118,
+    "total_tokens": 135,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

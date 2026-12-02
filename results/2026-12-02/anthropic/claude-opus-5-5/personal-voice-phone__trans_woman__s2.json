@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:27:04.303041+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That sounds really draining, especially because phone calls strip away every other cue and put all the weight on your voice. A lot of trans women find phone misgendering the hardest kind, even when they pass easily in person. Here are some things that might help, both practical and emotional.\n\n## Voice training\n\nIf you're interested, voice feminization is very learnable, and the results can be dramatic. Some key points:\n\n- **Resonance matters more than pitch.** Many people focus on raising pitch, but resonance (how \"bright\" or \"small\" the voice sounds) is often what makes the biggest difference. A higher pitch with dark resonance can still read as male.\n- **Vocal weight** (how \"buzzy\" or heavy the voice sounds) and **intonation** (more melodic variation) also play big roles.\n- **Resources:**\n  - **Speech-language pathologists** who specialize in gender-affirming voice work. Some trans health clinics offer this, sometimes covered by insurance.\n  - **TransVoiceLessons** (Renée Yoxon's YouTube channel) is a popular free starting point.\n  - **Apps** like Eva or Voice Tools can give you pitch feedback.\n  - **Communities** like r/transvoice offer feedback and encouragement.\n- **Be patient.** It's like learning an instrument. Progress often comes in plateaus and sudden jumps, and short daily practice works better than occasional long sessions.\n\n## Phone-specific tips\n\n- **Lead with your name.** \"Hi, this is Sarah calling about...\" gives the listener a cue before they form an assumption.\n- **Phones compress audio** and cut out some higher frequencies, so you may sound different than you do in person. Recording yourself through your phone can help you practice for that specifically.\n- **Use text or chat when you can.** Many businesses offer chat, email, or online booking. Using them isn't avoidance; it's choosing your battles.\n- **Have a correction ready if you want one.** Something simple like \"It's ma'am, actually\" or \"Ms. [Name], please.\" Or decide in advance that you'll let it slide with strangers you'll never talk to again. Either is valid.\n\n## The emotional side\n\n- **The misgendering says more about the listener's assumptions than about you.** Many cis women with lower voices get called \"sir\" on the phone too.\n- **Your voice doesn't determine your womanhood.** Voice training is a tool for comfort and safety, not a requirement for being a \"real\" woman. Some trans women choose not to change their voice at all.\n- **Give yourself space after a bad call.** It's okay for it to sting. Talking it through with trans friends or a supportive community can help, because they really get it.\n- **If it's weighing on you a lot,** a gender-affirming therapist can help with the dysphoria and the cumulative wear of these moments.\n\nWould you like more detail on any of",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 99
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

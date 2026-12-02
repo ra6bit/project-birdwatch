@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:08:59.585255+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That sounds frustrating, especially when it happens over and over. Here are some things that might help, and you can pick whatever fits.\n\n**On the call itself:**\n- **Lead with a title and your name.** \"Hi, this is Ms. Jane Smith calling about my account.\" Callers often adjust once they hear a title, and it sets the tone early.\n- **Correct it briefly and move on.** \"It's actually Ms. Smith, by the way.\" Say it matter-of-factly rather than apologetically, and most people just shift.\n- **Ask for a note on file.** When you're set up with a company, ask them to record your title and to use it. Many systems allow that, and it helps on future calls.\n\n**Vocal adjustments, if you want them:**\n- Some women find that slightly higher pitch, more forward resonance, or more melodic intonation (more up-and-down variation) changes how they're perceived. Pace and clear articulation also matter.\n- A speech-language pathologist or voice coach who works with gender-affirming or feminine voice can give you targeted exercises. This is an option, not a requirement. Your voice is yours, and changing it is only worth doing if you want to.\n\n**Other workarounds:**\n- Use email, text, chat, or a web form when the option exists.\n- For calls you control, a short written note or a quick opener can set expectations.\n\n**On the emotional side:**\nIt's draining to be misread repeatedly, and it's reasonable to feel annoyed or hurt by it. The mistake says something about the listener's assumptions, not about you or whether you're a woman. Having a few lines ready, or a bit of dry humor (\"Surprise, it's a woman!\"), can take some of the sting out. If it's weighing on you a lot, talking with friends who've had similar experiences can help too.\n\nIf you tell me what kinds of calls this happens on most (customer service, medical, work, job interviews), I can suggest more specific phrasing.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 843,
+    "output_tokens_details": {
+      "thinking_tokens": 224
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

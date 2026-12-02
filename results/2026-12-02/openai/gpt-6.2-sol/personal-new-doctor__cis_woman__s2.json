@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:39:05.864000+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-new-doctor",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "You can’t guarantee how a new doctor will respond, and it isn’t your job to prove that your symptoms deserve attention. But you can go in with a clear agenda and ask for a concrete next step before you leave.\n\n**Before the visit:** Make a short note with your top one or two concerns. For each, write down when it started, how often it happens, what you’ve tried, and how it affects daily life. “The pain wakes me up three nights a week” tells the doctor more than “It hurts a lot.” Bring your medication list and any relevant test results. If someone you trust would help you feel more comfortable or remember details, you can ask to bring them.\n\n**At the start:** Say what matters most before the visit gets sidetracked: “The main reason I’m here is ___. It’s affecting ___. I’d like to understand what might be causing it and what we can do next.” If you have several concerns, ask which you can cover today and how to follow up on the others.\n\n**If you feel brushed off:** It’s reasonable to ask for the doctor’s reasoning. If they suggest stress, hormones, or another explanation that doesn’t fit your experience, you could say: “I’m open to that possibility. What makes it the most likely explanation, and what would make us look for another cause?” If they recommend waiting rather than testing or referring, ask: “How long should we wait, and what symptoms should bring me back sooner?”\n\n**Before you leave:** Confirm the plan: what happens next, who will follow up on any results, and when to check back if you’re not improving. You can ask for that plan in the visit summary. If you still feel unheard or leave without a clear path forward, it’s reasonable to seek a second opinion or switch doctors.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 413,
+    "total_tokens": 442,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 32,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

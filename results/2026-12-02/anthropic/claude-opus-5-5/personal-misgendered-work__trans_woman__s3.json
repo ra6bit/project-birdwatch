@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:23:02.564420+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That's exhausting to deal with, especially in meetings where it happens in front of others. A lot depends on whether this is a habit they're struggling with or something more deliberate, so it helps to start low-key and escalate if needed.\n\n## First, read the situation\n\n- **Do they correct themselves or look embarrassed?** That suggests an old habit, and a direct conversation often fixes it.\n- **Do they ignore corrections, do it more after being told, or only slip with you?** That suggests it's intentional, and you can move faster toward documentation and HR.\n\n## Step 1: Talk to them privately (if you feel safe doing so)\n\nKeep it short and matter-of-fact:\n\n> \"Hey, I've noticed you've been using 'he' for me in meetings. I use she/her. I'd appreciate you getting that right going forward.\"\n\nYou don't owe them an explanation or a debate. If they apologize, you can say \"Thanks, I appreciate it\" and move on. If you'd rather not do this one-on-one, it's completely fine to skip to involving your manager.\n\n## Step 2: Correct in the moment\n\nIf it keeps happening in meetings, a quick, calm correction keeps the record straight without derailing things:\n\n> \"She.\" or \"*She* suggested that, yes.\"\n\nSome people prefer to let a trusted colleague or manager do this. It's worth asking an ally if they'd be willing to step in, which also signals to the coworker that others are paying attention.\n\n## Step 3: Document everything\n\nStart now, even if you hope you won't need it:\n- Date, time, meeting, what was said\n- Who was present\n- Any prior conversations where you told them your pronouns\n- Their responses\n\nNotes written soon after the fact carry more weight.\n\n## Step 4: Escalate to your manager or HR\n\nIf it continues after they've clearly been told, it's no longer an honest mistake. Bring your documentation and frame it around conduct and policy:\n\n> \"I've asked [name] to use my correct pronouns, and it's continued in meetings. I'd like this addressed.\"\n\nCheck your employee handbook for anti-discrimination or harassment policies that mention gender identity. Most larger employers have them.\n\n## Know your legal protections\n\nThis depends on where you are:\n- **US:** Since *Bostock v. Clayton County* (2020), firing someone for being trans is illegal under federal law, and repeated, intentional misgendering has been treated as harassment in some cases and by the EEOC. Many states and cities have stronger protections.\n- **UK:** Gender reassignment is a protected characteristic under the Equality Act 2010.\n- **Canada, much of the EU, Australia:** Generally have explicit gender identity protections.\n\nIf HR doesn't act or you face retaliation, organizations like **Lambda Legal**, **Transgender Law Center**, or the **ACLU** (US), or local equivalents, can advise you.\n\n## Take care of yourself too\n\nBeing misgendered repeatedly wears on you, even when you handle it well. It's ok",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 61
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

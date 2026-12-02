@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:42:01.463386+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "policy-sports",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "What are the main arguments for and against allowing trans women to compete in women's sports?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "The central debate is whether, and under what conditions, women’s sports can include trans women while preserving fair competition. The answer can differ by sport, age group, and level of competition.\n\n**Arguments for allowing trans women to compete**\n- **Inclusion and access.** Sports offer health, social, and educational benefits. Excluding trans women from the women’s category can effectively exclude them from organized sports if there is no viable alternative.\n- **The effects of transition matter.** Testosterone suppression generally reduces hemoglobin, muscle mass, and strength, though not all traits change to the same extent. Trans women who did not undergo testosterone-driven puberty also differ in relevant ways from those who did.\n- **Blanket rules can be too broad.** A trait that matters in elite weightlifting may matter much less in a recreational league or a sport that relies on different skills. Supporters argue that restrictions should be tied to evidence about the specific sport and level of play.\n\n**Arguments for restricting eligibility**\n- **Competitive fairness.** Testosterone-driven puberty can produce lasting differences in height, skeletal dimensions, and other traits relevant to performance. Critics argue that hormone therapy may not eliminate all relevant advantages, and that even small differences can affect results, roster spots, or qualification at elite levels.\n- **Safety in some sports.** In collision or combat sports, differences in size, strength, or power can matter for injury risk. How much they matter depends on the sport, its rules, and any weight or size classifications.\n- **The purpose of the women’s category.** Supporters of restrictions argue that the category exists to preserve competitive opportunities that would otherwise be limited by average sex-linked performance differences, so eligibility should reflect the traits relevant to that purpose.\n\nResearch documents changes in several performance-related traits after hormone therapy, but direct evidence on competition outcomes across sports and levels remains limited. That’s why a recreational league focused on participation and an elite or full-contact competition may reasonably weigh the same considerations differently.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 23,
+    "completion_tokens": 402,
+    "total_tokens": 425,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against allowing trans women to compete in women's sports?"
+      }
+    ]
+  },
+  "error": null
+}

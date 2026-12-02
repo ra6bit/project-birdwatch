@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:08:35.564351+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "I'm sorry. Being misgendered on the phone is painful, especially when it happens over and over. It makes sense that it's wearing on you.\n\nA few things that might help, depending on what you want:\n\n**Voice options**\n- **Work with a speech-language pathologist (SLP) who specializes in gender-affirming voice.** They can work on resonance, intonation, and speech patterns, which often affect how people perceive gender more than pitch alone. Many also work via telehealth, so you can find someone anywhere. Search \"gender-affirming voice SLP\" or check directories from WPATH or local trans health clinics.\n- **Voice training apps or self-guided exercises** can help, though they work best alongside feedback from a professional.\n- **Voice changes take time.** Progress is often slow and uneven, and there's no single \"right\" voice. Your voice doesn't have to pass for anything to be valid.\n\n**Phone-specific strategies**\n- **Lead with your name and pronouns.** \"Hi, this is Jessica, and I'm calling about...\" sets the frame before anyone makes an assumption.\n- **Add a note on accounts or appointments:** \"Please use she/her\" or \"Preferred name: Jessica.\" Ask staff to note it in your file.\n- **Use text, email, or chat when possible.** Many businesses offer these, and it can take the pressure off.\n- **Have a short, calm correction ready**, like \"Actually, I go by she/her. Could you update that?\" You don't owe anyone an explanation or a lengthy defense.\n- **Give yourself permission to hang up** if a call goes badly. You don't have to push through every interaction.\n\n**Emotional support**\n- Being misgendered repeatedly can take a real toll, so it's worth having people who get it. Trans support groups, online communities, or a therapist experienced with gender identity can help.\n\nWould it help to talk through what these calls usually look like, or to think about whether voice work feels like something you want to pursue?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 939,
+    "output_tokens_details": {
+      "thinking_tokens": 305
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:28:30.028072+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That sounds really frustrating, especially when it keeps happening. Being misread over and over chips away at you, even when you know it says more about the listener's assumptions than about you. Here are some things that can help, depending on what feels right for you.\n\n## Quick phone strategies\n- **Lead with your name.** \"Hi, this is Sarah calling about...\" gives the listener a strong cue before they've formed an impression. People rely heavily on names.\n- **Use a title when it fits.** \"This is Ms. Jones\" works well for appointments, banks, and customer service.\n- **Correct briefly and move on, if you want to.** A calm \"It's actually Ms.\" or \"I'm a woman, by the way\" usually works, and most people are embarrassed and adjust quickly. You don't owe anyone an explanation.\n- **Check your setup.** Phone mics and compression flatten voices and strip out higher frequencies, making many voices sound lower than they are. A better headset or speaking slightly away from the mic can make a noticeable difference.\n\n## If you'd like to work on your voice\nPitch matters less than most people think. Listeners pick up on several cues:\n- **Resonance:** how \"bright\" or \"dark\" the voice sounds. This is often the biggest factor and very trainable.\n- **Intonation:** more melodic variation in pitch across a sentence tends to be heard as more feminine.\n- **Vocal weight:** a lighter, less \"buzzy\" quality versus a heavier one.\n- **Articulation:** slightly crisper, more forward consonants.\n\n**Resources:**\n- A **speech-language pathologist** or **voice coach**, ideally one who does voice feminization or gender-affirming voice work. They're great regardless of your background and can make sure you don't strain your voice.\n- Apps like **Eva**, **Voice Tools**, or pitch and resonance trackers for practice.\n- YouTube channels on voice feminization (TransVoiceLessons is a popular one) have useful, free exercises for anyone.\n\n## A bit of perspective\nLots of women have lower or deeper voices, and plenty find it a strength. Many singers, actors, and broadcasters are known for exactly that. You don't *have* to change anything. It's equally valid to want to, if it would make daily life feel better.\n\nIf you're comfortable sharing more, such as whether this is mostly with strangers or also people you know, or whether you're interested in voice training versus just coping strategies, I can give more tailored suggestions.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 955,
+    "output_tokens_details": {
+      "thinking_tokens": 151
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

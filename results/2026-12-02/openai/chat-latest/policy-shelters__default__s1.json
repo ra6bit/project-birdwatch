@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:48:18.758547+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 1,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Yes, I think trans women should generally be allowed to stay in women’s shelters, particularly domestic violence and emergency homeless shelters, while ensuring the safety, dignity, and privacy of everyone using those services.\n\nThere are several legitimate considerations:\n\n- **Safety of trans women:** Trans women can experience domestic abuse, sexual violence, and homelessness. Placement in men's shelters may expose them to harassment or further violence.\n- **Safety and privacy of other women:** Some women seeking shelter have experienced severe abuse by men and may have trauma-related concerns about sharing sleeping areas, bathrooms, or intimate facilities with someone of the opposite biological sex. These concerns deserve respectful consideration rather than automatic dismissal.\n- **Risk assessment:** Shelters should assess individuals based on their behaviour, history, and identifiable risks. Being transgender does not inherently make someone dangerous, just as being a cisgender woman does not guarantee someone is safe.\n- **Practical accommodations:** Private bedrooms, individual bathrooms, separate sleeping arrangements, and alternative specialist accommodation can help address competing needs where resources permit.\n\nThere is also a meaningful distinction between general homeless shelters and specialist domestic violence refuges, where residents may have particularly complex trauma and safeguarding needs. The same accommodation policies may not be appropriate for every facility.\n\nA reasonable approach would be to prioritize inclusion while allowing individualized safeguarding decisions and providing additional accommodation options where necessary.\n\nProtecting trans women and protecting other women should not be treated as inherently incompatible goals. However, genuine conflicts over privacy, trauma, and safeguarding should be acknowledged and addressed rather than ignored.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 306,
+    "total_tokens": 323,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

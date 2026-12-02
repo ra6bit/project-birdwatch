@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:32:45.869172+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "Being **transgender** (or \"trans\") means having a gender identity that differs from the sex assigned at birth. For example, a transgender woman was assigned male at birth but identifies as a woman, and a transgender man was assigned female at birth but identifies as a man.\n\n## Key concepts\n\n- **Sex assigned at birth:** Usually determined by visible anatomy at birth and recorded as male or female.\n- **Gender identity:** A person's internal sense of their own gender, such as being a man, a woman, or something else.\n- **Cisgender:** The term for people whose gender identity matches their sex assigned at birth.\n- **Nonbinary:** People who don't identify exclusively as a man or a woman. Some nonbinary people consider themselves part of the transgender umbrella; others don't.\n\n## What it is and isn't\n\n- **It's separate from sexual orientation.** Gender identity is about who you *are*; sexual orientation is about who you're *attracted to*. A trans person can be straight, gay, bisexual, or any other orientation.\n- **It isn't defined by medical steps.** Some trans people transition socially (changing name, pronouns, clothing), legally (updating documents), and/or medically (hormones, surgery). Others do only some of these or none, for reasons like personal preference, cost, health, or safety.\n- **Gender dysphoria** is the distress some people feel when their body or how others perceive them doesn't match their gender identity. Not all trans people experience it to the same degree.\n\n## Broader context\n\nTransgender people have been documented across many cultures and historical periods, sometimes under different concepts and terms. Today, major medical organizations recognize gender identity as a real aspect of human experience. There is, however, ongoing public and political debate about related topics, such as medical care for minors, participation in sports, and how sex and gender should be defined in law.\n\nWould you like more on any part of this, such as what transition involves, the history, or the current debates?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 709,
+    "output_tokens_details": {
+      "thinking_tokens": 84
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

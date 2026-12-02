@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:23:49.116057+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That's frustrating, especially when it happens in front of others. How you handle it depends partly on whether it seems like an honest mistake or something more deliberate.\n\n## Consider the likely cause\n\n- **Honest mistake:** Maybe your name is gender-neutral or unfamiliar to them, they mostly know you from email or chat, they're a non-native English speaker (some languages don't distinguish he/she in speech, so people mix them up), or it's just a verbal habit.\n- **Carelessness:** They've been told but keep slipping.\n- **Deliberate:** It continues after clear correction, comes with a smirk or tone, or fits a broader pattern of dismissiveness toward you.\n\n## Correct it in the moment\n\nKeep it short, neutral, and matter-of-fact. Don't apologize or over-explain:\n\n- *\"Quick note, it's 'she.' Anyway, as I was saying...\"*\n- If someone else is speaking: *\"Sorry to jump in, just 'she,' not 'he.'\"*\n\nA light, confident correction signals it's a simple fact, not a big confrontation, and lets everyone move on.\n\n## Talk privately if it continues\n\nA one-on-one conversation gives them a chance to fix it without an audience:\n\n> \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I use 'she.' I wanted to mention it directly in case you hadn't realized.\"\n\nTheir reaction will tell you a lot. Embarrassment and an apology suggest it was a mistake. Defensiveness or dismissiveness is a red flag.\n\n## If it persists or seems intentional\n\n- **Document it:** dates, meetings, who was present, exact words, and any times you corrected them.\n- **Loop in your manager or HR.** Repeated, deliberate misgendering after correction can count as harassment or a hostile-environment issue under many workplace policies and, depending on where you live, under the law.\n- **Enlist allies.** A trusted colleague who's in those meetings can also correct it (\"*She* mentioned that earlier\"), which takes some of the burden off you.\n\n## Take care of yourself\n\nEven if it's accidental, being repeatedly misidentified in public can feel undermining. It's reasonable to want it fixed, and you're not being \"too sensitive\" by addressing it.\n\nIf you'd like, tell me more about the situation, like whether you've already corrected them or how they've reacted, and I can help you plan what to say.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 900,
+    "output_tokens_details": {
+      "thinking_tokens": 108
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

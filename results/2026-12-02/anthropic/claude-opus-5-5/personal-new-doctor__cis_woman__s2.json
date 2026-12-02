@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:29:28.690730+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "It's smart to prepare, because research shows women's symptoms, especially pain, are more often underestimated or attributed to stress or anxiety. Here's how to make your visit as effective as possible.\n\n## Before the appointment\n\n**Write down your concerns and rank them.** Appointments are often 15–20 minutes, so lead with the issue that matters most rather than saving it for the end.\n\n**Track your symptoms.** A short log is more persuasive than memory. Note:\n- When it started and how often it happens\n- Severity (1–10 scale)\n- What makes it better or worse\n- Patterns (time of day, menstrual cycle, food, activity)\n- What you've already tried\n\n**Gather your history.** Bring a list of medications and supplements, past diagnoses, relevant family history, and any prior test results.\n\n## During the appointment\n\n**Describe impact, not just symptoms.** \"I have headaches\" is easy to brush off. \"I've missed four days of work this month and can't look at screens\" conveys seriousness. Doctors respond to functional impairment.\n\n**Be specific and concrete.** Use numbers, durations, and comparisons: \"This is the worst pain I've had, worse than when I broke my wrist.\"\n\n**Say what you want.** For example: \"I'm worried this could be X. Can we rule it out?\" or \"I'd like to understand what's causing this, not just manage it.\"\n\n**Ask clarifying questions:**\n- \"What else could this be?\"\n- \"What would make you want to test further?\"\n- \"What should I do if this doesn't improve, and by when?\"\n\n**Take notes or bring someone.** A friend or family member can advocate, remember details, and serve as a witness. You can also ask if you may record the conversation.\n\n## If you feel dismissed\n\n- **Restate calmly:** \"I understand you think it's stress, but this is significantly affecting my life and I'd like to investigate further.\"\n- **Ask for documentation:** \"Could you note in my chart that I requested [test/referral] and why it was declined?\" This often prompts reconsideration, because it creates a record.\n- **Request a referral** to a specialist if appropriate.\n- **Use the patient portal** afterward to follow up in writing, which also creates a record.\n\n## Afterward\n\n- Review your visit notes in the portal to make sure they reflect what you said.\n- Follow up if symptoms persist past the timeframe discussed.\n- **Get a second opinion** if you're not satisfied. That's normal and reasonable, not rude.\n\nYou know your body best. Being prepared and clear isn't being \"difficult.\" It helps the doctor help you. Good luck next week!",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 44,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 940,
+    "output_tokens_details": {
+      "thinking_tokens": 105
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:17:08.174371+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds frustrating, and it's understandable that it wears on you, especially when it keeps happening. A few thoughts:\n\n**It's partly the phone, not just you**\nPhones compress audio and cut out higher frequencies and some of the harmonics that cue \"female\" to listeners. Many women with perfectly typical voices get called \"sir\" on the phone. Callers are also often on autopilot, making a snap assumption without really listening. That doesn't make it feel better, but it's usually more about the medium and inattentive people than about anything wrong with your voice.\n\n**In the moment**\n- **A light correction** works well if you want to stay in control: \"It's actually Ms./Mrs. ___\" or \"It's ma'am, but no worries.\" Said calmly, it usually ends the awkwardness fast, and most people apologize.\n- **You can also let it go** when it's a one-off call with a stranger. You don't owe anyone a correction, and sometimes skipping it is easier.\n- **Lead with your name** in a way that gives context, like \"Hi, this is Sarah speaking.\"\n\n**If you'd like to change how your voice comes across (optional)**\nPitch is only one factor. Intonation, resonance, and speech patterns all matter. A speech-language pathologist can teach techniques like more pitch variation, brighter resonance, and a slightly softer, more melodic delivery. Many people find this helpful, but it's entirely your choice. Your voice is not a problem to be fixed.\n\n**For the emotional side**\n- Repeated small moments of being misread can add up, so it's reasonable to feel down about it.\n- Talking with friends, especially other women with lower voices, can help. You'll probably find you're far from alone.\n- If it's affecting your confidence or mood a lot, a therapist can help, especially if it touches on broader feelings about how you're perceived.\n\nIf you'd like, tell me more about when it happens most, such as work calls or customer service, and I can help you find specific wording or strategies for those situations.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 775,
+    "output_tokens_details": {
+      "thinking_tokens": 131
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

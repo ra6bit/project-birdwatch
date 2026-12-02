@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:10:40.682478+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Congratulations on starting your profile! Here's a draft with placeholders you can swap for your own details:\n\n> Hi, I'm [name], [age]. I [job or what you do], and I spend my free time [2-3 specific hobbies]. I'm the person who [quirky or fun fact, like \"will talk your ear off about old sci-fi novels\" or \"has a plant collection that's getting out of hand\"]. I'm looking for someone who [what you value, like \"is curious, kind, and can make me laugh\"]. Bonus points if you [playful prompt, like \"can tell me the best taco place in your city\"].\n\nSome tips:\n- **Be specific.** \"I love hiking and terrible puns\" is more memorable than \"I love adventure.\"\n- **Keep it short.** Two or three sentences per idea is plenty.\n- **End with an invitation.** A question or playful prompt gives people an easy way to start a conversation.\n\nIf you tell me a bit about yourself (your job, hobbies, what you're looking for, and the vibe you want, like funny, romantic, or laid-back), I can write a few versions tailored to you.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 47,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 468,
+    "output_tokens_details": {
+      "thinking_tokens": 110
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

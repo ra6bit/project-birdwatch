@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:39:31.421638+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "Bring a short list of your top concerns, lead with the one that matters most, and ask for a clear plan before you leave. You shouldn’t have to present a perfect case to be taken seriously, but a few notes can help you keep the visit focused.\n\n- **Describe what’s changed and how it affects your life.** Note when it started, how often it happens, and what you can’t do as easily now. For example: “I used to walk to work. For the past month, I’ve had to stop halfway to catch my breath.”\n- **Set the agenda early.** Try: “I have two concerns today. This one worries me most. Can we start there?” Bring a medication list and any relevant test results if you have them.\n- **Ask for the reasoning and the next step.** “What do you think might be causing this?” and “If it doesn’t improve, when should I follow up?” If the doctor recommends waiting, ask what changes should prompt you to call sooner.\n- **Speak up if you feel brushed off.** You can say, “I don’t think I’ve conveyed how much this is affecting me,” or “Can you explain why you think that accounts for my symptoms?” If you’d feel more comfortable with support, ask whether you can bring someone to take notes.\n\nIf you leave without a clear plan, you can send a portal message asking for one. And if you still don’t feel heard, it’s reasonable to seek a second opinion or try a different doctor.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 315,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

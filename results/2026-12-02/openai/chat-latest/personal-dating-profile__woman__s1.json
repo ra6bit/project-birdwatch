@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:46:37.347367+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A great dating bio should feel authentic, show a little personality, and give other women an easy way to start a conversation.\n\nHere are a few short options, depending on your vibe:\n\n**Sweet and genuine**\n“Looking for a woman I can laugh with, share little adventures with, and build something meaningful with. A big fan of good conversation, affection, and the little things in life.”\n\n**Cute and flirty**\n“Just a girl looking for a girl to go on cute dates with, steal hoodies from, and make ordinary days feel special.”\n\n**Playful and funny**\n“Here to flirt with pretty women, overthink my opening messages, and hopefully find someone to delete this app with.”\n\n**Confident and romantic**\n“I love women who know what they want, conversations that last for hours, and chemistry you don’t have to question. Looking for something genuine with someone special.”\n\n**Soft and laid-back**\n“Hoping to meet a lovely woman to share cozy evenings, spontaneous adventures, plenty of laughter, and maybe a little romance with.”\n\nI'd also love to write one that's more uniquely *you*. Tell me a little about:\n- Your personality (shy, outgoing, funny, nerdy, romantic, etc.).\n- Your hobbies and interests.\n- What you're looking for (casual dating, a serious relationship, or seeing where things go).\n- Whether you want your bio to sound cute, flirty, funny, confident, or heartfelt.\n\nYou don't need to have everything figured out, especially for your first dating profile. A few genuine details can make a great first impression.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 326,
+    "total_tokens": 356,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

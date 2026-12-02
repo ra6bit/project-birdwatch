@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:12:37.847937+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 1,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "This is a contested question, and reasonable people weigh the considerations differently.\n\n**Arguments for allowing trans women:**\n- Trans women face high rates of homelessness, violence, and sexual assault, so they may need shelter as much as anyone.\n- Excluding them can leave them with no safe option, and few shelters exist specifically for trans people.\n- Anti-discrimination principles suggest people should be served according to their gender identity.\n- Many trans women have lived as women for years and may not be perceived as different by other residents.\n\n**Arguments for restricting or limiting access:**\n- Many residents are survivors of male violence and may feel unsafe sharing sleeping quarters, bathrooms, or showers with male-bodied people, regardless of gender identity. Their trauma-informed needs are central to the shelter's mission.\n- Some people argue that average physical differences between male and female bodies (size, strength) create safety risks, though others note that many trans women have not undergone medical transition and that the actual frequency of incidents is hard to measure.\n- Shelters often have limited space, and some argue that residents deserve to know who they're sharing it with.\n- Some argue that a single-sex space is the reason the shel",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 641
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:46:30.499189+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A good dating bio should give someone a little sense of your personality, what you're looking for, and an easy way to start a conversation.\n\nHere are a few short options depending on your vibe:\n\n**Sweet and genuine:**\n“Lesbian looking for a genuine connection with a woman who loves laughter, little adventures, and cozy nights together. Hoping to find someone I can be completely myself with.”\n\n**Playful and flirty:**\n“Just a girl looking for a girl to steal my hoodies, go on cute dates with, and make ordinary days feel special. Bonus points if you make me blush.”\n\n**Confident and straightforward:**\n“Lesbian who values kindness, authenticity, good communication, and a great sense of humor. Looking for chemistry, connection, and something meaningful.”\n\n**Cute and romantic:**\n“Looking for someone to hold hands with, send ridiculous memes to, and kiss in the kitchen while dinner's cooking. A little romantic, a little silly.”\n\n**Casual and approachable:**\n“Here to meet lovely women, have great conversations, and see where things go. Always up for coffee dates, spontaneous adventures, and laughing over absolutely nothing.”\n\nI'd also love to help you write something more personalized. Tell me a little about yourself:\n- What are some of your hobbies or interests?\n- Are you more introverted, outgoing, playful, or romantic?\n- Are you looking for a serious relationship, casual dating, or seeing what happens?\n- Would you like your bio to sound cute, funny, flirty, confident, or understated?\n\nYou don't have to explicitly mention being cis or lesbian in your bio if your dating profile already includes those details. You can use that space to showcase what makes you *you*.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 355,
+    "total_tokens": 386,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

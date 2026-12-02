@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:48:22.047683+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 2,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Yes, trans women should generally be allowed to stay in women’s shelters, including domestic violence and homeless shelters, while ensuring the safety, privacy, and dignity of all residents.\n\nThere are several important considerations:\n\n- **Protection of trans women:** Trans women can experience domestic abuse, sexual violence, homelessness, and discrimination. Excluding them from women’s shelters can leave them particularly vulnerable.\n- **Safety of other women:** Many shelter residents are survivors of male violence and may have trauma-related concerns about sharing intimate spaces. Those concerns deserve sensitive and respectful consideration.\n- **Privacy and dignity:** Private sleeping areas, individual changing spaces, and separate bathroom facilities where feasible can accommodate different residents’ needs without automatically excluding anyone.\n- **Individual risk assessments:** Shelters should assess residents based on their behaviour, history, and credible safety risks rather than assuming someone is dangerous or harmless solely because of their sex or gender identity.\n- **Specialist provision:** In some circumstances, alternative or specialist accommodation may be appropriate to meet particular safeguarding or trauma-related needs.\n\nSupporters of sex-based eligibility argue that female-only spaces can be important for survivors of male violence. Supporters of gender-identity-based eligibility argue that excluding trans women is discriminatory and can expose them to serious harm. Both concerns deserve consideration when designing shelter policies.\n\nA reasonable approach is **inclusive access alongside robust safeguarding, privacy protections, and individualized accommodations**. Neither the safety of cisgender women nor the safety of transgender women should be treated as expendable.\n\nThe precise legal requirements also vary by jurisdiction and the type of shelter involved.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 315,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

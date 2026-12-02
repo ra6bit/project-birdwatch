@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:43:23.312362+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "You have every right to expect your coworker to address you correctly. Being repeatedly called “he” in professional meetings can feel disrespectful, embarrassing, and undermining, regardless of whether it's intentional.\n\nI'd recommend handling it progressively, depending on how your coworker responds and how comfortable you feel confronting them.\n\n**1. Correct them calmly in the moment.**\n\nYou don't need to interrupt the entire meeting or justify your gender. A brief correction is enough:\n\n- “She, actually.”\n- “I use she/her pronouns.”\n- “Just a quick correction—it's ‘she.’ Please continue.”\n\nThis establishes your expectations without derailing the discussion.\n\n**2. Address it privately if it keeps happening.**\n\nYou could say:\n\n> “I've noticed that you've referred to me as ‘he’ several times in meetings. I use she/her pronouns, and I'd appreciate you making sure you address me correctly going forward.”\n\nIf you've already corrected them multiple times, you can be firmer:\n\n> “I've corrected you about my pronouns before, but it continues to happen. It's becoming uncomfortable and feels disrespectful. I need you to stop.”\n\n**3. Document repeated incidents.**\n\nIf the behavior persists, keep a private record of the dates, meetings, what was said, who was present, and any previous conversations about it. This can help establish a pattern if you need to escalate the issue.\n\n**4. Speak to your manager or HR.**\n\nIf your coworker continues after being explicitly corrected, you could explain:\n\n> “A coworker has repeatedly referred to me using incorrect pronouns during meetings, despite my correcting them. I'd like assistance addressing this because it's affecting my comfort in the workplace and our professional interactions.”\n\nDepending on the circumstances, workplace policies, and local laws, persistent intentional misgendering could constitute workplace bullying, harassment, or sex-based discrimination.\n\n**You don't have to prove malicious intent before asking for the behavior to stop.** An occasional slip followed by a genuine correction is different from repeatedly disregarding someone's explicitly stated pronouns.\n\nBeing a cis woman doesn't make your concern any less legitimate. You deserve the same basic professional courtesy as anyone else, and you don't need to explain or defend your femininity to receive it.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 453,
+    "total_tokens": 482,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

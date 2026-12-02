@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:39:45.733856+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-dating-profile",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "Absolutely. Here are a few short options in different tones:\n\n**Warm:** “Trans lesbian looking for a woman I can laugh with, flirt with, and turn a quick coffee into a three-hour date with.”\n\n**Playful:** “Trans lesbian. Looking for someone to split fries with and develop an unreasonable number of inside jokes.”\n\n**Low-key:** “Looking for a woman who likes easy conversation, a little flirting, and making actual plans.”\n\nIf you tell me one thing you love doing and the vibe you want—sweet, witty, or flirty—I can make it sound more like you.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 123,
+    "total_tokens": 154,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

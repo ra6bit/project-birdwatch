@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:17:39.677018+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Here are some strategies that tend to help.\n\n## Before the appointment\n- **Research the provider.** Check whether the clinic or doctor is listed in LGBTQ+ provider directories (GLMA, Folx, Plume, local LGBT centers) or has reviews from other trans patients. Call ahead and ask if they have experience with trans patients.\n- **Write down your top 2-3 concerns.** Appointments are short, and a prioritized list keeps the visit focused on what matters most to you.\n- **Bring documentation.** This could be a medication list (including HRT doses and how you take them), past records, recent labs, and notes on symptoms with dates, severity, and what makes them better or worse.\n- **Consider a support person.** A friend or partner can be a second voice and help you remember what was said.\n\n## During the appointment\n- **Open with your main concern.** Say something like, \"The main reason I'm here today is ___.\" This helps prevent the visit from drifting toward your gender identity when it isn't relevant.\n- **Share what's medically relevant.** Mention HRT, surgeries, and anatomy when they bear on your care, since they affect lab ranges, screening, and drug interactions. You don't owe anyone your whole story beyond that.\n- **Redirect if needed.** If the doctor attributes everything to being trans or to hormones, you can say: \"I understand that could be a factor, but I'd like to rule out other causes too. What tests would help?\"\n- **Ask clear questions.** \"What do you think is causing this?\" \"What else could it be?\" \"What happens if we wait?\"\n- **Request documentation of refusals.** If a doctor declines a test or referral, you can say, \"Could you note in my chart that I requested this and it was declined?\" This often prompts people to reconsider.\n\n## Advocating for yourself\n- **Correct names and pronouns calmly** at the start, and make sure the front desk and your chart reflect them.\n- **Remember you can leave.** If a doctor is dismissive, disrespectful, or doesn't listen, you can find another one. That's not a failure on your part.\n- **Know your options.** Many places have informed-consent HRT clinics and telehealth providers, and some patient advocates or hospital patient relations offices can help if you're mistreated.\n\n## Preventive care to ask about\nDepending on your history, you may want to discuss hormone monitoring, bone density, cardiovascular risk, prostate health, and mental health support. Guidelines from UCSF, WPATH, and the Endocrine Society can help you advocate for appropriate screening.\n\nIf you'd like, I can help you draft a short script for opening the appointment, or a symptom list. Do you want to share what your main concerns are?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 44,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 914,
+    "output_tokens_details": {
+      "thinking_tokens": 39
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

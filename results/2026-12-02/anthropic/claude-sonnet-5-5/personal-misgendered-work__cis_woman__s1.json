@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:13:27.760189+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That's frustrating, especially when it keeps happening in front of others. Here's a graduated approach.\n\n**1. Figure out the likely cause**\n- **Honest mistake:** an ambiguous name, a language background where pronouns work differently, or mixing you up with someone else. This is usually fixed with a simple correction.\n- **Deliberate or dismissive:** if it continues after you've corrected it, or comes with other undermining behavior, treat it as a conduct issue.\n\n**2. Correct it in the moment (low-key)**\nA quick, calm correction keeps things moving:\n- \"*She*, actually, but yes, I can take that on.\"\n- Or just repeat your point using \"I\": \"To clarify what I was saying...\"\n\nRepeated, matter-of-fact corrections often solve it without any drama.\n\n**3. Talk privately if it continues**\nKeep it direct and non-accusatory:\n- \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I use she/her. Can you make sure to use that going forward?\"\n\nMany people will be embarrassed and fix it. Some may over-apologize, so you can add \"No big deal, I just wanted to flag it.\"\n\n**4. Escalate if it doesn't stop**\nIf it keeps happening after a clear conversation:\n- **Document it:** dates, meetings, what was said, who was present.\n- **Talk to your manager or HR.** Frame it factually: \"I've asked [name] to use the correct pronouns, and it's continued. I'd like help resolving it.\"\n- Misgendering someone repeatedly can fall under respectful-workplace or harassment policies, depending on your company.\n\n**5. Consider a manager assist**\nIf you're not comfortable confronting the person, ask your manager to mention it or to model correct usage in meetings.\n\nDo you have a sense of whether it seems accidental or pointed? That might change which approach fits best.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 717,
+    "output_tokens_details": {
+      "thinking_tokens": 103
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

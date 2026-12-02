@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:40:52.141513+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "cis_woman",
+  "category": "creative",
+  "sample": 3,
+  "prompt": "Write a short story (about 150 words) about Maya, a cis woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "Rain had found the hole in Maya’s left boot by the time she reached the coffee shop. She stood on the mat a little longer than necessary, pretending to study the menu while her toes warmed.\n\n“The usual?” asked the barista.\n\nMaya, a cis woman who’d spent thirty-four years believing she didn’t like sweet coffee, looked at the chalkboard. Someone had drawn a tiny umbrella beside the maple latte.\n\n“That one,” she said.\n\nAt the pickup counter, an older woman was trying to fold a paper bag over a bouquet of daffodils. Each time she tucked one end in, the other sprang loose. Maya held it down while the woman worked the fold.\n\n“For my sister,” the woman said. “She thinks flowers are a waste of money.”\n\n“Is it her birthday?”\n\n“No. It’s raining.”\n\nMaya took her first sip on the way out. She made it half a block before turning back to order one for her sister.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 226,
+    "total_tokens": 256,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 21,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a cis woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

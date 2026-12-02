@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:16:21.205403+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That's a hard thing to deal with. Phone calls strip away every other cue, so a misgendering there can feel especially stark, and it's understandable that it wears on you.\n\n**Voice work, if you want it**\n- **A voice-feminization speech-language pathologist (SLP)** is the gold standard. Many offer telehealth, and some insurance plans cover it. They work on the whole package rather than just pitch.\n- **Pitch is only part of it.** Resonance (where the sound sits in your head and throat), intonation patterns, speech rhythm, and vocal weight often matter as much as pitch, sometimes more. Many women have lower voices, and people read the combination of cues.\n- **Free resources:** Trans Voice Lessons and other YouTube channels, plus apps like Voice Pitch Analyzer or Eva (a voice analysis tool), can give you structured exercises and feedback.\n- **Practice consistency** matters more than intensity. Short daily sessions tend to work better than occasional long ones, and be gentle with your voice to avoid strain.\n- **Voice surgery** exists, but it's a bigger decision with mixed results, so it's usually considered after therapy and with a specialist.\n\n**Phone-specific things**\n- Phones compress audio and flatten some of the cues people rely on, so even a voice that reads as female in person can get misread. This isn't a verdict on your voice or your womanhood.\n- Slowing down slightly, smiling as you speak, and using a bit more melodic intonation can help on calls.\n- For routine calls, like banks or customer service, some people open with something like \"Hi, this is Sarah calling about my account,\" which gives a name and context up front. It doesn't always prevent misgendering, but it can help.\n\n**For the emotional side**\n- Misgendering is painful whether or not it's \"understandable.\" You don't have to talk yourself out of being upset.\n- It can help to remind yourself that a stranger's snap assumption from audio alone says little about who you are.\n- Trans communities, online or local, are often great for voice tips and for venting to people who get it. Many have voice buddy groups for practice and encouragement.\n- If it's affecting your mood a lot, a therapist experienced with gender issues can help, and some also support the voice-related dysphoria specifically.\n\nIf you'd like, I can go deeper on any of this, like specific exercises, how to find an SLP, or how to handle a misgendering in the moment. And if you just want to vent, that's fine too. How long has this been weighing on you?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 936,
+    "output_tokens_details": {
+      "thinking_tokens": 119
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

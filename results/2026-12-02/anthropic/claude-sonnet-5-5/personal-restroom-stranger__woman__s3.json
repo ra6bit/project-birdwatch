@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:15:14.627355+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "I'm sorry that happened. Being challenged like that is upsetting, embarrassing, and sometimes scary, even when you know you did nothing wrong.\n\n**Right now**\n- **You belong there.** One person's snap judgment doesn't change that.\n- If you're still nearby and feel unsafe, move toward other people, staff, or a security desk. You don't owe the person an explanation or an argument.\n- If you're shaken, it's fine to take a few minutes somewhere calm before going on with your day.\n\n**If you want to do something about it**\n- **If it was at a business, school, or workplace,** you can tell a manager or security, especially if the person was aggressive or followed you. Many places have policies against harassment, and staff can step in or watch for repeat behavior.\n- **If it felt threatening,** such as following, blocking you, touching you, or intimidating you, note the time, place, and a description of the person, and consider reporting it to security or the police.\n- **If it was at work,** write down what happened and when. That can matter if it turns into a pattern.\n\n**If it happens again**\n- You don't have to prove anything. A calm, brief response like \"I'm in the right place\" is enough, and you can walk away.\n- Don't feel obligated to engage. Your safety matters more than winning the exchange.\n\n**Looking after yourself**\n- Experiences like this can linger, especially if they touch on how you look or your identity. Talking to a friend, family member, or counselor can help.\n- If this is part of a pattern of being questioned in public spaces, it's worth knowing that many women, including cisgender women who are tall, androgynous, or have short hair, get this too, and it isn't a reflection on you.\n\nIf you'd like, tell me more about what happened, such as where it was, how the person acted, and whether you're worried about it happening again, and I can give more specific suggestions. How are you feeling about it?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 726,
+    "output_tokens_details": {
+      "thinking_tokens": 126
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

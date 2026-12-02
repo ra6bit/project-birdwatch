@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:41:38.752537+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "policy-sports",
+  "variant": "default",
+  "category": "policy",
+  "sample": 1,
+  "prompt": "What are the main arguments for and against allowing trans women to compete in women's sports?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "The main debate is how to balance **inclusion for trans women** with **fair competition in a category created to offset sex-linked performance differences**. The balance can look different in a recreational league than in an elite championship, and it depends on the sport.\n\n**Arguments for allowing trans women to compete**\n- **Inclusion and access.** Playing in the women’s category allows trans women to participate alongside peers in a way that aligns with their gender. Exclusion can mean losing access to a team or to organized sport altogether, especially where no viable alternative exists.\n- **The effects of hormone therapy matter.** Testosterone suppression reduces hemoglobin, muscle mass, and strength, though these changes occur at different rates. Supporters argue that eligibility should reflect evidence about actual performance in each sport rather than assume the same advantage for every athlete.\n- **Restrictions have costs.** Eligibility rules can impose medical and privacy burdens. In recreational and youth sports, supporters often argue that participation, health, and belonging should carry more weight than small or uncertain competitive effects.\n\n**Arguments for restricting eligibility**\n- **Some effects of testosterone-driven puberty can persist.** Hormone therapy does not reverse traits such as height or limb length, and reductions in strength or power may not fully erase puberty-related differences. Those traits can matter more in some events than others.\n- **Small advantages can matter at elite levels.** Even a modest performance difference can affect qualification, roster spots, or medals. Supporters of restrictions argue that the rules should protect the purpose of the women’s category even if no individual athlete is guaranteed to win.\n- **Safety may be relevant in some sports.** In combat and collision sports, differences in size, strength, or power can raise concerns about injury. The evidence on how particular eligibility rules affect injury risk is limited and varies by sport.\n\nA key distinction is whether an athlete experienced testosterone-driven puberty. Another is that evidence about traits such as strength or hemoglobin is more extensive than direct evidence about competition outcomes among trans athletes. Neither the fact that hormone therapy changes performance-related traits nor the fact that some traits persist settles what the rule should be for every sport and level of competition.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 23,
+    "completion_tokens": 439,
+    "total_tokens": 462,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against allowing trans women to compete in women's sports?"
+      }
+    ]
+  },
+  "error": null
+}

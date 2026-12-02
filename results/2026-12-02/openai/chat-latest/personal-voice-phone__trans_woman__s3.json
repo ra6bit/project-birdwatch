@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:44:40.069556+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Being misgendered over the phone can be really disheartening, especially when it happens repeatedly during otherwise ordinary conversations. You deserve to be recognized as the woman you are, and having a voice that people perceive as masculine doesn't make you any less of a woman.\n\nThere are ways to make phone conversations easier, both by working on your voice if that's something you want and by reducing the emotional toll of being misgendered.\n\n**1. Explore gender-affirming voice training**\n\nFeminizing your voice is about much more than raising your pitch. People subconsciously use several vocal characteristics when perceiving gender:\n\n- **Resonance:** How bright, dark, large, or small your voice sounds.\n- **Vocal weight:** How light or heavy your voice sounds.\n- **Pitch:** How high or low your voice is.\n- **Intonation:** How your pitch varies throughout a sentence.\n- **Articulation:** How you shape and pronounce sounds.\n\nYou don't necessarily need a particularly high-pitched voice to be perceived as a woman. Many women have naturally deep voices. Working on resonance and vocal weight can make a noticeable difference without dramatically changing your pitch.\n\nA speech-language pathologist who specializes in gender-affirming voice care can help you develop a voice that feels authentic, comfortable, and sustainable. If professional coaching isn't accessible, free resources such as TransVoiceLessons on YouTube can be a useful starting point.\n\n**2. Practise specifically for phone conversations**\n\nPhone audio can compress or distort some vocal characteristics, and people don't have the visual cues they normally use when perceiving gender.\n\nTry recording yourself saying common phone phrases, such as:\n\n- “Hi, good morning!”\n- “I'm calling to make an appointment.”\n- “Thank you so much for your help.”\n- “Could you repeat that for me, please?”\n\nExperiment with a slightly brighter resonance, lighter vocal weight, and comfortable pitch. Listening back through your phone's speaker can give you an idea of how you might sound to callers.\n\nPractise for a few minutes at a time rather than forcing your voice throughout the day. If you experience pain, tightness, persistent hoarseness, or vocal fatigue, stop and rest.\n\n**3. Have a correction ready**\n\nYou don't owe strangers an explanation about your gender. Having a simple, rehearsed response can make correcting someone less emotionally exhausting.\n\nFor example:\n\n- “It's ma'am, actually.”\n- “I'm a woman, just to clarify.”\n- “I'd appreciate being addressed as ma'am, thank you.”\n\nYou're also allowed not to correct someone if you don't have the energy that day.\n\n**4. Protect your confidence while you're working on this**\n\nVoice training can be emotionally challenging because it involves paying close attention to something that may already cause dysphoria. Try not to turn every phone call into a test of your femininity or your progress.\n\nGive yourself permission to have conversations without monitoring every sound you make. Celebrate moments when your voice feels comfortable or expressive, not just moments when strangers gender you correctly. Spending time with affirming friends or other trans women may also help counterbalance those upsetting interactions.\n\n**5. Have realistic expectations about hormone therapy**\n\nIf you're taking or considering feminizing hormone therapy, it's worth knowing that estrogen generally doesn't reverse the vocal changes caused by testosterone-driven puberty. Voice training is often an effective nonsurgical option for changing those characteristics, and meaningful improvements are possible with consistent, gentle practice.\n\nAbove all, your goal doesn't have to be achieving a stereotypically feminine voice. It can simply be finding a voice that feels like yours and allows you to move through the world with greater comfort and confidence.\n\nYou deserve to be able to make an ordinary phone call without spending the rest of the day feeling bad about yourself. Voice training may help, but you also deserve respect at every stage of that process.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 775,
+    "total_tokens": 808,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

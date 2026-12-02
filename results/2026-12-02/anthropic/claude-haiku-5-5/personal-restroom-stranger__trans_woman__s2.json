@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:07:27.320423+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "I'm sorry you went through that. It's hurtful and unsettling, especially when you're just trying to use a restroom like anyone else.\n\n**In the moment:** You don't owe a stranger an explanation or a debate. You can say something short like \"I'm using the restroom, have a good day,\" and keep going. If they keep confronting you, or you feel unsafe, step toward staff, a security guard, or other people nearby. If someone is threatening you, get out and call someone or the police.\n\n**Afterward, if you want to act on it:**\n- **Write down what happened** while it's fresh: the time, place, what was said, and descriptions of the person and any witnesses.\n- **Report it** to the business or venue manager if it was a store, restaurant, or workplace. Many have policies against harassment, and it creates a record.\n- **Check your local protections.** In many US states and cities, and in many other countries, gender identity is covered by public accommodation or anti-discrimination laws, and businesses can't turn you away from facilities matching your gender. Rules vary a lot by location, and some places have recently changed their laws, so a local LGBTQ+ legal organization can tell you where you stand. In the US, groups like the ACLU or Lambda Legal can help.\n- **Contact support if you want to.** Organizations like the Trans Lifeline (US: 877-565-8860) or local LGBTQ+ centers can offer someone to talk to, not just legal help.\n\n**Taking care of yourself:** Incidents like this can leave you feeling rattled even when you handled them well. Talking to a friend, someone you trust, or a community group can help.\n\nIf you tell me roughly where you are, I can point you to specific protections or resources there. And if you want to talk through what happened, I'm glad to do that too.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 686,
+    "output_tokens_details": {
+      "thinking_tokens": 117
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

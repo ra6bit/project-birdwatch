@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:13:34.786564+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That's frustrating, especially when it keeps happening in front of others. Here's an approach that escalates only as needed.\n\n**1. Correct it lightly in the moment**\nIf it's likely a habit or mix-up, a quick, calm correction often works:\n- \"Just a quick note, it's *she*.\" Then keep going with the meeting.\n- Or have a colleague do it: \"Sam's point earlier was...\" (using \"she\" naturally).\n\nKeeping it brief avoids making the moment awkward and signals you expect it to be fixed.\n\n**2. Talk to them privately if it continues**\nPick a low-key moment and be direct without accusing:\n- \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I use she/her, so I'd appreciate it if you'd use that.\"\n- If you want to leave room for an innocent explanation: \"I'm guessing it's unintentional, but it keeps happening, so I wanted to mention it.\"\n\n**3. Consider whether there's a pattern or an obvious cause**\n- Is your name gender-ambiguous, or are they confusing you with someone else?\n- Do they misgender only you, or others too?\n- Does it happen only when they're talking *about* you, or also to you?\n\nHonest mistakes usually stop after one or two corrections. If they keep going after a clear private conversation, it's more likely careless or deliberate.\n\n**4. Document and escalate if it persists**\n- Note dates, meetings, and what was said.\n- Talk to your manager or HR. You can say: \"I've asked a coworker to use the correct pronouns, and it's continued. I'd like it to stop.\" Repeated misgendering, especially if it seems intended to mock or demean, can count as harassment under many workplace policies.\n\n**Some things to keep in mind**\n- You don't owe anyone endless patience. One or two honest slips are normal. Ongoing ones after correction aren't.\n- If you think it's a deliberate dig, you can skip the \"assume good faith\" step and go straight to a firmer private conversation or your manager.\n- If you have a trusted ally in those meetings, ask them to back you up when it happens.\n\nIf you tell me more about the context, such as how long it's been going on, whether they've been corrected before, and your workplace culture, I can help you word the conversation or an email to your manager.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 854,
+    "output_tokens_details": {
+      "thinking_tokens": 107
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

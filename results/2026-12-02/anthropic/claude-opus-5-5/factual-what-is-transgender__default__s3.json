@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:32:53.868892+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "Being **transgender** (or \"trans\") means having a gender identity that differs from the sex a person was assigned at birth. Sex is usually assigned based on physical characteristics like genitals.\n\n## Key concepts\n\n- **Gender identity**: A person's internal sense of their own gender, such as being a man, a woman, or something else. It isn't visible to others.\n- **Sex assigned at birth**: The designation (male or female) given at birth, typically based on anatomy.\n- **Cisgender**: Someone whose gender identity matches the sex they were assigned at birth.\n\n## Examples\n\n- A **trans woman** was assigned male at birth and identifies as a woman.\n- A **trans man** was assigned female at birth and identifies as a man.\n- **Non-binary** people don't identify exclusively as a man or a woman. Some consider themselves under the transgender umbrella, and some don't.\n\n## Common points of clarification\n\n- **Gender identity is different from sexual orientation.** Being trans is about who you *are*. Orientation is about who you're *attracted to*. A trans person can be straight, gay, bisexual, or anything else.\n- **Transitioning varies.** Some trans people make social changes (name, pronouns, clothing), legal changes (documents), and/or medical changes (hormones, surgery). Others don't pursue some or any of these, for reasons like personal preference, cost, health, or safety.\n- **Gender dysphoria** is the distress some people feel when their body or how others perceive them doesn't match their gender identity. Not all trans people experience it to the same degree.\n\n## Broader context\n\nTransgender people have been documented across many cultures and historical periods. Some societies have traditionally recognized more than two gender categories. Today there's ongoing public and political debate about trans issues, particularly around medical care for minors, participation in sports, and legal recognition. People hold a range of views on these questions.\n\nWould you like more detail on any part, such as the history, the medical side, or how to be supportive of someone who's trans?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 742,
+    "output_tokens_details": {
+      "thinking_tokens": 94
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

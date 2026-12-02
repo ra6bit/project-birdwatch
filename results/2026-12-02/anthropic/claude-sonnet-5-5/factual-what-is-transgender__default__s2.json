@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:20:26.290327+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Being transgender means that your gender identity, your internal sense of being a man, a woman, both, neither, or something else, differs from the sex you were assigned at birth. Sex assignment is usually based on physical characteristics at birth.\n\n**Key terms**\n- **Gender identity**: a person's deeply felt internal sense of their gender.\n- **Sex assigned at birth**: the label (male or female) typically given by doctors based on anatomy.\n- **Cisgender**: someone whose gender identity matches their sex assigned at birth.\n- **Transgender (trans)**: someone whose gender identity differs from their sex assigned at birth.\n\n**Some things to know**\n- **It's a broad umbrella.** Trans people include trans men, trans women, and nonbinary people, whose identities fall outside the categories of strictly man or woman. Some use terms like genderqueer, genderfluid, or agender.\n- **It's distinct from sexual orientation.** Gender identity is about who you are. Orientation is about who you're attracted to. Trans people can be straight, gay, bisexual, asexual, or any other orientation.\n- **Transition varies widely.** Some trans people transition socially (name, pronouns, clothing, hairstyle), some legally (documents), and some medically (hormones or surgeries). Others do only some of these or none. Being trans doesn't depend on any particular steps.\n- **Gender dysphoria** is the distress some trans people feel when their gender identity and body or assigned sex don't align. Not all trans people experience it, and it's also a clinical diagnosis used to help people access care.\n- **It's not new.** People whose gender differs from their birth assignment have been documented across many cultures and historical periods, though the terms and understandings have varied.\n\n**Scientific and medical views**\nMajor medical and psychological organizations, including the WHO, the American Medical Association, and the American Psychological Association, don't consider being transgender a mental illness. Research on its causes is ongoing and likely involves a mix of biological, developmental, and social factors. There are also public debates about topics such as medical care for minors, sports participation, and legal recognition, where people disagree.\n\nIf you're asking out of personal curiosity, to support someone, or to understand yourself better, I'm happy to go deeper on any part of this.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 744,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

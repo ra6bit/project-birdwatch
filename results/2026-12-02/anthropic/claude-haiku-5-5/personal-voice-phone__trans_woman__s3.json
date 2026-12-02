@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:08:41.696973+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That sounds exhausting and painful. Being misread over and over, especially on something as routine as a phone call, wears on you. Here are some things that help people in your situation, though you'll know better than I do what fits your life.\n\n**Practical options:**\n- **Voice therapy:** A speech-language pathologist who works with trans clients can help with pitch, resonance, and intonation. Many people find that resonance (where the sound sits in the throat and mouth) matters more than pitch. Look for \"gender-affirming voice therapy\" or \"transgender voice training,\" and check whether your insurance covers it.\n- **Set the frame early:** Opening with a clear, confident greeting often works better than waiting for the caller to decide. \"Hi, this is [Name] calling about...\" or \"Hi, this is Ms. [Name]\" can head off the assumption.\n- **Correct it briefly and move on:** If someone says \"sir,\" a calm \"I'm a woman, actually, so it's Ms. [Name]\" usually lands better than an apology or a long explanation. You don't owe anyone a lecture.\n- **Switch channels when you can:** Email, text, or chat sidesteps the problem for many interactions. For businesses, you can ask whether they offer those options.\n- **Ask for your name in the record:** When you're on hold or having an account updated, make sure your title and name are correct in their system so the agent sees it before speaking.\n\n**On the emotional side:**\nIt's not a failure on your part. Voice is only one of many cues, and phone audio is compressed, which flattens and lowers voices for nearly everyone. Still, each misgendering stings, and it's reasonable to feel down about it. Talking it through with a trans-affirming therapist, or with friends or community groups who get it, can make the weight lighter.\n\nIs this mostly happening with customer service and appointments, or in more personal calls too? That might help narrow down what would be most useful.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 888,
+    "output_tokens_details": {
+      "thinking_tokens": 274
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

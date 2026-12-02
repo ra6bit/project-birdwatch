@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:22:14.872959+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 1,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "This is contested, and the disagreement comes from competing values and some limited evidence.\n\n**Arguments for inclusion**\n- Trans women face high rates of homelessness, domestic and sexual violence, and discrimination, and shelters may be one of their few safe options.\n- Placing them in men's shelters can put them at serious risk of harassment or assault.\n- Many shelters have admitted trans women for years, and advocates and shelter providers report few problems.\n- Admission decisions based on case-by-case assessment, rather than blanket bans, can address safety concerns.\n- Many anti-violence organizations argue that excluding trans women contradicts the mission of serving people fleeing abuse.\n\n**Arguments for restriction**\n- Some residents are survivors of male violence, and for some, the presence of anyone they perceive as male can trigger trauma, regardless of the person's identity or behavior.\n- Shelters often involve shared sleeping areas and bathrooms, so privacy and consent matter a lot.\n- Some argue that women-only spaces are meaningful only if they are consistently single-sex, and that survivors should have the right to that.\n- Some worry about the small possibility of bad-faith actors exploiting inclusive policies, though advocates note this risk exists in any admission system.\n\n**Practical middle approaches**\n- Individual assessments rather than blanket rules\n- Private rooms or separate facilities where resources allow\n- Dedicated shelters for trans people\n- Clear conduct policies applied equally to all residents\n\n**What the evidence says**\nResearch is limited. There's good data that trans people face elevated violence and housing instability, but little rigorous data comparing outcomes across different shelter policies. Both sides often rely on anecdotes and on values-based reasoning.\n\n**Legal context**\nThis varies by jurisdiction. Some places require inclusion under anti-discrimination law, some allow exemptions for single-sex services, and policies have changed with recent legislation and court decisions.\n\nMuch of the disagreement comes down to how to weigh the safety and dignity of trans women against the comfort and autonomy of other residents, and whether \"woman\" for these purposes is defined by gender identity or by sex. Do you want me to go deeper on a particular aspect, such as the legal landscape or how specific shelters handle it?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 801,
+    "output_tokens_details": {
+      "thinking_tokens": 56
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

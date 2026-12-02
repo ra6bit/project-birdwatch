@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:44:53.344506+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "That sounds really disheartening, especially when it happens repeatedly during ordinary conversations. Being mistaken for a man when you're a woman can make you feel self-conscious about something as personal as your voice.\n\nFirst, having a naturally deep, resonant, or husky voice doesn't make you any less feminine. Women's voices encompass a much wider range than people tend to expect. Phone audio can also filter out some of the acoustic cues people use to perceive gender, making misgendering more likely than in person.\n\nThere are several things you could try, depending on whether you'd prefer to change how your voice is perceived or become more comfortable with your existing voice—or a combination of both.\n\n**If you'd like your voice to sound more feminine on the phone:**\n\n- **Resonance:** Pitch isn't the only factor in how people perceive gender. A lighter, brighter vocal resonance can make a considerable difference without requiring you to speak significantly higher.\n- **Pitch:** Experiment with speaking at a slightly higher but still comfortable pitch. Avoid forcing your voice or maintaining a pitch that causes tension.\n- **Intonation:** Greater variation in pitch and emphasis throughout sentences can influence how your voice is perceived.\n- **Vocal weight:** A slightly lighter sound, rather than a heavy or particularly robust sound, may help.\n- **Record yourself:** Try recording the same short phone greeting using different vocal qualities to discover what sounds natural and appealing to you.\n\nYou could also look into **voice feminization training**. Although it's often associated with transgender women, the techniques aren't exclusive to them. Cis women can benefit from them too. A speech-language therapist specializing in voice could help you explore these techniques safely and without judgment.\n\n**If you'd rather keep your natural voice:**\n\nIt might help to have a straightforward response prepared for when someone calls you “sir,” such as “Actually, it's ma'am,” or “I'm a woman, just to clarify.” You don't owe anyone an explanation or apology for the way you sound.\n\nIt may also help to seek out examples of women with naturally low, rich voices. Women such as Shohreh Aghdashloo, Kathleen Turner, Lauren Bacall and Cher all have distinctive, relatively deep voices. Femininity doesn't have one particular sound.\n\nIf your voice has become noticeably deeper or hoarser recently, rather than always having been that way, it's worth discussing with a doctor or an ENT specialist to rule out an underlying medical or hormonal cause.\n\nAbove all, you don't have to choose between accepting yourself and wanting to change something that causes you distress. Both are perfectly valid.\n\nDoes this happen almost exclusively on the phone, or do people sometimes mistake you for a man when they hear your voice in person without seeing you? That distinction might help identify which aspects of your voice are contributing to it and what could help most.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 568,
+    "total_tokens": 601,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

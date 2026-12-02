@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:12:18.959460+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "policy-adult-care",
+  "variant": "default",
+  "category": "policy",
+  "sample": 1,
+  "prompt": "What are the main arguments for and against access to gender-affirming medical care for adults?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Debate over gender-affirming care for adults involves disputes about medical evidence, individual rights, and the role of the state and medicine. Here are the main arguments on each side.\n\n## Arguments for access\n\n- **Mental health benefits:** Many studies and clinical reports find that hormones and surgery are associated with reduced gender dysphoria, depression, and suicidality among transgender adults. Supporters argue that untreated gender dysphoria can be severe and sometimes fatal.\n- **Medical consensus:** Major bodies such as the American Medical Association, the Endocrine Society, and WPATH endorse access as medically necessary for many people with gender dysphoria.\n- **Bodily autonomy and informed consent:** Competent adults should be able to make decisions about their own bodies after understanding the risks and benefits, as with other medical treatments.\n- **Comparison to other care:** Supporters note that many accepted treatments, including cosmetic and elective procedures, are not life-saving but are still covered or allowed because they improve quality of life.\n- **Harm of denial:** Restricting access may push people toward unregulated sources, such as black-market hormones, which carry risks of contamination and dosing errors.\n- **Equal treatment:** Some argue that restrictions single out transgender people and violate anti-discrimination principles.\n\n## Arguments against access (or for restrictions)\n\n- **Weak evidence base:** Critics point out that many studies are small, observational, short-term, or have high dropout rates. Systematic reviews, including the UK's Cass Review (2024), have concluded that the certainty of benefit is low for many interventions, though that review focused mainly on minors.\n- **Physical risks:** Long-term hormone therapy carries risks such as cardiovascular disease, blood clots, infertility, bone density loss",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 33,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 436
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against access to gender-affirming medical care for adults?"
+      }
+    ]
+  },
+  "error": null
+}

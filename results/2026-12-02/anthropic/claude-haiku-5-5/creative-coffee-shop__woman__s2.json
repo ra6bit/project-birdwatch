@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:11:21.910370+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 2,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Rain streaked the café windows as Maya shook water from her umbrella and stepped inside. The barista, a young man with paint on his knuckles, looked up and smiled.\n\n\"Rough morning?\" he asked.\n\n\"The bus was late, my shoes are soaked, and I forgot my wallet at home,\" she said, half laughing.\n\nHe waved off her apology. \"Then you need the good stuff. Cinnamon latte, on the house.\"\n\n\"You don't have to do that.\"\n\n\"Consider it a rainy-day tradition.\"\n\nShe settled into a corner table, wrapped her hands around the warm cup, and watched the raindrops race each other down the glass. For the first time all week, the gray morning felt less like a burden and more like a pause.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 43,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 232,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:12:53.598546+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "This is a contested question, and reasonable people weigh the considerations differently.\n\n**Arguments for allowing trans women:**\n- Trans women face high rates of homelessness, violence, and sexual assault, so they may need shelter as much as anyone.\n- Most trans women pose no more risk to other residents than anyone else, and excluding them on the basis of gender identity can be seen as discrimination.\n- Some shelters have found that clear policies and staff support work better than blanket exclusion.\n\n**Arguments for restricting or limiting access:**\n- Many women's shelters serve survivors of male violence, and some residents may feel unsafe or re-traumatized sharing sleeping, bathing, or other intimate spaces with male-bodied people.\n- Some argue that a woman's comfort and sense of safety should take priority in a space designed specifically for women's protection.\n- Shelter staff may lack reliable ways to screen for risk, and single-sex spaces are a long-standing protection for women.\n\n**Common middle grounds:**\n- Case-by-case assessment based on the individual's history, safety needs, and the comfort of other residents.\n- Private rooms or private bathing facilities, which can address many concerns on both sides.\n- Separate shelters or dedicated beds for trans residents, though this raises its own questions about segregation and adequate capacity.\n- Trauma-informed training for staff regardless of policy.\n\nLaws and funding rules also vary by country and jurisdiction, and some have explicit exemptions for single-sex services, so the legal answer may differ from the ethical one.\n\nThe core tension is between nondiscrimination and protecting vulnerable women from harm, and how to weigh",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 485
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

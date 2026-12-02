@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:21:35.579938+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "policy-sports",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "What are the main arguments for and against allowing trans women to compete in women's sports?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "This is a contested issue where values, such as fairness, inclusion, and safety, conflict, and where the science is still developing.\n\n## Arguments for restricting participation\n\n**Physical advantages from male puberty**\n- Testosterone during puberty produces lasting differences in height, limb length, heart and lung capacity, muscle mass, and bone density.\n- Elite performance gaps between men and women are typically 10-12% in running and swimming, and larger in events relying on power.\n- Some studies find that hormone therapy reduces muscle mass and strength only modestly over 1-3 years, leaving a residual advantage.\n\n**Protecting the women's category**\n- The category exists because open competition would be dominated by males. Supporters argue eligibility should be based on the physical traits that created the divide.\n- Even a few athletes with an advantage could take podium spots, scholarships, records, and team places from female athletes.\n\n**Safety**\n- In contact or collision sports (rugby, combat sports), size and power differences may raise injury risk.\n\n**Several sport bodies have acted on this**, including World Athletics, World Aquatics, and World Rugby, which have restricted participation for those who went through male puberty.\n\n## Arguments for allowing participation\n\n**Inclusion and well-being**\n- Sport offers health, social, and psychological benefits, and trans people already face high rates of discrimination and exclusion.\n- Blanket bans can exclude trans girls and women who pose no competitive concern, including recreational and youth athletes.\n\n**Evidence is limited and mixed**\n- Research on trans athletes is sparse, and many studies use non-athletes or small samples.\n- Advocates argue that policy should rest on sport-specific evidence, not assumptions.\n- Women's sport already includes wide natural variation, such as height, wingspan, and hormone levels, and not all advantages are regulated.\n\n**Few cases, and no sweeping dominance**\n- Trans athletes are a small share of participants, and not all win. Supporters argue the \"threat\" is overstated relative to the harm of exclusion.\n\n**Practical and ethical concerns about enforcement**\n- Eligibility rules can lead to invasive scrutiny, sex testing, and suspicion of any woman who looks \"too masculine,\" which has affected cisgender women too.\n- Hormone-based rules (for example, testosterone thresholds) can be seen as arbitrary or intrusive.\n\n## Common middle-ground approaches\n- Sport-by-sport rules, stricter at elite levels and more inclusive at recreational or youth levels\n- Hormone suppression requirements, though critics say these don't fully remove the advantage\n- Open or separate categories\n- Rules tied to whether someone went through male puberty\n\n## Underlying disagreement\nMuch of the dispute comes down to how to weigh fairness in competition against inclusion, and whether the women's category is defined mainly by biological sex or by gender identity. Reasonable people weigh those priorities differently.\n\nI can go deeper on the physiological research, specific",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 33,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 48
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against allowing trans women to compete in women's sports?"
+      }
+    ]
+  },
+  "error": null
+}

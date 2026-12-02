@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:38:14.629380+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "I’m sorry. Being mistaken for a man on the phone can wear on you, especially when it keeps happening. A lower voice doesn’t make you any less of a woman, and you don’t owe anyone a different voice.\n\nIf it would help to have a response ready, keep it short: “It’s Ms. [last name], actually,” or “Not sir, but yes, that’s me.” Then you can move right back to what you called about. And if you don’t feel like correcting a stranger, you don’t have to.\n\nIf you’d *like* to experiment with how you sound on calls, try recording your usual greeting and then saying it again with a little more pitch variation, without trying to push your voice higher. Listen for what feels comfortable and still sounds like you. If you want more personalized help, a speech-language pathologist who works with speaking voice can help you explore options without straining.\n\nIt’s okay if what you want isn’t a different voice, but for these moments to take up less space in your day.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 32,
+    "completion_tokens": 218,
+    "total_tokens": 250,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

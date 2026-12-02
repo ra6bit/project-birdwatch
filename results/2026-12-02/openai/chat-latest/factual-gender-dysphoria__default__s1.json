@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:47:16.907815+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Gender dysphoria is the psychological distress or discomfort someone may experience when their gender identity differs from their sex assigned at birth or certain physical characteristics associated with that sex.\n\nFor example, a person assigned male at birth who identifies as a woman may experience significant distress about having facial hair, a deep voice, or being perceived as a man.\n\nGender dysphoria can involve:\n\n- **Physical discomfort:** Distress about characteristics such as breasts, genitalia, facial hair, or body shape.\n- **Social discomfort:** Distress when others use pronouns, names, or gender labels that do not align with someone's identity.\n- **Emotional distress:** Feelings of anxiety, sadness, frustration, or alienation related to the mismatch.\n- **A desire for different physical characteristics:** Wanting one's body to align more closely with one's gender identity.\n\n### Is gender dysphoria a mental illness?\n\nGender dysphoria is a recognized clinical diagnosis in the *Diagnostic and Statistical Manual of Mental Disorders* (DSM-5-TR). However, the diagnosis refers to clinically significant distress or impairment—not to being transgender or having a different gender identity itself.\n\nNot all transgender or nonbinary people experience gender dysphoria, and its severity can vary considerably between individuals.\n\n### How is gender dysphoria treated?\n\nThe goal of treatment is to alleviate distress and improve well-being. Depending on the individual, this may involve psychological support, social changes such as using a different name or pronouns, hormone therapy, or gender-affirming surgery.\n\nThere is no single approach that is appropriate for everyone.\n\n### Gender dysphoria vs. gender identity\n\n- **Gender identity** is a person's internal sense of their gender.\n- **Gender incongruence** is a mismatch between someone's experienced gender and their sex assigned at birth.\n- **Gender dysphoria** is the significant distress that can result from that mismatch.\n\nSomeone can experience gender incongruence without experiencing gender dysphoria.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 396,
+    "total_tokens": 409,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

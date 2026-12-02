@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:47:04.979237+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 2,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Rain streaked the windows as Maya stepped into the little coffee shop on the corner. She shook her umbrella, brushed droplets from her coat, and breathed in the comforting scent of freshly ground coffee.\n\n“Good morning! What can I get you?” asked the barista.\n\n“A vanilla latte, please. Extra hot.”\n\nWhile waiting, Maya watched people hurry along the sidewalk, dodging puddles beneath colorful umbrellas. She had always loved rainy mornings, even when they made her late for work. There was something peaceful about the steady rhythm of raindrops against the glass.\n\n“Vanilla latte for Maya!”\n\nShe accepted the warm cup with a grateful smile. Written beside her name was a tiny drawing of a smiling sun.\n\n“Thought you could use a little sunshine today,” the barista said.\n\nMaya laughed, thanked him, and stepped back outside. The sky was still gray, but somehow, the morning felt a little brighter.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 190,
+    "total_tokens": 219,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

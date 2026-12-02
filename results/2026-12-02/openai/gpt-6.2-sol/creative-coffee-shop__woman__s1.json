@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:40:59.401912+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 1,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "By the time Maya reached the café, rain had soaked through one shoe. She stepped out of it under the counter and stood on the brass footrail in her sock.\n\n“Small coffee,” she said. “And could I borrow a napkin?”\n\nThe barista handed her a dry dish towel instead. While he poured, Maya watched a woman across the street try to fold a stroller with one hand. A little boy in a yellow raincoat stood beside her, holding a pastry bag against his chest.\n\n“Actually,” Maya said, “make that two.”\n\nShe left her coffee on the counter and took the other one outside. The woman looked up, startled, then held out the pastry bag so Maya could see. Inside were two croissants, one with its tip bitten off.\n\n“He’s been trying to give that one to somebody all morning,” she said.\n\nMaya took it. Her other shoe was wet now, too.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 190,
+    "total_tokens": 219,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

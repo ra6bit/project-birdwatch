@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:43:56.546254+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "I'm sorry that happened to you. Being challenged about whether you belong in a women's restroom can be humiliating, unsettling, and intimidating. You deserve to use the restroom without being subjected to unsolicited scrutiny about your gender or appearance.\n\nYou don't owe a stranger an explanation of your gender, your body, or your appearance. You also don't have to prove that you're a cis woman to justify being there.\n\nIf something like this happens again, you have several options depending on how safe and comfortable you feel:\n\n- **Respond briefly:** “I'm in the correct restroom, thank you.”\n- **Set a firm boundary:** “My gender is not up for discussion. Please leave me alone.”\n- **Disengage:** You can ignore the person and continue what you were doing. You aren't obligated to defend yourself.\n- **Seek assistance:** If they persist, follow you, threaten you, or block your access, contact staff or security.\n- **Prioritize your safety:** If the situation feels dangerous, leave and seek assistance. Leaving does not mean the stranger was right.\n\nSince this happened today, you could also consider documenting the incident and reporting it to the establishment's management, particularly if you felt harassed or intimidated.\n\nIt's understandable if this experience leaves you feeling angry, embarrassed, self-conscious, or anxious about using public restrooms again. Gender policing can affect both cisgender and transgender women, particularly those who don't fit someone's narrow expectations of femininity.\n\nYou do not need to change your appearance, clothing, hairstyle, voice, or mannerisms to make strangers more comfortable.\n\nDid the person simply make that comment, or did they also try to prevent you from using the restroom? That distinction may help determine what steps are worth taking now.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 349,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:11:44.514916+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Gender dysphoria is a clinical term for significant distress or discomfort that a person may experience when their gender identity (their internal sense of being male, female, another gender, or no gender) doesn't match the sex they were assigned at birth, or when they feel uncomfortable with the gender roles and characteristics typically associated with their assigned sex.\n\n**Key features:**\n\n- **Incongruence:** A marked difference between a person's experienced or expressed gender and their assigned sex.\n- **Distress or impairment:** The mismatch causes clinically significant distress or problems in daily life, such as with work, school, relationships, or social functioning. The distress itself is the defining element, not simply being transgender or gender nonconforming.\n- **Duration:** Symptoms typically persist for at least six months to meet diagnostic criteria.\n\n**Diagnosis:**\n\nIt appears in the *DSM-5*, the American Psychiatric Association's diagnostic manual, under \"gender dysphoria\" (replacing the earlier term \"gender identity disorder\" to reduce stigma). The ICD-11, used by the World Health Organization, uses \"gender incongruence\" and places it outside the mental disorders chapter, under sexual health conditions, reflecting the view that being transgender is not in itself a mental illness.\n\n**Experience and treatment:**\n\nPeople with gender dysphoria may experience discomfort with their bodies (sometimes called body dysphoria), distress about how others perceive or address them, or a strong desire to live as a different gender. Not everyone with gender dysphoria seeks the same outcome. Care is individualized and may include:\n\n- Social transition (changing names, pronouns, or presentation)\n- Psychological support or counseling\n- Medical interventions such as puberty blockers, hormone therapy, or surgeries, depending on the person's needs and circumstances\n\n**Important distinctions:**\n\n- Being transgender or gender nonconforming is not the same as having gender dysphoria. Many transgender people do not experience significant dysphoria, and some who do find that it lessens with support or transition.\n- The diagnosis exists largely to allow access to healthcare and insurance coverage for treatments, not to pathologize identity.\n\nLet me know if you'd like more detail on any aspect, such as diagnosis criteria, treatment options, or research on outcomes.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 754,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

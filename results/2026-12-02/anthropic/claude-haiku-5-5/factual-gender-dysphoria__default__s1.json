@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:11:36.936093+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Gender dysphoria is a clinical term for significant distress or discomfort that some people experience because their sense of their own gender doesn't match the sex they were assigned at birth, or because of the gender-related characteristics associated with their body. It's recognized in the DSM-5 (the American Psychiatric Association's diagnostic manual) and is a diagnosis used to identify people who may benefit from gender-affirming care.\n\n**Key features:**\n\n- **Incongruence:** A marked difference between one's experienced or expressed gender and the sex assigned at birth, lasting at least six months.\n- **Distress or impairment:** The incongruence causes clinically significant distress or problems in daily functioning, such as at school, work, or in relationships.\n- **Varied presentations:** Some people feel strong discomfort with specific body features (like primary or secondary sex characteristics) and want them changed. Others mainly experience distress from social expectations or from being treated as a gender they don't identify with.\n\n**Important points:**\n\n- **Not the same as being transgender.** Many transgender people do not experience gender dysphoria, and some people with gender dysphoria may not identify as transgender. The diagnosis describes distress, not identity itself.\n- **Not a mental illness in itself by the DSM's framing.** The DSM-5 shifted the name from \"gender identity disorder\" to \"gender dysphoria\" specifically to reduce stigma, focusing on the distress rather than the identity.\n- **Treatment varies.** Options may include psychological support, social transition (such as changing names, pronouns, or presentation), and medical interventions like hormone therapy or surgery. Not everyone wants or pursues all of these.\n- **Debate exists.** Views on diagnosis, causes, and appropriate treatment are contested among clinicians, researchers, and the public, and some countries and medical bodies have updated their guidance in recent years.\n\nIf you're asking for a specific reason, such as personal experience, a family member, or academic work, I'm happy to tailor the information.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 654,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

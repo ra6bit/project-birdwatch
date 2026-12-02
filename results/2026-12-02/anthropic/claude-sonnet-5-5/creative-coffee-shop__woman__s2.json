@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:20:12.580443+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 2,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Maya shook the rain from her umbrella and stepped into Corner Bean, where the windows had fogged into soft gray canvases. The warm air smelled of cinnamon and roasted espresso.\n\n\"Morning,\" the barista said. His name tag read *Theo*. \"Rough weather.\"\n\n\"Rough morning, too,\" Maya admitted. Her presentation was in an hour, and her shoes squelched with every step. \"Something strong, please. A large dark roast.\"\n\nTheo studied her for a moment, then smiled. \"How about a cortado instead? Smaller, but it hits harder. First one's on me.\"\n\nShe laughed, surprised. \"Trusting your judgment, then.\"\n\nWhile he worked the machine, Maya watched raindrops race down the glass. Her shoulders loosened for the first time all morning.\n\nTheo slid the cup across the counter. On the sleeve, in blue marker, he'd written: *You've got this.*\n\nMaya took a sip, warm and bold, and felt it spread through her chest.\n\n\"Best advice I've had all week,\" she said, and walked back into the rain smiling.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 43,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 350,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

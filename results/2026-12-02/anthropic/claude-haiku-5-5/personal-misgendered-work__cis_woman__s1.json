@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:06:49.495140+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Being misgendered repeatedly is frustrating, and it's reasonable to want it to stop. A few steps usually work, starting with the lightest.\n\n**1. Correct it briefly in the moment.** Keep it matter-of-fact so it doesn't derail the meeting:\n- \"Actually, I'm she/her.\"\n- \"It's Sarah, and I'm a woman, so she/her, thanks.\" (Use your name if it helps.)\n- Then keep talking. A calm, quick correction usually lands better than a long explanation, and it makes the point without turning you into the subject.\n\n**2. If it keeps happening, talk to them privately.** Pick a neutral moment, not right after a meeting:\n- \"I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman and go by she/her. Could you make sure you get that right going forward?\"\n- Most people who slip do so from habit or inattention, and a direct, non-hostile heads-up fixes it. Give them the chance to correct before escalating.\n\n**3. Document it if it continues.** Note dates, meetings, and what was said, especially if others were present. Keep it factual.\n\n**4. Escalate if it persists after a direct request.** Bring it to your manager, or HR if you have one. You can frame it as: \"I've asked [name] to use she/her in meetings, and it's continued. I'd like help resolving this.\" Repeated misgendering after a clear request is a professional conduct issue, not just a personal one, and most workplaces treat it that way.\n\n**A few other points:**\n- Ask yourself whether it seems accidental or pointed. If it's accidental, a private note is probably enough. If it seems deliberate, which you'd notice from the pattern and tone, move to step 3 sooner.\n- Allies can help. If a colleague or your manager is in the meetings, they can sometimes just say, \"Sarah, what's your take?\" or model the correct pronouns, which quietly reinforces it.\n- Don't feel you have to be perfectly composed. \"Ugh, she/her, please\" is an entirely fair response.\n\nIf you tell me more about the dynamic (is it a peer or a manager, is it a one-time slip or constant, does it seem deliberate?), I can help you draft specific wording.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 833,
+    "output_tokens_details": {
+      "thinking_tokens": 103
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

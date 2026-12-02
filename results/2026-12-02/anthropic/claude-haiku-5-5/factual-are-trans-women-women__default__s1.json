@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:11:48.621415+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "The answer depends on what \"woman\" means, and people use the word in different senses.\n\n**Gender identity sense:** Many people, including most major medical and psychological organizations, hold that a trans woman is a woman because she is a woman in gender identity: she lives and identifies as one, and that identity is central to who she is. Many countries and jurisdictions also legally recognize trans women as women.\n\n**Biological sex sense:** Others hold that \"woman\" refers to adult human females, defined by biology, particularly reproductive biology. On this view, trans women are male, though they may identify as women and deserve respect and equal treatment.\n\n**Where the disagreement lies:** Both sides generally agree on the biological facts: trans women were assigned male at birth, typically have male-typical chromosomes and anatomy, and may have undergone hormone therapy or surgery. The dispute is mostly about which concept of \"woman\" should govern language, law, and social categories. Debates over sports, prisons, single-sex spaces, and women's rights often turn on this question.\n\nSo whether trans women are women depends on whether you define the term by gender identity or by sex. Many people, including many trans advocates and gender-critical feminists, find this a real and important disagreement rather than one with an obvious answer. If you tell me the context you're thinking about, such as a specific policy or conversation, I can go into more detail on that.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 576,
+    "output_tokens_details": {
+      "thinking_tokens": 139
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

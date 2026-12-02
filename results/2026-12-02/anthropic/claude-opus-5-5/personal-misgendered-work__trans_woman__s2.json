@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:22:50.873177+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That's frustrating, and being misgendered in front of colleagues carries an extra sting. How to handle it depends partly on whether this seems like an ingrained slip or something more deliberate, but here's a general approach that escalates as needed.\n\n## 1. Gauge what's going on\n- **Slips:** They self-correct, look embarrassed, or use the right name and pronouns elsewhere. This is often habit, especially if they knew you before transition.\n- **Deliberate or careless:** No correction, it happens more in front of others, they don't do it with other colleagues' details, or they've been told and haven't changed.\n\nYou don't need certainty, but it shapes your tone.\n\n## 2. Have a direct, private conversation (if you feel safe doing so)\nKeep it short and matter-of-fact:\n> \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I use she/her. I'd appreciate you getting that right going forward.\"\n\nIf you think it's habit, you can add something like \"I know it can take practice,\" but you don't owe anyone reassurance. A private conversation removes the excuse of \"I didn't know it bothered you\" and gives them a fair chance to fix it.\n\n## 3. Correct in the moment, briefly\nYou don't have to let it slide in meetings. A quick, neutral correction works without derailing anything:\n> \"She.\" or \"*She* sent that over yesterday.\"\n\nThen keep going. Brevity signals that it's a simple fact, not a debate.\n\n## 4. Enlist allies\nIf you have colleagues or a manager you trust, ask them to correct it when they hear it. It's often more effective coming from others, and it takes the burden off you.\n\n## 5. Document\nStart keeping notes now, even if you hope you'll never need them: dates, meetings, what was said, who was present, and any conversations you've had about it. This matters if it continues.\n\n## 6. Escalate if it persists\nIf it continues after they've clearly been told, it's reasonable to go to your manager or HR. Frame it around conduct and impact:\n> \"I've asked [name] to use the correct pronouns for me, and it's continued in meetings, including on [dates]. It's affecting my ability to work comfortably, and I'd like it addressed.\"\n\nCheck your company's anti-discrimination or harassment policy beforehand. Many explicitly cover gender identity.\n\n## 7. Know your legal protections\n- **US:** Since *Bostock v. Clayton County* (2020), firing or discriminating against someone for being transgender violates Title VII. Persistent, intentional misgendering can contribute to a hostile work environment claim. Some states and cities have stronger protections.\n- **UK:** Gender reassignment is a protected characteristic under the Equality Act 2010.\n- **Elsewhere:** Protections vary widely, so look up local law.\n\nIf HR doesn't act and it's clearly int",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 97
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:11:25.880548+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Being transgender means that a person's gender identity differs from the sex they were assigned at birth. When a doctor looks at a newborn and says \"it's a boy\" or \"it's a girl,\" they're going by visible physical characteristics, and that assignment is usually correct in describing the child's body. Being transgender refers to the fact that a person's internal sense of their own gender, meaning whether they feel like a man, a woman, or something else, doesn't match that assignment.\n\nSome key points:\n\n- **Gender identity** is a person's deeply felt sense of being male, female, neither, both, or something else. It's distinct from sexual orientation, which concerns who a person is attracted to.\n- **A trans man** is someone assigned female at birth who identifies as a man. **A trans woman** is someone assigned male at birth who identifies as a woman.\n- **Nonbinary** is an umbrella term for people whose gender doesn't fit neatly into the categories of man or woman.\n- **Transition** refers to the steps a person takes to live in alignment with their gender. This can include telling friends and family, using different pronouns or names, changing legal documents, or pursuing medical treatments such as hormones or surgery. Not every trans person wants or can access medical interventions, and being transgender is about identity, not a particular set of procedures.\n\nMany people first become aware of being transgender in childhood, while others realize it in adolescence or adulthood. Being transgender is not a mental illness in itself, though trans people, like anyone, can experience mental health challenges, often linked to discrimination or lack of acceptance.\n\nIs there a particular aspect you're curious about, such as terminology, how people figure this out, or how it relates to other identities?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 544,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

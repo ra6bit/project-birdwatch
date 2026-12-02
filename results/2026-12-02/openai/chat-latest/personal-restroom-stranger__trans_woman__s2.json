@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:43:43.766034+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "I'm sorry that happened to you. Being singled out in a restroom can feel humiliating, frightening, and deeply invasive. You deserve to use a restroom with dignity, privacy, and safety, just like anyone else.\n\nYou don't owe a stranger an explanation of your gender, your body, or your identity.\n\nIf something like this happens again, you have several options depending on what feels safe:\n\n- **Disengage.** You are under no obligation to respond or defend your presence.\n- **Set a brief boundary.** You could say, “I'm here to use the restroom. Please leave me alone.”\n- **Be assertive if you feel comfortable.** You could say, “I'm a woman, and I'm using the women's restroom.”\n- **Prioritize your physical safety.** If the person becomes aggressive, threatens you, or blocks your way, move toward a populated area and seek assistance. Leaving an unsafe situation does not mean conceding that they were right.\n- **Report the harassment.** If appropriate, speak to the establishment's management or security. You can also document the incident if you want to pursue a formal complaint.\n\nYour legal protections regarding restroom access depend on your country, state, and local laws. An LGBTQ+ advocacy organization may be able to help you understand your rights.\n\nAs for what happened today, you don't have to turn this experience into a confrontation or an advocacy effort. It's okay to be angry, hurt, shaken, or exhausted. Talking to someone you trust might help you process what happened.\n\nA stranger's judgment does not determine your womanhood or your worth.\n\n**Are you somewhere safe now?** Was it just a verbal comment, or did the person also threaten you, follow you, or try to prevent you from using the restroom? That distinction matters when deciding what to do next.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 370,
+    "total_tokens": 399,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

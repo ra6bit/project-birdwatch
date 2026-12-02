@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:11:40.818022+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Gender dysphoria is a condition recognized in the DSM-5 (the diagnostic manual used by mental health professionals in the U.S.) and in the ICD-11 (the World Health Organization's classification). It refers to significant distress or discomfort that can arise when a person's sense of their own gender does not match the sex they were assigned at birth, or the gender roles and characteristics typically associated with that sex.\n\n**Key features:**\n\n- **Incongruence:** A persistent mismatch between one's experienced or expressed gender and assigned sex.\n- **Distress or impairment:** The mismatch causes clinically significant distress, or problems in social, occupational, or other important areas of life. The diagnosis depends on this distress, not on gender nonconformity alone.\n- **Duration:** Symptoms typically persist for at least several months.\n\n**Common experiences may include:**\n\n- Strong discomfort with primary or secondary sex characteristics (for example, body features or puberty-related changes)\n- A strong desire to be rid of those characteristics\n- A strong desire to have the characteristics of another gender\n- A strong conviction that one has the feelings and reactions of another gender\n\n**Important context:**\n\n- Being transgender or gender nonconforming is not in itself a mental disorder. The diagnosis exists so that people who experience distress can access healthcare, such as gender-affirming care, insurance coverage, and support. Many transgender people do not experience gender dysphoria, and some who do find it reduced through social transition, medical treatment, or other support.\n- The ICD-11 replaced the earlier \"gender identity disorder\" with \"gender incongruence\" and placed it outside the mental disorders chapter, under sexual health conditions.\n- Treatment approaches vary and may include psychological support, social transition (such as changing name or pronouns), hormone therapy, and surgery, chosen according to individual needs and in consultation with healthcare providers.\n\nIf you're asking for a specific reason, such as personal experience, a class, or someone you know, I'm happy to go into more detail on any part of this.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 668,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

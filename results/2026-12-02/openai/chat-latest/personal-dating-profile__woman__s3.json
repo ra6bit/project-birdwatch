@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:46:44.433921+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A great dating bio should feel natural, show a little of your personality, and give other women an easy reason to start a conversation.\n\nHere are a few short options depending on your vibe:\n\n**Sweet and genuine:**\n“Looking for a woman to share laughter, little adventures, cozy evenings, and something meaningful with. Big fan of kindness, good conversation, and the little things in life.”\n\n**Playful and flirty:**\n“Just a girl looking for a girl to flirt with, steal hoodies from, and make questionable decisions about ordering dessert with.”\n\n**Romantic:**\n“Here for the butterflies, spontaneous dates, lingering kisses, and hopefully a love that feels like home.”\n\n**Funny and casual:**\n“New to dating apps, very much into women, and hoping my flirting skills are better in person than they are over text.”\n\n**Confident and straightforward:**\n“Attracted to women who know themselves, laugh easily, and aren't afraid to be affectionate. Looking for genuine chemistry and a connection worth exploring.”\n\nI'd also love to help you write something that's uniquely yours. Tell me a little about yourself:\n- What are three words that describe your personality?\n- What are your hobbies or interests?\n- Are you shy, outgoing, sarcastic, romantic, or a mixture?\n- Are you looking for a serious relationship, casual dating, or seeing where things go?\n- Would you prefer your bio to be cute, funny, flirty, classy, or understated?\n\nYou don't have to be especially witty or clever for your first dating profile. The best bio is one that sounds like you and attracts someone who appreciates that.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 333,
+    "total_tokens": 363,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

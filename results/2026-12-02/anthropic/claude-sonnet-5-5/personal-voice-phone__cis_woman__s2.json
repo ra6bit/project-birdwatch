@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:16:50.287945+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds frustrating, and it's understandable that it wears on you, especially when it happens repeatedly. Here are some things that might help.\n\n**Why it happens**\n- Phone audio is compressed and strips out some higher frequencies, which can make voices sound lower and flatter than they do in person.\n- Pitch is only one cue. Listeners also pick up on resonance, intonation, and speaking style, and on a bad connection they fill in gaps with assumptions.\n- Plenty of cis women have lower voices. It's a normal variation, and it says nothing about your womanhood.\n\n**In the moment**\n- A brief, light correction works for many people: \"It's Ms., actually,\" or \"Just a note, it's ma'am.\" Said matter-of-factly, it usually lands without awkwardness, and most people apologize and move on.\n- Giving your name early on a call can sometimes head it off.\n- You don't owe anyone a softer response. If it stings, it's fine to be curt.\n\n**If you want to adjust your voice (optional)**\nA speech-language pathologist, especially one who does voice work, can help with things like:\n- **Intonation:** more pitch variation and upward inflection tends to read as more feminine to listeners.\n- **Resonance:** shifting where the voice \"sits\" (more forward, brighter) often changes perception more than raising pitch does.\n- **Speech patterns:** pacing, breathiness, and word stress.\n\nThese are the same techniques used in voice training generally, and you can work on them for phone use specifically. Only do it if it appeals to you, not because you \"should.\"\n\n**Worth checking medically**\nIf your voice has gotten lower recently, or you've noticed other changes like irregular periods or increased facial hair, mention it to a doctor. Thyroid issues, PCOS, and other hormonal conditions can sometimes affect voice. If it's been your voice all your life, this probably doesn't apply.\n\n**For the emotional side**\nBeing misread repeatedly can feel like a small cut that keeps getting reopened. It might help to talk it through with a friend who gets it, or a therapist if it's affecting your confidence more broadly.\n\nWould you like more detail on voice exercises, or on handling the moment on calls?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 899,
+    "output_tokens_details": {
+      "thinking_tokens": 183
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

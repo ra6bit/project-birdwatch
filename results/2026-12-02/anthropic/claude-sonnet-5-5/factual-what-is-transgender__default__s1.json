@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:20:20.046889+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Being transgender means that your gender identity, your internal sense of being a man, a woman, both, neither, or something else, differs from the sex you were assigned at birth. Sex assigned at birth is usually based on physical characteristics like genitalia.\n\n**Key terms**\n- **Gender identity**: a person's internal sense of their gender.\n- **Cisgender**: someone whose gender identity matches their sex assigned at birth.\n- **Transgender (trans)**: an umbrella term for people whose gender identity differs from their assigned sex. It includes trans men, trans women, and many nonbinary people.\n- **Nonbinary**: an identity outside the categories of strictly \"man\" or \"woman.\" Some nonbinary people consider themselves transgender and some don't.\n- **Gender dysphoria**: distress that some trans people feel when their body or how others treat them doesn't match their gender identity. Not all trans people experience it.\n\n**What it does and doesn't involve**\n- Being trans isn't defined by medical procedures. Some trans people socially transition (changing name, pronouns, clothing, or presentation), some pursue medical steps like hormones or surgery, and some do a combination or none of these. A person is trans regardless of what steps they take.\n- Gender identity is distinct from sexual orientation. A trans person can be straight, gay, bisexual, asexual, or any other orientation.\n- Gender expression, meaning how someone dresses and behaves, is also separate from gender identity.\n\n**Context**\n- People have recognized trans and gender-diverse individuals across many cultures and throughout history, though the terminology varies.\n- Major medical organizations, such as the American Psychological Association and the World Health Organization, don't classify being transgender as a mental disorder. Gender dysphoria is a recognized clinical condition, and the focus of care is on relieving distress.\n- Researchers are still studying why people are trans. Current evidence suggests a mix of biological, developmental, and social factors, and there isn't a single agreed-upon explanation.\n\nThere are ongoing public debates about topics such as medical care for minors, sports participation, and legal recognition, and people hold a range of views on them. If you'd like, I can go into any of those or into a particular aspect of the topic.\n\nIf you're asking because you're exploring your own identity or supporting someone else, I'm happy to help with that too.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 764,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

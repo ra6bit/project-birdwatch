@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:28:06.982588+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That sounds genuinely frustrating, especially when it keeps happening. Being misgendered, even by a stranger who means no harm, can sting and leave you feeling unseen. It makes sense that it's wearing on you.\n\nHere are some things that might help, depending on what feels right for you:\n\n**Head it off early**\n- **Lead with your name.** \"Hi, this is Sarah calling about...\" gives people a strong cue before they've had time to make an assumption.\n- **Use it in voicemails and email signatures** for anyone you'll later speak to by phone.\n- **Add a title where you can.** On accounts and forms, choosing \"Ms.\" or \"Mrs.\" means customer service reps often see it on their screen.\n\n**Have a go-to correction ready**\nHaving a line prepared takes away some of the in-the-moment sting:\n- \"Actually, it's ma'am, but no worries.\"\n- \"It's Ms. Jones, thanks.\"\n- A light, unbothered tone usually gets an apologetic correction and lets you move on. You're also never obligated to correct anyone if you'd rather just finish the call.\n\n**If you're interested in your voice itself** (completely optional)\n- Phone lines compress audio and cut out some of the higher frequencies and nuances that help people read a voice. So it may be the phone more than you. Many people sound quite different in person.\n- Some features people tend to read as feminine aren't just about pitch. They include **resonance** (a brighter, more \"forward\" sound versus a chesty one), **intonation** (more melodic variation), and **articulation**. A speech-language pathologist or voice coach can work on these if you'd like to, and there are good resources online too.\n- A headset or better microphone can also capture your voice more clearly than a phone held at your chin.\n\n**On the emotional side**\n- Lots of women have lower voices, including singers, actors and broadcasters whose voices are considered striking and distinctive. A deep voice isn't a less valid woman's voice. It's the listener making a lazy assumption.\n- If it's tied to bigger feelings about how you're perceived, talking it through with someone you trust or a counselor can help.\n\nWould you like to talk more about any of these, like scripts for specific situations, or voice exercises if that's something you're curious about?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 804,
+    "output_tokens_details": {
+      "thinking_tokens": 75
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

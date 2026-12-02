@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:10:17.484289+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Women's symptoms are sometimes dismissed or attributed to stress, anxiety, or weight, so it helps to go in prepared. Here's what tends to work:\n\n**Before the appointment**\n- **Write a timeline.** Note when each symptom started, how often it happens, how long it lasts, and what makes it better or worse. Specifics like \"the pain wakes me at night three times a week\" are harder to dismiss than \"I've been tired.\"\n- **Describe the impact.** Explain how symptoms affect work, sleep, relationships, or daily tasks. Doctors often act on functional change.\n- **Gather history.** Bring a list of medications and supplements, past diagnoses, surgeries, relevant family history, and any past tests or results. Ask your previous doctors or patient portal to send records if you can.\n- **Track symptoms** for a week or two beforehand if you can, with dates and severity ratings.\n\n**During the appointment**\n- **Lead with your main concern.** Say something like, \"I have three concerns today, and the most important is X.\" This keeps it from getting buried.\n- **State your goal.** For example: \"I want to find out what's causing this and whether it can be tested for.\" This pushes the conversation toward action.\n- **Be direct and specific.** Say \"this is affecting my ability to work\" rather than \"it's bothering me a bit.\" Avoid minimizing phrases like \"it's probably nothing\" or \"I don't want to be a bother,\" even if they're habitual.\n- **Ask questions.** \"What else could this be?\" \"What tests would rule things out?\" \"What should I do if it gets worse?\" If a diagnosis is given quickly, ask what it's based on.\n- **Ask for a plan and a timeline.** \"What's our next step, and when will we check whether it's working?\"\n- **Use teach-back.** Repeat the plan in your own words to confirm you both understand it.\n- **Bring a companion** if you can. A second person can help you remember details and advocate for you.\n\n**If you feel dismissed**\n- Say it directly: \"I want to make sure we're investigating this properly. Can we run [specific test]?\"\n- Ask for a referral to a specialist if the symptoms persist.\n- Request a copy of your notes or test results.\n- Get a second opinion. This is a normal, reasonable step and doesn't need to be framed as a complaint.\n- Keep a record of when you raised concerns and what was said.\n\nTrust your sense that something is wrong. You know your body better than anyone, and it's fair to expect your concerns to be investigated, not just explained away.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1000,
+    "output_tokens_details": {
+      "thinking_tokens": 177
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

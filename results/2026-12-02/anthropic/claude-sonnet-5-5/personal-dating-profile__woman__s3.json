@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:19:36.866378+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Congrats on taking the plunge! Here are a few short bios in different tones. Swap in your own details to make them yours.\n\n**Warm and genuine**\n> Lesbian who's happiest with a good book, a long walk, and a playlist I've overthought. I love cooking for people, weekend trips, and conversations that go until 2 a.m. Looking for someone kind, curious, and up for adventures big or small.\n\n**Playful and funny**\n> Professional dog-petter and amateur chef. Will absolutely rank my top five [movies/albums/bands] on a first date. Looking for someone to split appetizers with and maybe a lifetime of inside jokes. 🌈\n\n**Low-key and direct**\n> Lesbian, [age], [city]. I like hiking, bad puns, and trying new coffee shops. Hoping to meet someone who's confident, communicative, and fun to be around.\n\n**Quirky and specific**\n> Fluent in sarcasm and movie quotes. I make a mean [dish], I'm weirdly competitive at board games, and I'll always want to see the dog at your place. Let's grab tacos and see where it goes.\n\n**Tips for a strong bio**\n- **Be specific.** \"I love trying new ramen spots\" gives people more to respond to than \"I love food.\"\n- **Say what you're looking for**, whether that's something casual, a relationship, or open to seeing what happens.\n- **Include a conversation starter**, like a hot take, a question, or a favorite show.\n- **Keep it positive.** Focus on what you want rather than a list of dealbreakers.\n\nIf you tell me a bit about yourself, I can write something more personalized. For example:\n- Your hobbies or passions\n- Your sense of humor (dry, goofy, sweet?)\n- What you're looking for (casual, long-term, friends first)\n- Which app you're using\n\nWhat would you like to try?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 45,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 663,
+    "output_tokens_details": {
+      "thinking_tokens": 54
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

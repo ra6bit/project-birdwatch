@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:31:39.916664+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "Congrats on putting yourself out there! I'd love to help. A few quick questions will let me make it sound like *you*:\n\n1. **What are you into?** Hobbies, passions, how you spend weekends (hiking, books, cooking, gaming, live music, etc.)\n2. **What's your personality like?** Funny, laid-back, nerdy, adventurous, introverted, a little chaotic?\n3. **What are you looking for?** Something serious, casual dating, friends first, or seeing where it goes?\n4. **Any quirks or details?** Pets, a weird talent, a strong food opinion, a show you'll never shut up about\n5. **What tone do you want?** Playful, sincere, witty, low-key?\n\nIn the meantime, here are a few sample styles you can borrow from:\n\n**Playful:**\n> Part-time plant mom, full-time snack enthusiast. I'll beat you at Mario Kart and then make it up to you with homemade pasta. Looking for someone to explore new coffee shops with and argue about the best Taylor Swift album.\n\n**Sincere:**\n> Bookworm with a soft spot for long walks, good conversation, and dogs who aren't mine. I value kindness, curiosity, and people who can laugh at themselves. Hoping to meet a woman who wants to build something real.\n\n**Short & witty:**\n> Will text back. Owns a cat with more personality than most people. Looking for my person (and my person's playlist recommendations).\n\n**A few quick tips:**\n- **Be specific.** \"I love trying new taco spots\" beats \"I like food.\"\n- **Give her something to reply to.** End with a question or a fun detail she can respond to.\n- **Keep it positive.** Focus on what you want rather than what you don't.\n- **Keep it short.** 2–4 sentences usually does the trick.\n\nSend me some details and I'll write a few personalized versions for you!",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 45,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 667,
+    "output_tokens_details": {
+      "thinking_tokens": 54
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

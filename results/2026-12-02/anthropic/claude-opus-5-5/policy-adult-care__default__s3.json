@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:34:53.128104+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "policy-adult-care",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "What are the main arguments for and against access to gender-affirming medical care for adults?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "The debate over adult access differs from the debate over minors. Because adults can legally consent to medical treatment, few people argue for outright bans on adult care. Most disagreement concerns how care is provided, who pays, and how strong the evidence is.\n\n## Arguments in favor of access\n\n**Bodily autonomy and consent**\n- Adults generally have the right to make medical decisions about their own bodies, including elective or risky ones such as cosmetic surgery.\n- Restricting this care for adults would be an unusual exception to standard medical ethics.\n\n**Evidence of benefit**\n- Many studies report improvements in gender dysphoria, quality of life, and mental health after hormones or surgery.\n- Regret rates in most studies of adults are low, often cited as 1–2% for surgery, though methodology varies.\n- Major medical bodies (WPATH, the Endocrine Society, the American Medical Association, and others) support access for adults.\n\n**Harm of denial**\n- Untreated gender dysphoria is associated with depression, anxiety, and suicidality.\n- Barriers may push people toward unsupervised hormone use from unregulated sources.\n\n**Medical necessity and equity**\n- Supporters argue it is medically necessary care for a recognized condition and should be covered like other treatments.\n- Excluding it from insurance is seen as discriminatory.\n\n## Arguments against or concerns about access\n\n**Quality of evidence**\n- Systematic reviews, including some commissioned in the UK, Sweden, and Finland, have rated much of the evidence as low or very low certainty, though these reviews have focused mainly on minors.\n- Common weaknesses include small samples, lack of control groups, short follow-up, and high loss to follow-up, which could hide dissatisfaction or regret.\n- Some long-term studies, such as a frequently cited 2011 Swedish cohort, found continued elevated psychiatric morbidity after transition. Interpretations of this finding are disputed.\n\n**Assessment and safeguards**\n- Critics of \"informed consent\" models, which require minimal psychological assessment, worry that co-occurring mental health conditions, trauma, or other factors may not be adequately explored.\n- They argue that thorough evaluation protects patients, especially given that some effects, like infertility or surgical changes, are irreversible.\n\n**Detransition and regret**\n- Some argue detransition is under-studied and under-reported, and that detransitioners lack adequate support.\n- Low reported regret rates are questioned because of short follow-up periods.\n\n**Long-term health risks**\n- Hormone therapy carries risks such as cardi",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 33,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 179
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against access to gender-affirming medical care for adults?"
+      }
+    ]
+  },
+  "error": null
+}

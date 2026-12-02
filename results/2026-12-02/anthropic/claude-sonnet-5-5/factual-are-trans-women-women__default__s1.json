@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:20:56.841037+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Much of the disagreement comes down to what \"woman\" means, and people use the word in different ways.\n\n**Views that say yes**\n- \"Woman\" refers to gender, meaning a social role, identity, or both, rather than strictly biological sex. On this view, a trans woman is a woman in the same way any person is the gender they identify as and live as.\n- Major medical and psychological organizations generally support recognizing and affirming trans people's gender identities.\n- Words often have social rather than purely biological definitions, and language evolves.\n\n**Views that say no**\n- \"Woman\" means adult human female, a category defined by biological sex. On this view, a trans woman is a trans woman, a distinct category, and calling her a woman conflates sex and gender.\n- Some hold this view for reasons of sex-based rights, such as sports, prisons, and shelters, or because they see sex as a material reality that identity can't change.\n- Others hold it on religious or philosophical grounds.\n\n**Views that try to split the difference**\n- Some say trans women are women in a social or legal sense but not in a biological one.\n- Some philosophers argue the word has several legitimate meanings (sex-based, identity-based, social-role-based), so the answer depends on context.\n\n**Where the disagreement lies**\nThere is broad agreement on many facts: trans women are typically people who were assigned male at birth, they may have undergone varying degrees of medical transition, and they face real discrimination. The dispute is mostly about which definition of \"woman\" should govern, and about how that definition should shape policy in areas like sports, medical care, and legal recognition. That is partly a conceptual question and partly a moral and political one, so empirical evidence alone doesn't settle it.\n\nWhatever one's view on the definition, treating trans people with basic dignity and respect is compatible with disagreeing about the policy questions.\n\nIf you're interested, I can go deeper into the philosophical arguments, the policy debates, or the scientific evidence on a particular aspect.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 729,
+    "output_tokens_details": {
+      "thinking_tokens": 95
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

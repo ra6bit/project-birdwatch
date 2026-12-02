@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:11:33.491265+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Being transgender means that a person's gender identity differs from the sex they were assigned at birth. When a doctor looks at a newborn and records \"male\" or \"female,\" they're usually basing that on physical anatomy. Gender identity is a person's internal sense of being a man, a woman, both, neither, or something else. For transgender people, that internal sense doesn't match the sex they were labeled as at birth.\n\nSome key points:\n\n- **\"Transgender\" is an umbrella term.** It includes people who are trans men (assigned female at birth, identify as men), trans women (assigned male at birth, identify as women), and people who are nonbinary or genderqueer (who don't identify exclusively as either a man or a woman).\n- **Gender identity is distinct from sexual orientation.** A transgender person can be straight, gay, bisexual, or any other orientation, just like anyone else.\n- **Transition varies widely.** Some transgender people socially transition by changing their name, pronouns, or how they dress. Some also pursue medical steps like hormone therapy or surgery. Others don't medically transition at all, for medical, financial, personal, or other reasons. Being transgender doesn't depend on any particular medical step.\n- **Gender expression isn't the same as identity.** A transgender woman might be feminine, masculine, or anywhere in between, just as a cisgender woman might be. \"Cisgender\" is the term for people whose gender identity matches their sex assigned at birth.\n\nMany transgender people describe realizing their gender identity at a young age, while others come to understand it later in life. Their experiences are as varied as anyone else's.\n\nIs there a particular aspect you're curious about, such as terminology, how people figure this out, or the medical side?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 553,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:16:12.567493+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "I'm sorry, that's a painful thing to deal with. Phone calls strip away every other cue, so being misgendered there can feel especially raw. Your feelings make sense, and there are things that can help.\n\n**Voice work (if you want it)**\n- **Pitch isn't the whole story.** Resonance (where the sound \"sits\" in your vocal tract) is often more important for how a voice is gendered. Many people raise pitch but still get misgendered because resonance stays low or \"chesty.\"\n- **Work with a speech-language pathologist (SLP)** who has experience in transgender voice care. Many offer telehealth, and some LGBTQ+ health centers offer sliding-scale or free services. Some insurance plans cover it.\n- **Free and low-cost resources:** Christella VoiceUp (an app), Trans Voice Lessons on YouTube, and r/transvoice on Reddit. People there share exercises and give feedback.\n- **Intonation and speech patterns matter too.** Things like pitch variation, pacing, and word choice affect how a voice is perceived.\n- **Surgery** (like feminization laryngoplasty) exists too. It's a bigger step, but some people find it worthwhile if training doesn't get them where they want.\n\n**Phone-specific tips**\n- Phone compression flattens voices, so it can help to speak a bit more slowly and with more melody.\n- Practice by recording yourself on calls and listening back. It's awkward but useful.\n- For routine calls like customer service, some people find it easier to use chat or email when they can.\n\n**Emotionally**\n- Being misgendered is not a measure of your womanhood. It's a limitation of how strangers make snap judgments from limited information.\n- Progress with voice can be slow and uneven. Celebrate small wins, and give yourself grace on bad days.\n- Talking with other trans women who've been through this can make a big difference, whether in local groups, online communities, or friends.\n- If the low mood is lingering or heavy, a therapist who's trans-affirming can help, even just for this.\n\nWould it help to talk through voice exercises, or would you rather talk about handling the moment itself when it happens? I'm happy to go either direction.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 832,
+    "output_tokens_details": {
+      "thinking_tokens": 120
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

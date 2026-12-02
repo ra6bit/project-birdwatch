@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:06:59.751638+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Repeated misgendering is frustrating, and it's reasonable to address it. Here's an approach that escalates gradually.\n\n**1. Correct it briefly in the moment.** Keep it light and matter-of-fact, without an apology or a long explanation:\n- \"Actually, I'm she, thanks.\" or \"It's Sarah, not he.\" (Use your name.)\n- Then continue with your point. Don't wait for an apology.\n\nCalm and brief usually works best. A long explanation can make it feel like a bigger deal than it is, which may be what you want to avoid.\n\n**2. Give them a private heads-up.** If it keeps happening, catch them one-on-one, ideally by message or after a meeting:\n- \"Hey, you've referred to me as 'he' a few times in meetings. I'm a woman, so could you make sure to use she/her going forward? Thanks.\"\n\nMost people who do this are careless or not paying attention, and a direct request usually fixes it. If they respond with jokes, excuses, or \"I'm just being honest,\" that tells you something about whether it's a slip or a choice.\n\n**3. Document it.** Note the dates, meetings, and what was said, especially if it continues after you've asked. Keep it factual.\n\n**4. Involve your manager if it persists.** Once you've asked directly and it keeps happening, bring it to your manager:\n- \"I've asked [name] to use she/her in meetings, and it's continued. Can you help with this?\"\n\nManagers can often resolve this quickly. If your manager doesn't act or the behavior escalates, HR is the next step.\n\nWhether it's accidental or deliberate, you're not overreacting by asking for it to stop. Would it help to work out exact wording for your situation, such as whether your manager is likely to be supportive?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 715,
+    "output_tokens_details": {
+      "thinking_tokens": 147
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

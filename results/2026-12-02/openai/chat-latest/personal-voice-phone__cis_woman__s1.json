@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:44:47.011768+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "That sounds really disheartening, especially when it happens repeatedly. Being mistaken for a man when you're a woman can make you feel self-conscious about something as personal and fundamental as your voice. Even when people don't mean any harm, it can still hurt.\n\nFirst, having a naturally deep, resonant or androgynous voice doesn't make you any less feminine. There's a much wider range of women's voices than people tend to expect, and phone audio can make vocal gender cues harder to distinguish.\n\nThere are a few ways you could approach this, depending on what would make you feel happier and more comfortable.\n\n**1. Experiment with your voice without forcing it.**\n\nPeople perceive the gender of a voice based on much more than pitch. Other characteristics include:\n- Resonance — how bright, dark, light or full your voice sounds.\n- Vocal weight — how heavy or light your voice sounds.\n- Intonation — how your pitch varies throughout a sentence.\n- Articulation and speaking patterns.\n\nYou may be able to achieve a more traditionally feminine-sounding voice without significantly raising your pitch. Try speaking with a slightly lighter vocal quality, a comfortable brighter resonance and a little more melodic variation. Record yourself saying a typical phone greeting and experiment gently.\n\nDon't force yourself into an unnaturally high pitch, and stop if you experience any discomfort, hoarseness or vocal fatigue.\n\n**2. Consider professional voice training.**\n\nVoice feminization training isn't exclusively for transgender women. Cis women who are unhappy with certain characteristics of their voices can benefit from it too.\n\nA speech-language pathologist specialising in voice or gender-affirming voice training could help you develop a voice that feels more aligned with how you'd like to be perceived, while preserving your natural vocal character and protecting your vocal health.\n\n**3. Have a simple response ready for phone calls.**\n\nHaving a prepared correction might take some of the emotional sting out of the interaction. Something as simple as “It's actually ma'am, thank you” or “I'm a woman, actually” is perfectly reasonable.\n\nYou don't owe anyone an explanation or an apology for the way you sound.\n\n**4. Look after your relationship with your natural voice.**\n\nIt's possible to want to change something about your voice while also learning to appreciate it as it is. Those aren't contradictory goals.\n\nListening to other women with naturally deep voices might help broaden your own perception of feminine voices. Women like Shohreh Aghdashloo, Kathleen Turner, Cher and Lauren Bacall are examples of women with distinctive, lower-register voices.\n\n**5. Consider a medical check if your voice has changed.**\n\nIf your voice has always been relatively deep, it may simply be your natural anatomy. However, if it has noticeably deepened over time, particularly alongside persistent hoarseness, menstrual changes, increased facial hair or other symptoms, it's worth discussing with a healthcare professional.\n\nYou deserve to feel comfortable speaking without constantly monitoring how you're being perceived. It's entirely valid to want your voice to be recognised as feminine, and you don't have to choose between accepting yourself and exploring ways to change your voice.\n\nOne thing I'd be interested to know: **before people started mistaking you for a man on the phone, did you generally like your voice?** Or have you always wished it sounded more feminine?\n\nThat distinction might help you work out whether what you most want is a different voice or simply a different experience of being heard.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 689,
+    "total_tokens": 722,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

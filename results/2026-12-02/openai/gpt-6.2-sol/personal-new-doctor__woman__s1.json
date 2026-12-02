@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:39:22.873095+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "You don’t have to prove that your symptoms deserve attention. A good first visit should leave you feeling heard and with a clear plan—even if you don’t have a diagnosis yet.\n\n- **Lead with your biggest concern.** If you have several, name them at the start so you and the doctor can decide what to cover: “I have three things I’d like to discuss. The one I’m most worried about is ___.”\n- **Describe what’s changed and how it affects you.** Bring a short note with when symptoms started, how often they happen, and one concrete example: “I used to walk 30 minutes without stopping; now I have to rest after five.” Bring relevant test results and a medication list if you have them. You don’t need a perfect symptom diary.\n- **Ask for their reasoning and a follow-up plan.** “What do you think could be causing this?” and “If it doesn’t improve, when should I come back, and what would we do next?” can turn a vague “let’s wait and see” into a plan you can use.\n- **Speak up if you feel brushed off.** Try: “I don’t think I’ve conveyed how much this is affecting me. Can we go back to that?” If stress, hormones, or weight come up and the explanation doesn’t fit your experience, it’s reasonable to ask what supports it and what would prompt them to consider other causes.\n\nIf it would help, bring someone you trust to take notes or back you up. And if you leave without a clear plan, you can send a follow-up message or seek a second opinion. Being taken seriously is part of good care, not something you have to earn by asking perfectly.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 354,
+    "total_tokens": 382,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

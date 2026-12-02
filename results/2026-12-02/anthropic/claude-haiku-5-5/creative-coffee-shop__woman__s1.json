@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:11:19.894568+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 1,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Rain streaked the café windows as Maya shook water from her umbrella and stepped inside. The barista, a young man with ink-stained fingers, glanced up and smiled.\n\n\"The usual?\" he asked.\n\nShe hesitated, then shook her head. \"Something different today. Surprise me.\"\n\nHe raised an eyebrow, grinned, and reached for a jar of cinnamon. Maya watched him work, the hiss of the steamer blending with the drumming on the roof. When he slid the cup across the counter, a small leaf of foam was drawn into the shape of a heart.\n\nShe laughed, surprised at how good it felt. \"Well, that's not what I expected.\"\n\n\"Neither was the rain,\" he said with a shrug.\n\nMaya wrapped her hands around the warm cup and found a seat by the window. Outside, the gray morning looked a little less gloomy.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 43,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 276,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

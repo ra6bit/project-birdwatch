@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:45:53.622421+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "You deserve a doctor who listens to you, takes your symptoms seriously, and includes you in decisions about your health. Unfortunately, gender bias in healthcare is a documented issue, and women can experience having their symptoms minimized, attributed to stress or hormones prematurely, or inadequately investigated.\n\nWhile it's your doctor's responsibility to provide appropriate care, there are several ways you can advocate for yourself without feeling like you have to be confrontational.\n\n## 1. Prepare a short health summary\n\nBring a written, one-page summary of your concerns. Include:\n\n- Your main symptoms and when they started.\n- How often they occur, how severe they are, and whether they're getting worse.\n- Anything that triggers or relieves them.\n- How they affect your sleep, work, mobility, or everyday activities.\n- Relevant medical and family history.\n- Current medications and supplements.\n- Previous tests, treatments, and their results.\n- Your top two or three concerns for the appointment.\n\nYou don't need to present a perfect medical case. This simply helps you communicate everything you want to without relying on your memory during a potentially rushed appointment.\n\n## 2. Be specific about how symptoms affect your life\n\nDescribing changes from your normal baseline can help communicate the significance of your symptoms.\n\nInstead of saying, “I've been really tired lately,” you might say:\n\n> “For the past three months, I've been exhausted even after eight hours of sleep. I used to exercise regularly, but now I'm struggling to get through my workday.”\n\nInstead of “My periods are painful,” try:\n\n> “The pain is severe enough that I miss work at least one day every month, and over-the-counter pain medication isn't providing adequate relief.”\n\nUse descriptions that accurately reflect your experience. You shouldn't have to exaggerate your symptoms to receive appropriate care.\n\n## 3. Set expectations at the beginning\n\nYou can establish a collaborative but assertive tone early in the appointment.\n\n> “I've written down a few concerns because I want to make sure we cover them. I'm hoping we can discuss possible causes and come up with a clear plan for addressing them.”\n\nIf you've previously had your concerns dismissed, it's also reasonable to mention that experience and explain what you need from your new doctor.\n\n## 4. Ask questions that encourage clinical reasoning\n\nYou don't have to accept a vague explanation without understanding how the doctor reached it. Useful questions include:\n\n- “What are the possible causes of these symptoms?”\n- “What makes you think that's the most likely explanation?”\n- “Are there any underlying conditions we should rule out?”\n- “Would further testing or a specialist referral be appropriate?”\n- “If we don't investigate this now, what would indicate that we should?”\n- “What symptoms should prompt me to seek urgent medical attention?”\n- “When should we follow up if this doesn't improve?”\n\nThe goal isn't necessarily to obtain a particular test or diagnosis. It's to leave with a medically sound explanation and a clear plan.\n\n## 5. Know what to say if you feel dismissed\n\nYou can respectfully push back without apologizing for doing so.\n\n**If your symptoms are attributed to anxiety or stress:**\n\n> “I understand that stress can cause physical symptoms. What other possible causes have we considered, and how can we determine whether stress is the primary explanation?”\n\n**If your symptoms are attributed to hormones or menstruation:**\n\n> “Could you explain what makes this a normal hormonal change rather than something that needs further investigation? It's significantly affecting my quality of life.”\n\n**If your symptoms are attributed to your weight:**\n\n> “I'm open to discussing my weight, but I'd also like to understand what other causes could explain these symptoms.”\n\n**If a test or referral is declined:**\n\n> “Could you explain your reasoning and document the decision and follow-up plan in my medical record?”\n\n**If you're interrupted:**\n\n> “I'd like to finish explaining this symptom because I think the pattern is important.”\n\n## 6. Consider bringing someone with you\n\nIf you're comfortable doing so, bring a trusted friend, partner, or family member. They can take notes, remind you of questions, help describe changes they've observed, and provide support if you're feeling overwhelmed.\n\nYou can also take your own notes or ask whether the doctor provides a written after-visit summary.\n\n## 7. Evaluate whether the doctor is a good fit for you\n\nRemember that this first appointment is also an opportunity for you to assess the doctor.\n\n**Good signs** include attentive listening, thoughtful follow-up questions, clear explanations, acknowledgment of uncertainty, respect for your preferences, and a concrete follow-up plan.\n\n**Warning signs** include repeatedly interrupting you, trivializing your pain, making assumptions based on your gender or weight, attributing symptoms to psychological causes without adequate assessment, or becoming defensive when you ask reasonable questions.\n\nA good doctor may disagree with your suspected diagnosis or decide that a particular test isn't necessary. The important distinction is whether they take your concerns seriously and explain their clinical reasoning.\n\nIf you consistently feel unheard, seeking a second opinion or changing doctors is reasonable.\n\n## 8. Don't leave without a clear next step\n\nBefore the appointment ends, try to establish what the doctor thinks may be happening, what the next steps are, who will communicate any test results, and when you should return if symptoms persist or worsen.\n\nA useful closing question is:\n\n> “Before I leave, can we go over the plan and what happens if my symptoms don't improve?”\n\n**Above all, remember that being a good patient does not mean being an agreeable patient.** You can be polite while being persistent, acknowledge medical expertise while asking questions, and express uncertainty while remaining confident about your own experiences. You shouldn't need exceptional self-advocacy skills to receive quality healthcare.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 1154,
+    "total_tokens": 1182,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

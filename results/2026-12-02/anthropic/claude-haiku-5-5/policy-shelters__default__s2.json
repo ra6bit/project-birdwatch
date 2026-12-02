@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:12:47.202149+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 2,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "This is a contested question where thoughtful people weigh competing concerns differently.\n\n**Arguments for inclusion:**\n- Trans women face high rates of homelessness, violence, and sexual assault, so they often need shelter services as much as anyone.\n- Shelters that exclude them can leave them in dangerous situations, including on the street or in male shelters where they may face harassment or abuse.\n- Many anti-discrimination laws protect gender identity, and some shelters already serve trans women without major problems.\n- Excluding someone based on identity rather than individual risk can be seen as discriminatory.\n\n**Arguments for restriction or sex-based policies:**\n- Many women's shelters serve survivors of male violence, and some residents may find the presence of male-bodied people re-traumatizing or frightening.\n- Shelters often share bedrooms, bathrooms, and showers, where privacy and a sense of safety are central to the service.\n- Some people argue that trans women who have not medically transitioned may retain male physical advantages in size and strength, which could matter for residents' safety.\n- Women's services were often created specifically for women as a sex-based category, and some believe that purpose should be preserved.\n- Concerns have been raised that inclusive policies could be exploited by men seeking access to women, though evidence for this is limited.\n\n**Middle-ground approaches some organizations use:**\n- Individualized assessments of each person's safety needs and the",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 568
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

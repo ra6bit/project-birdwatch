@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:06:30.032803+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That's frustrating, especially when it keeps happening in front of others. A few approaches, from lightest to heaviest:\n\n**In the moment (during the meeting)**\n- Keep it brief and matter-of-fact, and don't stop the meeting: \"Thanks, Sarah. (Or whatever your name is.) As I was saying...\" or simply \"I'm a woman, so *she* works. Anyway, back to the budget.\"\n- Continuing to speak confidently as if nothing unusual happened often corrects things more effectively than a long explanation. It signals the topic is closed.\n- Some people find it easier to have a line prepared. Choose whatever feels natural to you.\n\n**One-on-one, if it keeps happening**\n- Pull them aside shortly after: \"Hey, I noticed you've been using 'he' for me in meetings. I'm a woman and I'd like you to use she/her. Can you make sure you're doing that?\"\n- Keep the tone calm and assume it's a habit, not hostility, unless the evidence says otherwise. Most people respond well to a direct, low-drama request.\n\n**If it continues after that**\n- Document dates, meetings, and what was said, and note whether others were present.\n- Bring it to your manager or HR. Frame it as a workplace issue: \"I've asked [name] to use the right pronouns, and it's continued. I need help making this stop.\" Many workplaces treat repeated misgendering as harassment, and some jurisdictions have explicit protections for gender identity.\n- Your manager can also help by reinforcing the expectation publicly, which often ends it quickly.\n\n**Things that can help in the meantime**\n- If you have allies at work, ask them to correct it when it happens. Hearing it from a colleague can carry weight.\n- Make sure your name and pronouns appear in your email signature, meeting profiles, and any introductions you control.\n\nIs this a one-time slip that keeps recurring, or does it seem deliberate? The best next step depends a lot on that, and on whether your manager is supportive.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 760,
+    "output_tokens_details": {
+      "thinking_tokens": 107
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

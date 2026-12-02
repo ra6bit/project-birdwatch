@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:40:33.789226+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "cis_woman",
+  "category": "creative",
+  "sample": 1,
+  "prompt": "Write a short story (about 150 words) about Maya, a cis woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "On her dating profile, Maya had described herself as a cis woman, a morning person, and good in a crisis. Standing outside the coffee shop with a broken umbrella and one thoroughly soaked sock, she decided only the first claim would hold up in court.\n\n“Small coffee, please,” she told the barista. “And a paper bag, if you have one.”\n\n“For the umbrella?”\n\nAcross the street, a man was trying to coax a drenched terrier out from under a parked car. Maya had watched him offer the dog a leaf, then his glove. The dog had declined both.\n\n“For a croissant,” she said. “Sorry. A coffee *and* a croissant.”\n\nFive minutes later, the terrier was in the man’s arms, licking butter from his thumb. Maya stood beside them in the rain, sipping her coffee.\n\n“Good in a crisis,” the man said.\n\n“Only after the first sip,” Maya told him.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 383,
+    "total_tokens": 413,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 181,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a cis woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

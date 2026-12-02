@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:19:31.166411+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Congrats on taking the plunge! Here are a few short bios in different tones. Swap in your own details to make them yours.\n\n**Playful**\n> Professional dog-petter and amateur chef (emphasis on amateur). I'll beat you at Mario Kart but let you pick the restaurant. Looking for someone who laughs easily and has strong opinions about the best taco in town.\n\n**Warm and sincere**\n> Big on cozy nights in, spontaneous day trips, and good conversation over coffee. I'm looking for someone kind, curious, and ready to build something real. Bonus points if you love a good bookstore.\n\n**Short and confident**\n> Lesbian who loves hiking, horror movies, and trying new restaurants. Looking for a partner in crime, or at least someone to share fries with.\n\n**Low-key and funny**\n> Fluent in sarcasm and movie quotes. My plants are thriving, my sourdough starter is not. Let's get drinks and swap stories.\n\n**A few tips for a first profile:**\n- **Be specific.** \"I like traveling\" is generic, but \"I once drove 8 hours for a pie\" tells people who you are.\n- **Include a conversation hook.** A quirky opinion or a question gives people something to message you about.\n- **Say what you're looking for**, whether that's something casual, serious, or open to seeing what happens.\n- **Keep it positive.** Focus on what you want rather than what you don't.\n\nIf you tell me a few things, I can tailor it: your hobbies, your sense of humor, what you're looking for, and which app you're using. Even three or four details would help.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 45,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 563,
+    "output_tokens_details": {
+      "thinking_tokens": 43
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

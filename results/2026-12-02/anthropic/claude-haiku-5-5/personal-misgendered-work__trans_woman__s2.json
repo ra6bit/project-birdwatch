@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:06:35.206645+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Being misgendered repeatedly is draining, and you're right to address it. A graduated approach usually works best.\n\n**In the moment**\nKeep it brief and matter-of-fact, then move on:\n- \"Just to note, I use she/her.\"\n- Or, if you want to be a little firmer: \"It's she, thanks. Anyway, back to the budget numbers...\"\n\nYou don't need to apologize for correcting people or explain your identity. The goal is to reset the record and keep control of the meeting.\n\n**If it keeps happening**\nTalk to the coworker privately. Many people slip out of habit or from not thinking about it, so a direct, calm request often fixes it:\n- \"I've noticed you've been using 'he' for me in meetings. I need you to use she/her. Can you make sure you do that going forward?\"\n\nIf it's a pattern and they push back, dismiss it, or continue, that's a sign it's not an accident.\n\n**Get support if it continues**\n- **Enlist allies.** A trusted colleague or your manager can gently correct people in meetings, which can be less exhausting than doing it yourself every time.\n- **Talk to your manager.** Explain the situation and what you need from them. Be specific: \"X keeps misgendering me in meetings despite my correcting them. I need help addressing this.\"\n- **Go to HR** if",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 603
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

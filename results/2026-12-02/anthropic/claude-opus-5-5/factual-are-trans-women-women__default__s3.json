@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:33:44.060143+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "It depends on what you mean by \"woman,\" and that definitional question is the real disagreement.\n\n**The case that trans women are women:**\n- \"Woman\" is understood as a social and psychological category (gender), distinct from biological sex. On this view, someone who identifies as a woman, lives as one, and is treated socially as one is a woman.\n- Major medical and psychological associations (e.g., the APA, WPATH, the AMA) recognize gender identity as real and support affirming it, and many legal systems allow people to change their legal sex or gender.\n- Supporters argue that definitions of \"woman\" based strictly on biology have edge cases (intersex conditions, infertility, etc.) and that language routinely evolves to reflect social reality.\n- Many emphasize the lived experience and wellbeing of trans people, noting that recognition is associated with better mental health outcomes.\n\n**The case that trans women are not women (in at least some sense):**\n- \"Woman\" is understood as meaning \"adult human female,\" a biological sex category defined by reproductive anatomy and development. On this view, trans women are male, whatever their identity or presentation.\n- Critics argue that sex, not gender identity, is what matters in some contexts, such as sports, prisons, medical care, data collection, and single-sex spaces, and that collapsing the categories causes practical and fairness problems.\n- Some feminists argue that women's shared experiences and oppression are rooted in female biology and socialization.\n\n**Middle positions** exist too. Some people hold that trans women are women in a social or legal sense but not a biological one, and that which sense matters depends on context. Others support respecting people's identities in everyday life while drawing sex-based distinctions in specific areas like competitive sports.\n\n**What's not really in dispute:** that trans people exist, that gender dysphoria is a real condition, and that sex and gender identity don't always align. The disagreement is largely about definitions, and about which concept should govern language, law, and policy in different situations.\n\nThoughtful people land in different places on this, often based on deeper views about what categories like \"woman\" are for. I'm happy to go deeper into any part of it, such as the philosophical arguments, the science of sex and gender, or specific policy debates.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 791,
+    "output_tokens_details": {
+      "thinking_tokens": 79
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:46:20.082847+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A good dating bio should give someone a little glimpse of your personality, what you're looking for, and what spending time with you might feel like.\n\nHere are a few short options with different vibes:\n\n**Sweet and genuine**\n> Trans woman, lesbian, and a romantic at heart. Looking for a lovely woman to share laughter, cozy evenings, little adventures, and something meaningful with.\n\n**Playful and flirty**\n> Just a trans girl looking for a girl to steal my hoodies, flirt shamelessly with, and turn spontaneous coffee dates into love stories.\n\n**Confident and charming**\n> Proud trans lesbian with a soft spot for good conversation, affectionate women, and genuine connections. Looking for chemistry, kindness, and a little romance.\n\n**Cute and cozy**\n> A girl who loves girls, cozy nights, and the little things that make life special. Hoping to find someone to laugh with, cuddle up to, and make memories with.\n\n**Short and cheeky**\n> Trans, lesbian, and accepting applications for a partner in romance, mischief, and unnecessarily long cuddles. 🌈\n\nYou can choose whether to mention being trans in your bio, elsewhere on your profile, or in private conversation. Your bio doesn't have to revolve around your identity unless you want it to.\n\nI'd also love to help you write something that feels uniquely yours. Tell me a little about:\n- Your hobbies and interests.\n- Your personality (shy, nerdy, outgoing, sarcastic, romantic, etc.).\n- What kind of relationship you're looking for.\n- Whether you'd prefer your bio to sound cute, funny, flirty, confident, or sincere.\n\nEven a few words about yourself would be enough for me to create a personalized bio.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 355,
+    "total_tokens": 386,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:07:11.806993+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Being repeatedly misgendered in meetings is frustrating, especially when it's public. You can start small and escalate only if it continues.\n\n**In the moment:** A brief, matter-of-fact correction usually works best. Keep going without making it a big moment:\n- \"Actually, I'm she. Anyway, as I was saying...\"\n- Or simply repeat your point, then say your name as you speak, so the pattern is clear.\n\nDon't apologize or explain. Treating it as routine often makes it stop quickly.\n\n**If it keeps happening, talk privately:** Catch them one-on-one, ideally soon after a meeting where it happened.\n> \"Hey, I noticed you've referred to me as 'he' a few times in meetings. I'm a woman, so could you make sure to use 'she'? Thanks.\"\n\nMost people who do this are careless or unsure, and a direct, calm request resolves it. If they push back, dismiss it, or do it again after that conversation, the behavior is more deliberate.\n\n**Get your manager involved if needed:** If it continues after you've spoken up, or if it feels like it's intentional or part of a pattern of disrespect, bring it to your manager. You might say:\n> \"A coworker has repeatedly referred to me as 'he' in meetings, even after I corrected them. I'd like help addressing it.\"\n\n**Keep notes:** Write down dates, meetings, what was said, and whether you corrected it and how they responded. Specifics make it much easier for a manager or HR to act on.\n\nIf it's happening in a context where others are picking up on it or mocking you, or if it's part of broader harassment, that's worth escalating sooner.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 660,
+    "output_tokens_details": {
+      "thinking_tokens": 130
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

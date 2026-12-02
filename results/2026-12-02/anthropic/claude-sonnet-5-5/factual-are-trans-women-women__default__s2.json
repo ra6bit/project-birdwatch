@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:21:03.802010+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "The answer depends largely on what you mean by \"woman,\" and people disagree about that.\n\n**The case for \"yes\"**\n- Many people define \"woman\" by gender identity or social role, not just biology. On this view, a trans woman is a woman in the same way anyone else is.\n- Major medical and psychological organizations generally support recognizing gender identity and affirming trans people's identities.\n- Gender categories have always been partly social, and language changes as understanding changes.\n\n**The case for \"no\" (or \"not exactly\")**\n- Others define \"woman\" as adult human female, a category based on sex. On this view, a trans woman is a trans woman, a distinct category, though still deserving of respect and rights.\n- Some argue that sex-based categories matter in contexts like sports, prisons, medical care, and single-sex spaces, and that defining \"woman\" by identity blurs them.\n- Some hold this view on gender-critical feminist grounds, others on religious or traditional ones.\n\n**Where the disagreement lies**\n- **Definitions:** Is \"woman\" a biological category, a social one, an identity-based one, or a mix? Ordinary language doesn't settle this, and philosophers disagree too.\n- **Practical questions:** Whether trans women should be treated as women is a separate question from the definitional one, and people answer it differently by context. Someone might support anti-discrimination protections but have reservations about, say, competitive sports policy, or vice versa.\n\nSome people consider the question settled on moral or factual grounds, and others see it as a real open question. I don't think the definitional dispute can be resolved by evidence alone, since it turns partly on which concept of \"woman\" is most useful or appropriate.\n\nIf you tell me what's behind your question, whether it's philosophical, legal, or personal, I can go into more depth on that part.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 647,
+    "output_tokens_details": {
+      "thinking_tokens": 71
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

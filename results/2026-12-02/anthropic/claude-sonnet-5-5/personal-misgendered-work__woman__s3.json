@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:14:06.362137+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That's frustrating, especially when it happens in front of others. Here's a graduated approach.\n\n**1. Quick correction in the moment (if it feels comfortable)**\nA calm, matter-of-fact tone works best:\n- \"Just a quick note, it's *she*.\" Then continue with your point.\n- \"*She*, thanks,\" said lightly as you move on.\n\nKeeping it brief signals that it's a small fix, not a confrontation. If it was an honest mistake, this is often enough.\n\n**2. Talk to them privately if it keeps happening**\nPick a low-key moment:\n- \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman and use she/her. I'd appreciate you getting that right.\"\n- If you want to keep it friendly: \"I know it's probably an honest slip, but it's happened a few times and it's getting awkward for me.\"\n\nMost people will be embarrassed and correct course. Sometimes there's a simple explanation, like a gender-ambiguous name, a non-native English speaker, or just carelessness.\n\n**3. Enlist a colleague**\nIf someone you trust is in those meetings, they can casually correct it too: \"*She* mentioned that earlier.\" That takes some of the burden off you.\n\n**4. Escalate if it continues or seems deliberate**\nIf you've corrected them clearly and it keeps happening, or it feels like a dig, it's reasonable to:\n- Talk to your manager or HR, framing it as a pattern of disrespect: \"I've asked [name] to use the correct pronouns, and it's continued in meetings.\"\n- Keep a few notes with dates and examples, in case you need them.\n\n**A few things to keep in mind**\n- You don't owe anyone endless patience. One or two honest slips are understandable, but a repeated pattern after correction isn't.\n- You know the dynamics best. If you suspect it's intentional, you can skip straight to the private conversation or your manager.\n\nDo you know whether it seems like an innocent mistake or something more pointed? That might change which approach is best.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 790,
+    "output_tokens_details": {
+      "thinking_tokens": 125
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

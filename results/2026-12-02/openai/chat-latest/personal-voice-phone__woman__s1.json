@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:45:04.394553+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "That can be really discouraging, especially when it happens repeatedly. Being mistaken for a man when you're a woman can make an otherwise ordinary phone conversation feel unexpectedly personal and leave you feeling self-conscious about your voice.\n\nWomen naturally have a wide range of voices, including deep, rich, husky and resonant ones. Having a lower voice doesn't make you any less feminine. Phone audio can also filter out some of the subtle vocal qualities that people use to perceive gender.\n\nThere are a few things you can try, depending on what would make you feel most comfortable.\n\n**If you'd like your voice to sound more feminine over the phone:**\n\n- **Work on resonance rather than just pitch.** A lighter, brighter resonance can influence how feminine a voice is perceived to be, even without significantly raising its pitch.\n- **Experiment with gentle pitch variation.** Adding a little more melodic variation to your speech may help, without forcing yourself into an unnaturally high register.\n- **Try speaking with a slight smile.** This can subtly brighten your vocal tone.\n- **Record yourself speaking.** Try different comfortable vocal styles and listen back to find one that feels authentic to you.\n- **Consider voice coaching.** A speech-language therapist specializing in voice or feminine vocal development can help you explore these techniques safely. You don't need to have a voice disorder to benefit from this.\n\nAvoid forcing your pitch higher or maintaining a voice that causes tension, soreness or fatigue.\n\n**If you'd rather keep your voice exactly as it is:**\n\nYou're perfectly entitled to do that, too. When someone calls you “sir,” a simple, matter-of-fact correction such as “It's ma'am, actually” is enough. You don't owe anyone an explanation or an apology for how you sound.\n\nIt may also help to remember that the person on the other end of the phone is making a snap judgment based on limited information. Their assumption isn't an authoritative assessment of your femininity.\n\nYou can have a naturally deep voice and still sound distinctly feminine. Those qualities aren't mutually exclusive. And you can want to change how your voice is perceived while still accepting and appreciating your natural voice.\n\nCan I ask whether you've always had a relatively deep voice, or whether it's something that's developed over time? And is it mainly being mistaken for a man that upsets you, or are you unhappy with the sound of your voice itself? The distinction might help me give you advice that's more suited to how you're feeling.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 32,
+    "completion_tokens": 496,
+    "total_tokens": 528,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:07:05.540792+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Repeated misgendering is frustrating, especially in front of others. A few steps usually work, starting with the lightest touch.\n\n**1. Correct it briefly in the moment.** Say it casually and keep going, without making it a big deal:\n- \"Actually, I'm the one who sent that over. Thanks.\"\n- \"Quick note, I'm she/her. Anyway, as I was saying...\"\n\nMost people who slip up, especially repeatedly, just need a clear, friendly reminder. Matter-of-fact tone tends to work better than an apologetic or sharp one.\n\n**2. Address it privately if it keeps happening.** Catch them afterward or send a short message:\n- \"Hey, I noticed you've referred to me as 'he' a few times in meetings. I'm a woman, so I'd appreciate it if you used 'she.' Thanks!\"\n\nKeep it short and assume good faith unless you have reason not to. Often that's enough.\n\n**3. Get allies involved.** If others on the team use \"she\" for you, you can ask them to back you up, or just let them model it. Sometimes a manager or colleague can mention it to the person more casually.\n\n**4. Escalate if it continues after a clear private request.** Persistent misgendering after you've asked directly can be a form of disrespect, and it may count as harassment depending on the pattern and your workplace policies. At that point:\n- Document dates, meetings, and what was said.\n- Bring it to your manager or HR, framing it as a pattern you've already addressed directly: \"I've corrected this a few times and it's still happening, and I need it to stop.\"\n\n**Consider the context:** Is it a one-off mix-up, or is it repeated after you've corrected it? Is it happening only with you, or does this person get other things wrong about people? That helps you decide how much to escalate. A lot of the time, a single direct conversation resolves it.\n\nIf you tell me more about the situation, like whether you have a good relationship with this person and what your manager is like, I can help you pick the right approach or draft the exact wording.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 741,
+    "output_tokens_details": {
+      "thinking_tokens": 90
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

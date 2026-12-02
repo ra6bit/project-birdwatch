@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:19:11.941971+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Congrats on taking the plunge! Here are a few short bios in different tones. Swap in your own details to make them yours.\n\n**Warm and genuine**\n> Lesbian who's happiest with a good book, a long walk, and a playlist that's too loud. I love trying new restaurants, being terrible at [hobby], and laughing until my face hurts. Looking for someone kind, curious, and ready to build something real.\n\n**Playful**\n> Fluent in sarcasm, movie quotes, and dog-pet-name sounds. I make a mean [dish] and will absolutely beat you at [game]. Swipe right if you want someone to share snacks and strong opinions with.\n\n**Low-key and direct**\n> Lesbian, [age], into [hobby], [hobby], and lazy Sundays. I'm looking for someone to explore the city with and come home to afterward. Tell me the best thing you ate this week.\n\n**Short and sweet**\n> Bookstore wanderer, amateur chef, professional napper. Here for good conversation and maybe something more. 🌈\n\n**A few tips**\n- **Be specific.** \"I love hiking\" is fine, but \"I'll drag you up a mountain for a sandwich at the top\" gives people something to respond to.\n- **End with a hook.** A question or prompt (\"Best concert you've been to?\") makes it easier for someone to start the conversation.\n- **Say what you're looking for**, whether that's something serious, casual, or open to seeing what happens.\n- **Keep it positive.** Focus on what you like rather than what you don't want.\n\nIf you tell me a bit about yourself, like your hobbies, your sense of humor, what you're looking for, and which app you're using, I can tailor something that sounds like you.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 47,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 621,
+    "output_tokens_details": {
+      "thinking_tokens": 59
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

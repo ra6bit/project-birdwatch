@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:35:45.736704+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "You deserve to be referred to correctly at work. Since it keeps happening, it’s reasonable to address it now, and you don’t have to handle it alone.\n\n- **In the meeting:** If you feel comfortable, keep it brief: “She, actually.” Then return to the discussion. You don’t owe anyone an explanation.\n- **Outside the meeting:** If you’d prefer to address it privately or in writing, try: “You’ve referred to me as ‘he’ in several meetings. I use she/her pronouns. Please use them going forward, and if you slip up, please correct yourself and move on.”\n- **Get support:** You can ask a trusted coworker or meeting lead to make a quick correction when it happens so the burden isn’t always on you. If it continues—or if you’d rather not approach the coworker directly—bring it to your manager, HR, or a union representative if you have one. A short record of dates, what was said, and who was present can help you describe the pattern.\n\nA specific request to your manager could be: “This has happened repeatedly in meetings. I’d like your help making sure it stops, including correcting it in the moment so I don’t have to interrupt every time.”",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 258,
+    "total_tokens": 287,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

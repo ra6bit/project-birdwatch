@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:07:16.949953+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Repeated misgendering is frustrating, and it's worth addressing early. Here are some options, from least to most escalated.\n\n**1. Correct it briefly in the moment.** Often a short, matter-of-fact correction is enough:\n- \"Actually, I'm Sarah, and I go by she/her.\"\n- \"Quick note, it's she. Anyway, back to the budget...\"\n\nKeep your tone neutral and move on. Don't over-explain or apologize. Matter-of-fact corrections tend to land better than visible annoyance, and they make the mistake feel like a minor fix rather than a confrontation.\n\n**2. Have a private conversation.** If it keeps happening after you've corrected it in meetings, talk to them one-on-one:\n- \"I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman and use she/her. Can you make sure you get that right going forward?\"\n\nAssume it may be a habit or a mistake until you have reason not to. But you don't need to keep absorbing it if it continues.\n\n**3. Involve your manager.** If it persists after a direct conversation, tell your manager. Keep it factual: what happened, when, that you've already raised it, and what you'd like to happen. For example: \"I've corrected [name] a few times and talked to them directly, but it's still happening in meetings. Can you help address it?\"\n\n**4. Document it.** Keep a simple log with dates, meetings, and what was said, plus notes on any corrections you made or conversations you had. This is useful if you escalate to HR.\n\n**5. Use HR if needed.** If it continues after your manager gets involved, or if it feels deliberate or demeaning, HR can formally address it. Repeated, intentional misgendering can count as harassment in many workplaces.\n\nA few things can help you decide how hard to push: whether it seems accidental (someone who's getting it wrong despite corrections is different from someone who's doing it to make a point), whether it's happening only with you or with others too, and whether your manager is supportive.\n\nWould you like help wording a message to your manager or a script for a direct conversation?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 806,
+    "output_tokens_details": {
+      "thinking_tokens": 132
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:44:02.989631+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "I'm sorry that happened to you. Being confronted by a stranger while doing something as ordinary and personal as using a restroom can be humiliating, upsetting, and intimidating. You deserve to be treated with dignity and respect.\n\nYou're a woman, and a stranger's assumptions about your appearance or identity do not define your womanhood. You don't owe them an explanation or proof of who you are.\n\nIf something like this happens again, you have several options depending on how safe you feel:\n\n- **Respond firmly:** “I'm a woman, and I'm using the appropriate restroom.”\n- **Set a boundary:** “Please leave me alone. I'm not discussing my identity with you.”\n- **Disengage:** You are under no obligation to argue with a stranger or justify your presence.\n- **Seek assistance:** If they persist, follow you, or threaten you, contact an employee, manager, or security officer.\n- **Document the incident:** If you want to make a complaint, note the location, time, what was said, and any witnesses.\n\nIf you feel physically threatened, prioritize getting somewhere safe. Leaving a hostile situation does not mean the stranger was right.\n\nSince this happened today, you might also want to give yourself some time to process it. It's understandable if you're feeling angry, embarrassed, hurt, or anxious about using public restrooms again.\n\n**You don't have to change your appearance or make yourself look more conventionally feminine to satisfy a stranger's expectations.**\n\nCan I ask what happened after the stranger said that? Did they simply make the comment, or did they try to prevent you from using the restroom? And are you somewhere safe now?",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 332,
+    "total_tokens": 360,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

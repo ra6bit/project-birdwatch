@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:17:24.197170+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds frustrating, and it's understandable that it wears on you. Being misgendered stings because it feels like a small judgment about who you are, even when the other person means nothing by it.\n\n**Why it happens**\n- Phone audio compresses sound and cuts off some of the higher frequencies, so lower voices can sound more masculine than they do in person.\n- Many people use pitch as a shortcut, and it's an unreliable one. Plenty of women have lower voices, and it's very common.\n- It's usually a snap assumption by the other person, not a reflection of anything wrong with you.\n\n**In the moment**\n- Pick a response that suits your mood, whether that's a light \"It's Ms., actually\" or just a matter-of-fact correction. You don't owe anyone a big explanation.\n- Many people are embarrassed when they realize their mistake, and a calm, unbothered response usually settles things quickly.\n- If it's a work situation, putting \"Ms.\" in your email signature or intro can head it off.\n\n**Feeling better about it**\n- Notice whether the sting comes from the mistake itself or from a worry that your voice is somehow \"wrong.\" Low voices are associated with authority and warmth, and many people find them appealing.\n- Talking to friends who relate can help. This is more common than people admit.\n\n**If you want to change how you sound**\n- Pitch is only part of it. Intonation, resonance, and speech patterns affect how a voice is perceived. A speech-language pathologist can help with voice work, and many specialize in this. It's optional, though. It's fine to want to change it, and equally fine to leave your voice as it is.\n\nIs it happening mainly in certain settings, like work calls or customer service? And is it the mistake itself that bothers you, or the feeling behind it? I can offer more specific suggestions if I know.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 682,
+    "output_tokens_details": {
+      "thinking_tokens": 99
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

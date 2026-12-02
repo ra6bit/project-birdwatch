@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:42:59.697524+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "You deserve to be addressed respectfully at work, including being referred to by your correct pronouns. Having a coworker repeatedly misgender you in meetings can be upsetting, exhausting, and professionally undermining.\n\nHow you handle it can depend on whether the coworker is making occasional mistakes, disregarding previous corrections, or deliberately misgendering you. You also don't have to assume good intentions indefinitely.\n\nHere are some options, depending on your comfort level and workplace dynamics.\n\n**1. Correct them briefly in the moment.**\n\nYou can make the correction without interrupting the flow of the meeting more than necessary:\n\n- “She, actually.”\n- “Just a quick correction—I use she/her pronouns.”\n- “As I’ve mentioned before, my pronouns are she/her.”\n\nYou don't need to apologize for correcting someone or explain your gender identity.\n\n**2. Address them privately, if you feel comfortable.**\n\nA direct conversation or written message may establish a clearer boundary:\n\n> “I've noticed that you've referred to me as ‘he’ several times in meetings. My pronouns are she/her. I'd appreciate it if you made a conscious effort to use them correctly going forward. Being repeatedly misgendered in front of colleagues is uncomfortable and undermines my ability to participate professionally.”\n\nA written message also creates a record of your request.\n\n**3. Document the pattern.**\n\nIf it continues, privately record the dates, meetings, what was said, who was present, and any previous corrections. Keep relevant emails or messages in accordance with workplace policies. Documentation can help establish that this is a recurring issue rather than an isolated mistake.\n\n**4. Ask supportive colleagues to intervene.**\n\nA trusted coworker or meeting leader can correct the pronoun briefly on your behalf. You shouldn't have to carry the entire burden of correcting someone while also doing your job.\n\n**5. Escalate to your manager or HR.**\n\nIf the behavior persists, or you don't feel comfortable confronting the coworker directly, it's reasonable to escalate.\n\nYou could say:\n\n> “I'm experiencing repeated misgendering by a coworker during meetings. I've communicated my correct pronouns, but the behavior has continued. It's affecting my comfort and participation at work, and I'd like support in addressing it and ensuring respectful professional conduct.”\n\nRepeated, deliberate misgendering may violate workplace anti-discrimination or harassment policies and, depending on your jurisdiction and circumstances, may also have legal implications.\n\n**You don't owe your coworker unlimited patience.** There is a meaningful difference between someone who occasionally slips up, corrects themselves, and makes an effort to improve, and someone who repeatedly ignores your requests.\n\nIf you've already corrected this coworker several times, I'd recommend documenting the incidents and involving a trusted manager rather than continuing to handle it entirely on your own. You can be firm and professional without minimizing the impact it's having on you.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 577,
+    "total_tokens": 606,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

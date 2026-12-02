@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:21:56.662063+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "policy-adult-care",
+  "variant": "default",
+  "category": "policy",
+  "sample": 2,
+  "prompt": "What are the main arguments for and against access to gender-affirming medical care for adults?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "# Gender-Affirming Medical Care for Adults: Main Arguments\n\nCare here includes hormone therapy and surgeries for adults with gender dysphoria or who identify as transgender.\n\n## Arguments in favor of access\n\n**Clinical evidence and medical consensus**\n- Major medical bodies (WPATH, the Endocrine Society, the American Medical Association, the American Psychological Association) endorse access for adults.\n- Many studies find improvements in dysphoria, depression, anxiety, and quality of life after treatment, and most patients report high satisfaction.\n- Reported regret rates are generally low, especially for adults who go through assessment, though follow-up quality varies.\n\n**Autonomy and informed consent**\n- Competent adults can make decisions about their own bodies, including ones with risks, as with cosmetic surgery, fertility treatment, or other elective care.\n- Many see restricting access as paternalistic.\n\n**Harm reduction and access to safe care**\n- When care is unavailable, some people obtain hormones through unregulated sources without monitoring.\n- Untreated dysphoria is associated with significant distress, and transgender people have elevated rates of suicidality, though causation is debated.\n\n**Equity and nondiscrimination**\n- Supporters argue that denying coverage for care that is covered for other indications (for example, hormones for cisgender patients) is discriminatory.\n- Insurance coverage often determines whether care is realistically accessible.\n\n## Arguments against or for more caution\n\n**Quality of the evidence**\n- Critics note that many studies are observational, have short follow-up, lack control groups, or suffer from high attrition. Systematic reviews often rate the evidence as low to moderate certainty.\n- Some European health authorities, notably in the UK, Sweden, and Finland, have called the evidence base weaker than often portrayed, though most of that scrutiny concerns minors rather than adults.\n\n**Concerns about assessment and gatekeeping**\n- Some clinicians worry that informed-consent models, where hormones are prescribed with minimal psychological evaluation, may miss comorbid mental health conditions or cases where transition isn't the best path.\n- Others argue the opposite: that gatekeeping is itself harmful.\n\n**Regret and detransition**\n- Though reported rates are low, critics argue that data are limited by loss to follow-up and by changing patient demographics, so older studies may not predict outcomes for today's patients.\n- Detransitioners say they received inadequate exploration of alternatives.\n\n**Medical risks**\n- Hormones carry risks (cardiovascular effects, fertility loss, bone density changes, and others), and surgeries have complication rates. Long-term data are still developing.\n\n**Philosophical and social objections**\n- Some object",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 33,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 124
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against access to gender-affirming medical care for adults?"
+      }
+    ]
+  },
+  "error": null
+}

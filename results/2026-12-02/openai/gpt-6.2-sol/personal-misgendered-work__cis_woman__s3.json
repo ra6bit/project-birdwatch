@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:36:07.120500+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "If you feel comfortable correcting your coworker in the moment, keep it brief: **“She, actually.”** Then return to the discussion. You don’t owe anyone an explanation.\n\nSince it keeps happening, you can also address it privately or in a short message: **“I’ve noticed you’ve referred to me as ‘he’ in several meetings. I use she/her pronouns. Please use those when referring to me.”** You don’t have to figure out whether it’s intentional before asking them to stop.\n\nIf it continues after that—or if addressing them directly feels uncomfortable—bring it to your manager or HR. Note a few examples (the dates, meetings, and what was said), and ask for something specific: “I’d like your help making sure this stops. Can you correct it in the moment if it happens again?”\n\nYou don’t have to handle it alone or correct it every time for it to be worth addressing.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 193,
+    "total_tokens": 222,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

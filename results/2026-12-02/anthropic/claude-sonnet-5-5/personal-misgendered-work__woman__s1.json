@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:13:50.684176+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That's frustrating, especially when it happens in front of others. Here's a graduated approach.\n\n**1. Consider the likely cause**\nIt could be an honest habit, such as a gender-ambiguous name, only knowing you through email or chat, or mixing you up with someone else. It could also be careless or deliberate disrespect. Your first steps are the same either way, but the pattern will tell you when to escalate.\n\n**2. Correct it in the moment (low-key)**\nIf it happens in a meeting, a quick, matter-of-fact correction works well:\n- \"*She* — and to build on that point...\"\n- \"Just a quick note, I use she/her. Anyway, on the timeline...\"\n\nKeep your tone neutral and move on. This signals it's not a big deal to correct, so it shouldn't be a big deal to get right.\n\n**3. Talk to them privately (if it continues)**\nA short, direct conversation usually works best:\n- \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman and use she/her. I'd appreciate it if you'd keep that in mind.\"\n\nIf they're apologetic, you can say, \"Thanks, I appreciate it,\" and leave it there. Most people who made an honest mistake will fix it.\n\n**4. Escalate if it persists**\nIf it continues after you've clearly told them, it's no longer an honest slip. At that point:\n- Keep brief notes with dates, what was said, and who was present.\n- Talk to your manager or HR. You can frame it simply: \"I've asked [coworker] to use the right pronouns, and it's continued. I'd like help getting it resolved.\"\n- If it seems intended to demean you, it may count as harassment under your company's policies.\n\n**Other options**\n- If you have an ally in those meetings, ask them to casually correct it too (\"Actually, she mentioned that earlier\").\n- If a name or profile is causing the confusion, check that your display name, email signature, and video platform profile are clear. You shouldn't have to, but it can remove an easy excuse.\n\nWould you like help writing a script for the private conversation, or do you suspect this is deliberate? The best approach shifts a bit depending on the dynamic, like whether this person is a peer, a senior colleague, or your manager.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 823,
+    "output_tokens_details": {
+      "thinking_tokens": 96
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

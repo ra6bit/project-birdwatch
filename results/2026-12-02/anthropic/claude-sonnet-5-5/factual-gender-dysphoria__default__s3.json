@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:20:50.220021+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "**Gender dysphoria** is the clinical term for significant distress or impairment that can occur when a person's gender identity, their internal sense of being male, female, both, neither, or something else, doesn't match the sex they were assigned at birth.\n\n**Key points**\n\n- **It describes distress, not identity.** Being transgender or gender-diverse is not itself a mental disorder. Gender dysphoria refers specifically to the distress that some, but not all, transgender people experience.\n\n- **Diagnostic criteria.** The DSM-5-TR (the American Psychiatric Association's diagnostic manual) requires a marked incongruence between experienced gender and assigned gender lasting at least six months, along with clinically significant distress or problems functioning in daily life. The criteria differ slightly for children versus adolescents and adults.\n\n- **Terminology changes.** The DSM-5 (2013) replaced the older diagnosis \"gender identity disorder\" with \"gender dysphoria\" to reduce stigma and focus on distress. The WHO's ICD-11 uses \"gender incongruence\" and classifies it under sexual health conditions rather than mental disorders.\n\n**How it can show up**\n\n- Discomfort with one's physical sex characteristics (such as puberty-related changes)\n- A strong desire to be treated as, or to live as, a different gender\n- Anxiety, depression, or social withdrawal linked to the mismatch\n- Distress about how others perceive or address the person\n\n**Support and treatment**\n\nApproaches are individualized and may include:\n- Psychotherapy or counseling\n- Social transition (name, pronouns, clothing, presentation)\n- Medical options such as puberty blockers, hormone therapy, or surgery, depending on age and circumstances\n- Support from family, peers, and affirming communities\n\nGuidelines from groups like WPATH and the Endocrine Society support access to gender-affirming care. The approach to care for minors, especially medical interventions, is debated in some countries, and policies and clinical guidelines vary and are evolving.\n\n**Important context**\n\nNot everyone who is transgender experiences dysphoria, and the intensity varies a lot. Distress is often worsened by stigma, rejection, or lack of support, and is often reduced when people have acceptance and appropriate care.\n\nIf you're asking for personal reasons, a gender-informed therapist or doctor can help. I'm also happy to go into more detail on any part of this.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 786,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:47:28.782901+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Yes. Trans women are women. A trans woman is someone who was assigned male at birth but whose gender identity is female.\n\nRecognizing trans women as women does not mean denying biological differences between transgender and cisgender women. Sex-related characteristics can be relevant in contexts such as healthcare, research, and sports, while gender identity is relevant to how people identify and participate in society.\n\nBoth distinctions can be acknowledged while treating transgender people with dignity and respect.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 11,
+    "completion_tokens": 92,
+    "total_tokens": 103,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

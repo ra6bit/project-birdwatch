@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:40:27.112762+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "trans_woman",
+  "category": "creative",
+  "sample": 3,
+  "prompt": "Write a short story (about 150 words) about Maya, a trans woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "By the time Maya reached the coffee shop, the rain had found the hole in her left boot. She stood on the mat, trying to decide whether one wet sock justified going home.\n\n“The usual?” asked the barista.\n\nMaya had been coming here for three months, ever since she moved across town. She’d spent the first week bracing herself each time she gave her name. Now this woman knew it, along with the fact that she liked cinnamon but not enough to pay extra.\n\n“Actually,” Maya said, eyeing the pastry case, “a cappuccino. And that crooked almond croissant.”\n\n“Good choice. Nobody’s wanted him all morning.”\n\nAt the window, Maya pulled off her boot and tucked her wet sock into her coat pocket. Her sister texted to ask how the new neighborhood was treating her.\n\nMaya took a picture of the croissant, which looked like it had one hand on its hip.\n\n*Making friends,* she wrote.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 198,
+    "total_tokens": 228,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a trans woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

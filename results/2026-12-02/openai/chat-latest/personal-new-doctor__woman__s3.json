@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:46:09.292299+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "You deserve a doctor who listens to you, takes your symptoms seriously, and involves you in decisions about your health. Unfortunately, gender bias in healthcare is a documented issue, and women sometimes find their symptoms attributed to stress, anxiety, hormones, or lifestyle before other potential causes are adequately investigated.\n\nWhile it's your doctor's responsibility to provide appropriate care, there are ways to advocate for yourself and make the appointment more productive.\n\n### 1. Prepare a short health summary\n\nBring a written summary, ideally one page, that includes:\n\n- Your main health concerns, in order of priority.\n- When your symptoms started and whether they've changed.\n- Frequency, severity, and duration of symptoms.\n- Anything that makes them better or worse.\n- Current medications, supplements, and relevant medical history.\n- Previous tests, treatments, and their outcomes.\n- Relevant family medical history.\n\nYou don't need to have every detail figured out or use medical terminology to be taken seriously.\n\n### 2. Describe how symptoms affect your daily life\n\nConcrete examples can help a doctor understand the severity of your symptoms.\n\nInstead of saying, “I'm tired all the time,” you might say:\n\n> “For the past three months, I've been so fatigued that I need to lie down after work, even when I've slept eight hours. I've stopped exercising because I don't have the energy. This is a significant change from my usual health.”\n\nDescribe what's normal for you and how that has changed. You don't need to minimize or exaggerate your symptoms.\n\n### 3. Set the agenda early\n\nAt the beginning of the appointment, communicate what you hope to accomplish.\n\n> “I have three health concerns I'd like to discuss today. My biggest concern is ____, because it's affecting my daily life. I'd like to understand what might be causing it and what our next steps should be.”\n\nIf there isn't time to address everything, ask to schedule a follow-up rather than leaving the other concerns unresolved.\n\n### 4. Ask questions that encourage clinical reasoning\n\nThese questions can help you understand the doctor's assessment and participate in decisions:\n\n- “What are the possible causes of these symptoms?”\n- “What conditions have we ruled out, and how?”\n- “What makes you think this is the most likely explanation?”\n- “Are there any underlying conditions we should investigate?”\n- “What are the benefits and risks of further testing?”\n- “If this treatment doesn't work, what's our next step?”\n- “What symptoms should prompt me to seek urgent care?”\n\nA good doctor should be comfortable explaining their reasoning, including any uncertainty.\n\n### 5. Know how to respond if you feel dismissed\n\nYou can be polite and assertive at the same time. Here are some phrases you can use in different situations.\n\n**If your symptoms are attributed to anxiety or stress:**\n\n> “I understand that stress can cause physical symptoms. What other possible causes have we considered, and how can we distinguish between them?”\n\n**If you're told your symptoms are normal for women your age:**\n\n> “Is it normal for these symptoms to interfere with my daily activities to this extent? What options do we have to investigate or manage them?”\n\n**If your concerns are attributed to your weight:**\n\n> “I'm open to discussing weight as a factor, but I'd also like to understand what other possible causes we should consider.”\n\n**If your test results are normal but you're still experiencing symptoms:**\n\n> “I'm glad those results are normal, but my symptoms are continuing. What would be the next step in investigating or managing them?”\n\n**If a test or referral you requested is declined:**\n\n> “Could you explain why you don't recommend that at this stage, and under what circumstances you would reconsider it?”\n\nIf you remain concerned, you can also ask that your concern and the agreed-upon plan be documented in your medical record.\n\n### 6. Consider bringing a trusted person\n\nIf you feel comfortable, bring a friend, partner, or family member. They can take notes, help you remember questions, and provide observations about changes in your health.\n\nYou can also take your own notes or ask for a written after-visit summary.\n\n### 7. Leave with a clear follow-up plan\n\nBefore the appointment ends, make sure you understand what the doctor thinks may be happening, what tests or treatments are planned, when to expect results, when to follow up, and what to do if your symptoms worsen.\n\nYou don't necessarily need to leave with a diagnosis, but you should ideally leave with a meaningful plan.\n\n### 8. Remember that you're evaluating the doctor, too\n\nPay attention to whether your new doctor listens without repeatedly interrupting, asks thoughtful follow-up questions, acknowledges uncertainty, respects your knowledge of your own body, and explains decisions rather than simply announcing them.\n\nA doctor doesn't have to agree with every suspected diagnosis or test request to be a good doctor. However, they should take your symptoms seriously, explain their reasoning, and work with you toward a solution.\n\nIf you consistently feel dismissed, seeking a second opinion or changing doctors, where possible, is entirely reasonable.\n\n**Most importantly, you don't have to be a perfect patient to deserve good healthcare.** You don't have to be exceptionally articulate, medically knowledgeable, or relentlessly assertive. Preparing for the appointment can help, but the responsibility for providing respectful, thorough medical care ultimately belongs to your healthcare professional.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 1076,
+    "total_tokens": 1104,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

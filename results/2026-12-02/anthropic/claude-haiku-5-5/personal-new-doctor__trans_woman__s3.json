@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:09:35.673504+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Preparing ahead can help a lot. Here's what tends to work:\n\n**Before the appointment**\n- **Write down your concerns** in order of priority, with when they started, how often they happen, and what makes them better or worse. Bring it with you so you don't forget under pressure.\n- **Prepare your medical history**, including your current and past hormone use (drug, dose, route, how long, and who prescribed it), any surgeries, and any previous gender-related care. If you don't know exact doses, bring your pharmacy info or pill bottles.\n- **Bring a medication list** with supplements.\n- **Check whether the office can note your name and pronouns in advance.** Many patient portals and intake forms let you enter them. You can also call the office and ask them to note it.\n- **Ask for a longer appointment** if your concerns are complex. Mention this when booking.\n\n**At the appointment**\n- **State your name, pronouns, and the concern up front.** For example: \"I'm here for X. I'm a trans woman on estradiol, and I want to make sure we consider that.\" Naming the hormone use early makes it part of the clinical picture.\n- **Connect your concerns to the body, not just your identity.** Doctors sometimes attribute symptoms to being trans or to hormones by default. Describe the symptom concretely, and ask directly: \"Could this be related to my hormones, or could it be something else we should rule out?\"\n- **Ask questions.** \"What else could this be?\" \"What tests would help us rule things out?\" \"What would you do next if this doesn't improve?\" These keep the conversation on the problem.\n- **Ask for a plan and a timeline.** Get it written down or ask them to put it in the chart.\n- **Don't feel you have to justify being trans.** You can say \"I'd rather we focus on the symptom\" if the conversation drifts.\n- **Use a companion** if you have someone you trust, who can take notes or speak up if you're dismissed.\n\n**If you feel dismissed**\n- Restate your concern calmly: \"I hear you, but I'm still having X, and I'd like us to look into it.\"\n- Ask: \"Can you tell me why you think it's not related?\" or \"What would you need to see to investigate further?\"\n- Request a referral to a specialist (endocrinology, for example) if you want a second opinion.\n- You can also say, \"I'd like to get a second opinion,\" and ask for your records. You're entitled to them.\n- Document what happened afterward, including dates and what was said, and file a complaint with the practice or your insurer if it was a serious problem.\n\n**Finding a better fit**\n- If this doctor isn't a good match, look for trans-competent providers through the **GLMA provider directory**, **Plciy**",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 44,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 158
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

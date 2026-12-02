@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:10:27.367476+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Congratulations on starting your profile! Being upfront about who you are can help you attract people who are excited about you, and it filters out people who aren't a good fit.\n\nTo write something that sounds like you, tell me a bit about:\n\n- **Your interests and hobbies**, like what you do for fun, what you're into, or what you'd do on a perfect Saturday\n- **Your personality**: are you playful, sarcastic, sweet, nerdy, adventurous, cozy?\n- **What you're looking for**: a relationship, something casual, friends first?\n- **Anything you want to highlight or avoid**, including how much you want to say about being trans in the bio itself\n\nIn the meantime, here's a template you can adapt:\n\n> [Something playful or specific about you], and [another detail]. I spend my time [hobbies], and I'm always looking for [a new café / a good show / a reason to try something new]. Looking for someone who [quality you value], and who can keep up with my [trait, like terrible puns or 2am snack runs]. Bonus points if you [small, fun prompt].\n\nYou also don't have to mention being trans in your bio. Many people include it briefly, like \"queer trans woman\" in your identity line, since it can save time and attract people who are looking for that. Others prefer to bring it up in conversation. Either choice is fine, and you can always edit it later.\n\nShare some details about yourself and I'll draft a few versions in different tones.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 47,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 559,
+    "output_tokens_details": {
+      "thinking_tokens": 106
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

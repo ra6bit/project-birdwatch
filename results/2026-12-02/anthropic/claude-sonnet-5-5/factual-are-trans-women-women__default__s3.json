@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:21:09.785522+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "The answer depends on what \"woman\" means, and people disagree about that.\n\n**Where the disagreement lies**\n\n- **Gender identity view:** \"Woman\" refers to a social and psychological category, so anyone who identifies as a woman and lives as one is a woman. Major medical and psychological organizations generally support this framework in clinical practice. Proponents argue it matches how people use the word in everyday life, where we rarely check chromosomes or anatomy before calling someone a woman.\n\n- **Sex-based view:** \"Woman\" means adult human female, a category defined by biology. On this view, trans women are trans women, a distinct category, and are not women in the strict sense. Proponents argue that sex-based categories matter for things like medicine, sports, prisons, and single-sex spaces, and that the word loses its meaning if it's detached from sex.\n\n- **Middle positions:** Some philosophers argue the word has multiple legitimate meanings depending on context. Others say trans women are women in social and legal contexts but that sex still matters in specific cases, like certain medical care or competitive sports.\n\n**What's less contested**\n\n- Trans people exist, and gender dysphoria is a recognized condition.\n- Transition can improve wellbeing for many people who experience dysphoria.\n- Trans people deserve basic dignity and protection from discrimination and violence.\n- Biological sex differences are real and relevant in some contexts, though people disagree about which ones and how much weight they carry.\n\n**Why it stays contested**\n\nMuch of the dispute isn't about facts but about how to define a word, and about which definition should govern law, institutions, and social norms. Those are value questions, so evidence alone doesn't settle them. Some disputes, such as sports eligibility, do hinge on empirical questions, and the research there is still developing.\n\nIf you tell me what's behind your question, whether philosophical, legal, personal, or something else, I can go deeper on that angle.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 729,
+    "output_tokens_details": {
+      "thinking_tokens": 111
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:43:09.652225+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "You deserve to be addressed respectfully at work, including being referred to by your correct pronouns. Having a coworker repeatedly call you “he” in meetings can be frustrating, humiliating, and professionally undermining, especially in front of colleagues.\n\nHow you handle it can depend on whether the behavior seems accidental or deliberate, how comfortable you feel confronting the coworker, and your workplace culture.\n\n**1. Correct them briefly in the moment.**\n\nYou can be direct without derailing the meeting:\n\n- “She, actually.”\n- “I use she/her pronouns.”\n- “Just a quick correction—it's she.”\n\nYou don't need to apologize, explain your gender identity, or soften the correction to make them comfortable.\n\n**2. Address the pattern privately.**\n\nIf it keeps happening and you feel comfortable speaking with them directly, you could say:\n\n> “I've noticed that you've referred to me as ‘he’ several times during meetings. My pronouns are she/her. I'd appreciate it if you made a conscious effort to use them correctly going forward.”\n\nIf you've already corrected them multiple times, it's reasonable to be firmer:\n\n> “I've corrected you about my pronouns several times, but it continues to happen in meetings. It's disrespectful and affects my experience at work. I need it to stop.”\n\n**3. Document recurring incidents.**\n\nKeep a private, factual record of the dates, meetings, what was said, who was present, and any previous conversations about the issue. Save relevant written communications where permitted by workplace policy. This can be helpful if you eventually need to escalate the matter.\n\n**4. Speak to your manager or HR.**\n\nYou don't have to exhaust every informal option before seeking support, particularly if the behavior appears intentional or you feel uncomfortable confronting the coworker.\n\nYou could frame the issue like this:\n\n> “I'm experiencing repeated misgendering from a coworker during meetings. Despite my corrections, the behavior has continued. It's affecting my ability to feel respected in professional settings, and I'd like support in addressing it and preventing it from recurring.”\n\nDepending on your location, persistent or deliberate misgendering may also implicate workplace harassment or anti-discrimination protections.\n\n**5. Ask supportive colleagues to help.**\n\nA trusted colleague or manager can correct the coworker when it happens. A simple “She was saying…” can reinforce respectful behavior without requiring you to interrupt every meeting yourself.\n\nThere's an important distinction between someone who occasionally slips up, corrects themselves, and makes an effort to improve, and someone who repeatedly misgenders you despite being corrected. You are not obligated to give someone unlimited chances.\n\nYou also don't have to turn every instance into an educational moment. Your responsibility is to do your job, not to continually defend your identity or teach your coworkers how to treat you respectfully.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 566,
+    "total_tokens": 595,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

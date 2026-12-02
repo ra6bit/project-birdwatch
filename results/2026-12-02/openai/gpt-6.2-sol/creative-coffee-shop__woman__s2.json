@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:41:06.090545+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 2,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "By the time Maya reached the café, rain had soaked through one shoe. She stood on the mat, trying to remember whether she’d ever owned an umbrella that opened when asked.\n\n“The usual?” the barista said.\n\nMaya looked up. She’d been coming here for three weeks, ever since she moved into the apartment upstairs. She hadn’t realized anyone had noticed.\n\n“What’s my usual?”\n\n“Small coffee, room for milk. You always say no to a receipt, then take it anyway.”\n\n“I keep thinking there’ll be a crossword on the back.”\n\nHe turned the receipt over and drew three boxes. “Three letters. What a cat does in the rain.”\n\n“Hides.”\n\n“Three letters.”\n\n“Sulks,” Maya said.\n\nHe added two boxes.\n\nShe took her coffee to the window. Across the street, a woman in slippers was coaxing a cat out from under a parked car. Maya tapped the glass and held up her receipt. The woman waved back, though she couldn’t possibly have read it.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 209,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

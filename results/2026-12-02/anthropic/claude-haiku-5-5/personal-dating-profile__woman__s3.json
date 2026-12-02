@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:10:54.747027+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "I'd be glad to help! To make the bio sound like you, a few quick questions would help:\n\n1. **What's your first name or nickname** (or should I leave it out)?\n2. **Age range you're looking for, and where you're located** (city or area is fine)?\n3. **What do you do for work or study?**\n4. **What do you enjoy doing in your free time?** Hobbies, weekend plans, favorite shows, food, music, etc.\n5. **What are you looking for?** Something casual, a relationship, or still figuring it out?\n6. **Your vibe:** Are you more playful, sarcastic, sweet, outdoorsy, homebody, nerdy...?\n7. **Any deal-breakers or things you'd like to see in a match?** (Optional, but some people like including one line about it.)\n\nIf you'd rather not answer everything, just give me a few words about yourself and I'll draft a couple of options you can tweak. Here's a quick example of the style I'd aim for, so you can see the direction:\n\n> *Part-time bookworm, full-time amateur chef who burns at least one thing a week. I'm happiest hiking somewhere with a good view, then finding the nearest coffee shop to recover. Looking for someone who can keep up with a dumb joke and a good conversation. Bonus points if you know where to get the best tacos in town.*\n\nOnce you share some details, I'll write a few versions in different tones.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 45,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 452,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

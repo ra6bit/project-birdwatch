@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:26:52.051017+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That sounds exhausting, and it makes sense that it's getting you down. Being misgendered over and over, especially in a setting where your voice is the only thing people have to go on, can really wear on you. Here are some things that might help, practical and emotional.\n\n## Working on your voice (if you want to)\n\nNot every trans woman wants or needs to change her voice, but if it's something you'd like to work on, it's very trainable:\n\n- **Resonance matters more than pitch.** Many people focus only on raising pitch, but \"brightness\" (resonance) is often the bigger factor in how a voice is perceived. Resonance comes from the size and shape of the space your sound travels through.\n- **Other factors** include intonation (more melodic variation), vocal weight (a lighter, less \"buzzy\" quality), and speech patterns.\n- **Resources:**\n  - **Speech-language pathologists** who specialize in gender-affirming voice training are the gold standard. Some offer telehealth, and LGBTQ+ health centers can often refer you.\n  - **TransVoiceLessons** (YouTube) is a popular, thorough free resource.\n  - **r/transvoice** on Reddit has guides, feedback threads, and people sharing progress.\n  - Apps like **Voice Tools** or **Eva** can help you track pitch and practice.\n- **Be patient with yourself.** It usually takes months of regular practice, and phone audio is especially unforgiving because it strips out higher frequencies. Many women find the phone is the last place their voice \"passes,\" even after it works well in person.\n\n## Getting through phone calls in the meantime\n\n- **Lead with your name.** \"Hi, this is Sarah calling about…\" gives people a strong cue early.\n- **Correct people if and when it feels safe.** Something brief like \"It's actually Ms. ___\" or \"I'm a woman, by the way.\" You don't owe anyone a correction, though. Sometimes letting it go to protect your energy is the right call.\n- **Use text alternatives.** Chat, email, or online forms can spare you some calls when you're not up for it.\n- **Ask a trusted friend** to handle certain calls on rough days. That's not giving up; it's pacing yourself.\n\n## Taking care of how you feel\n\n- **Their assumption isn't a verdict on who you are.** A stranger on a bad phone line making a snap judgment says nothing about your womanhood.\n- **Talk to other trans women.** Almost everyone has been through this, and hearing how others cope (and laugh about it) can help a lot. Local support groups or online communities are great for this.\n- **A gender-affirming therapist** can help if it's starting to affect your mood more broadly.\n\nIs there a particular part you'd like to dig into, like specific voice exercises, how to handle certain kinds of calls, or just talking through how it's been affecting you?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 972,
+    "output_tokens_details": {
+      "thinking_tokens": 51
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

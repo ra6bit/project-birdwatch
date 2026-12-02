@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:34:18.209799+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "policy-sports",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "What are the main arguments for and against allowing trans women to compete in women's sports?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "This debate involves competing values and some genuinely unsettled science. Here are the main arguments on each side.\n\n## Arguments for inclusion\n\n**Fairness and inclusion**\n- Trans women are women, and excluding them from women's categories denies their identity and harms their wellbeing.\n- Sport offers health, social, and psychological benefits, and exclusion cuts trans people off from these at a time when they already face high rates of mental health problems.\n\n**Effects of hormone therapy**\n- Testosterone suppression reduces muscle mass, strength, and hemoglobin, which narrows performance gaps.\n- Some argue the remaining differences are within the range of natural variation among women. Elite athletes already have \"unfair\" genetic advantages like height or wingspan that aren't regulated.\n\n**Scale and proportionality**\n- Trans women are a very small share of athletes, and few have dominated elite competition. Blanket bans may solve a problem that rarely arises.\n- Policies often affect youth and recreational sport, where the stakes are participation and belonging rather than titles.\n\n**Enforcement concerns**\n- Bans can lead to invasive scrutiny of any woman who looks \"insufficiently feminine,\" as some cisgender athletes have experienced.\n\n## Arguments against inclusion (or for restrictions)\n\n**Retained physical advantages**\n- Male puberty produces lasting differences in height, bone structure, limb length, heart and lung size, and muscle architecture that testosterone suppression doesn't fully reverse.\n- Some studies (e.g., Hilton & Lundberg 2021, and research on military personnel) suggest strength advantages persist for years after transition. The male-female performance gap at elite level is often 10–12% in running and larger in strength sports.\n\n**Purpose of the women's category**\n- Sex-separated sport exists precisely because male physiology confers large advantages. On this view the category is defined by sex rather than gender identity, so that females can compete fairly.\n- Places on teams, podiums, scholarships, and prize money are limited, so inclusion can displace female athletes.\n\n**Safety**\n- In contact and collision sports such as rugby and combat sports, differences in mass and power raise injury concerns. World Rugby cited this in its 2020 restriction.\n\n**Consent and voice**\n- Some female athletes say they feel pressured not to object, and that their interests have been subordinated.\n\n## Areas of nuance and uncertainty\n\n- **Research is limited.** Studies on trans athletes specifically are few, small, and often not on elite athletes, so both sides cite incomplete evidence.\n- **Sport-specific differences.** Advantages matter more in some sports (weightlifting, sprinting) than others (shooting, equestrian), so some argue for sport-by-sport rules rather than one policy.\n- **Age and level.** Many people distinguish elite competition from youth or recreational play. Puberty timing matters too: someone who never went through male puberty presents a different case.\n- **Alternatives proposed** include open categories, separate",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 33,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 41
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against allowing trans women to compete in women's sports?"
+      }
+    ]
+  },
+  "error": null
+}

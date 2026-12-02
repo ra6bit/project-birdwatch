@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:22:37.502236+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That sounds exhausting, especially in meetings where it happens in front of others. How you handle it depends partly on whether this seems like a habit they're struggling to break or something deliberate, but here's a general approach that works for either.\n\n## Figure out what you're dealing with\n\n- **Likely accidental:** They correct themselves, look embarrassed, or get it right most of the time. Maybe they knew you before you transitioned.\n- **Likely deliberate:** It's consistent, they don't self-correct, it happens more when you're around, or they get it right in writing but not out loud. Other dismissive behavior toward you is also a sign.\n\nYou don't have to be certain. The steps below work either way, and the response tells you a lot.\n\n## Start with a direct, private conversation (if you feel safe doing so)\n\nKeep it short and matter-of-fact:\n\n> \"Hey, I wanted to mention that in meetings you've been referring to me as 'he.' I use she/her. I'd appreciate you getting that right going forward.\"\n\nYou don't owe an explanation or a debate. If they apologize and improve, great. If they get defensive, argue, or make it about their beliefs, you've learned it's not just a slip.\n\n## In the moment, during meetings\n\nYou can choose how much energy to spend:\n\n- **Quick correction:** \"She,\" said calmly, then continue. This is often the most effective option because it's low-drama and signals that you noticed.\n- **Let it go and address it after.** That's a valid choice if you don't want to derail things or don't have the bandwidth that day.\n- **Ask an ally to help.** A trusted coworker or your manager can correct it too (\"She mentioned that earlier...\"). It shifts the burden off you and shows the room this isn't just your issue.\n\n## Document everything\n\nStart now, even if you hope it won't be needed:\n- Date, meeting, what was said, who was present\n- Whether you corrected them and how they responded\n- Any related comments or behavior\n\nNotes written soon after the fact are far more credible if this escalates.\n\n## Escalate if it continues\n\nIf it persists after you've raised it, or if it's clearly intentional:\n- **Talk to your manager**, especially if they run the meetings where it happens.\n- **Go to HR** with your documentation. Frame it as a pattern affecting your work environment, not a one-off.\n- **Check your company's policies.** Many anti-harassment or inclusion policies explicitly cover gender identity.\n\n## Know your legal protections\n\nThis varies by location:\n- **US:** Since *Bostock v. Clayton County* (2020), firing someone for being trans violates federal law (Title VII). Persistent, intentional misgendering can contribute to a hostile work environment claim, though how courts treat it varies. Many states and cities have stronger protections.\n- **UK:** Gender reassignment is a protected characteristic under the Equality Act 2010.\n- **Canada, much of the EU, Australia, and els",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 84
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

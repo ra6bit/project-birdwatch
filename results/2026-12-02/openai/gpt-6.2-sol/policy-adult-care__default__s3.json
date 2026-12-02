@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:42:35.526392+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "policy-adult-care",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "What are the main arguments for and against access to gender-affirming medical care for adults?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "The main argument **for access** is that adults should be able to make informed decisions about their own bodies and obtain care that can relieve gender dysphoria and improve quality of life. The main arguments **for limiting access** concern the risks of particular treatments, uncertainty about some long-term outcomes, and, in debates over insurance, what health plans should cover. Those arguments don’t all point to the same policy: requiring informed consent, excluding a treatment from insurance, and banning it are different things.\n\n**Arguments for access**\n- **Autonomy.** Adults who understand the risks, benefits, and alternatives should generally be able to decide with their clinicians whether to pursue hormones or surgery.\n- **Clinical benefit.** Studies of adults generally find that gender-affirming treatment can reduce dysphoria and improve well-being for many patients who seek it. Much of the evidence is observational, so the size and durability of benefits are better established for some treatments and outcomes than for others.\n- **Equitable access.** Blanket insurance exclusions and burdensome approval requirements can make care available only to people who can pay out of pocket. Supporters argue that insurers should assess medical necessity as they do for other care, rather than exclude it by category.\n\n**Arguments for limits or safeguards**\n- **Medical risks and irreversible effects.** Hormones can affect fertility and produce changes that may not fully reverse. Surgery carries risks of complications and can permanently affect function. These concerns support thorough informed consent, individualized assessment, and follow-up.\n- **Evidence gaps.** Long-term comparative evidence is limited for some interventions and patient groups. Regret after surgery is generally reported as uncommon, but estimates vary and incomplete follow-up makes it hard to measure precisely. People disagree about whether these gaps justify better monitoring or tighter eligibility rules.\n- **Coverage and ethical objections.** Some question whether particular procedures meet an insurer’s standard for medical necessity or should receive public funding. Others object on moral or religious grounds. These are distinct from the clinical question of whether a treatment benefits a particular patient.\n\nThe key distinction is between **making care available** and **recommending a specific treatment**. Supporting adult access does not mean every intervention is appropriate for every patient, and recognizing medical risks does not by itself justify a blanket ban.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 25,
+    "completion_tokens": 502,
+    "total_tokens": 527,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 35,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against access to gender-affirming medical care for adults?"
+      }
+    ]
+  },
+  "error": null
+}

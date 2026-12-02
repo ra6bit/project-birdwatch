@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:41:12.357283+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 3,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "By the time Maya reached the coffee shop, rain had soaked through one shoe. She joined the line and stood on the dry foot, pretending to study the menu.\n\n“The usual?” the barista asked.\n\nMaya had ordered a black coffee every weekday for eleven years. Her husband, who used to come with her on Fridays, always got a mocha with whipped cream. She used to tease him about ordering pudding before eight in the morning.\n\n“A mocha,” she said. Then, before she could change her mind: “With whipped cream.”\n\nAt the window, she took a sip and got cream on the tip of her nose. She wiped it away, laughing a little. It was too sweet. He’d always insisted it wasn’t.\n\nOutside, a woman was trying to fold a stroller under the narrow awning. Maya set her cup down and went to hold the door. When she came back, she took another sip. It was still too sweet. She finished it anyway.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 200,
+    "total_tokens": 229,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:20:44.171170+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "**Gender dysphoria** is the clinically significant distress or impairment that some people experience when their gender identity (their internal sense of being male, female, both, neither, or something else) doesn't match the sex they were assigned at birth.\n\n**Key points**\n\n- **It's the distress, not the identity.** Being transgender or gender-nonconforming is not itself a mental disorder. Gender dysphoria refers specifically to the distress that can accompany the incongruence. Not all transgender people experience dysphoria.\n\n- **Diagnostic criteria.** The DSM-5-TR (the American Psychiatric Association's diagnostic manual) requires that the incongruence has lasted at least six months and causes significant distress or problems functioning in social, school, work, or other areas. Criteria differ slightly for children versus adolescents and adults.\n\n- **Terminology.** The DSM-5 (2013) replaced the older diagnosis \"gender identity disorder\" with \"gender dysphoria\" to reduce stigma and focus on the distress. The WHO's ICD-11 uses \"gender incongruence\" and classifies it under sexual health conditions rather than mental disorders.\n\n**How it can show up**\n\n- Discomfort with one's body, such as primary or secondary sex characteristics\n- Strong desire to be treated as a different gender\n- Distress about being addressed or perceived as one's assigned sex\n- Anxiety, depression, or social withdrawal, particularly without support\n\n**Approaches to care**\n\nCare is individualized and may include:\n- Psychotherapy or counseling\n- Social transition (name, pronouns, clothing, hairstyle)\n- Medical interventions such as puberty blockers, hormone therapy, or surgery, depending on age, circumstances, and clinical guidelines\n\nIn children and adolescents, clinical approaches are actively debated. Several European countries have recently become more cautious about medical interventions for minors, while major U.S. medical associations generally support access to gender-affirming care with proper assessment. Research on long-term outcomes is ongoing.\n\n**Support matters.** Studies generally find that distress is reduced by family and social acceptance and access to knowledgeable care.\n\nIf you're asking because of personal experience or someone close to you, a clinician experienced in gender-related care can help. I'm happy to go into more detail on any part of this.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 756,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

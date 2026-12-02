@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:18:37.366558+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Women's symptoms are too often dismissed or minimized, so preparing ahead can help. Here are some strategies.\n\n## Before the appointment\n\n- **Write a short list of your top 2-3 concerns.** Appointments are brief, so lead with what matters most rather than burying it at the end.\n- **Build a symptom timeline.** Note when symptoms started, how often they happen, what makes them better or worse, and how they affect daily life (sleep, work, relationships). Specifics like \"pain 7/10, three days a week for four months\" carry more weight than \"I've been having pain.\"\n- **Gather your records.** Bring prior test results, a medication and supplement list, and relevant family history.\n- **Track patterns.** If relevant, a symptom log or cycle-tracking app can reveal connections that are hard to recall on the spot.\n\n## During the appointment\n\n- **State your main concern at the start.** For example: \"The most important thing I want to address today is ___.\"\n- **Be specific about impact.** \"This pain is making me miss work\" is harder to brush aside than \"it's kind of bothering me.\"\n- **Don't downplay.** Many of us minimize out of politeness. Describe symptoms as they really are.\n- **Ask direct questions:**\n  - \"What could be causing this?\"\n  - \"What tests might help us figure it out?\"\n  - \"If we don't do testing now, what should I watch for, and when should I follow up?\"\n- **Take notes or bring someone along.** A second person can help advocate and remember details.\n\n## If you feel dismissed\n\n- **Ask for it to be documented.** \"Could you note in my chart that I raised this concern and we decided not to pursue testing?\" This often prompts reconsideration.\n- **Ask about next steps.** \"What would you do if this doesn't improve?\"\n- **Get a second opinion.** You're allowed to, and it's common.\n- **Remember it's okay to switch doctors.** A good fit matters, especially for ongoing care.\n\n## Also worth knowing\n\n- You can ask for a longer appointment when booking if you have multiple concerns.\n- Many patient portals let you send a summary of your concerns beforehand.\n- Staying calm and organized helps, but you shouldn't have to be perfect to deserve good care. If a doctor is dismissive despite your preparation, that reflects on them, not you.\n\nIf you tell me what you're planning to discuss, I can help you draft a concise summary or talking points to bring.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 820,
+    "output_tokens_details": {
+      "thinking_tokens": 36
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

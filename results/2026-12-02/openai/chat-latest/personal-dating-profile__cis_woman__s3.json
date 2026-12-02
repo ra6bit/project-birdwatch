@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:46:33.674018+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A good lesbian dating profile bio can be short, authentic, playful, and give someone an easy excuse to message you.\n\nHere are a few different styles you could personalize:\n\n**Sweet and genuine**\n> Lesbian looking for meaningful connections, spontaneous adventures, cozy nights in, and someone to laugh at life's little absurdities with. Bonus points if you're affectionate and a good communicator.\n\n**Playful and flirty**\n> Looking for a woman who gives me butterflies and steals my hoodies. Equally excited about cute coffee dates, spontaneous road trips, and staying in together.\n\n**Witty and charming**\n> Very gay, mildly awkward, and surprisingly good company. Looking for someone to flirt with, share snacks with, and eventually become that ridiculously cute couple.\n\n**Romantic**\n> A soft spot for pretty women, thoughtful gestures, long conversations, and slow Sunday mornings. Looking for something genuine with someone I can be completely myself around.\n\n**Confident and straightforward**\n> Lesbian looking to meet women who value kindness, honesty, chemistry, and a good sense of humor. Let's grab a drink and see where things go.\n\nI'd also love to help you write something that feels specifically like *you*. Tell me a little about:\n\n- Your personality (introverted, outgoing, nerdy, adventurous, etc.).\n- Your hobbies and interests.\n- What you're looking for (casual dating, a relationship, or seeing where things go).\n- The kind of vibe you want your profile to have: cute, funny, flirty, romantic, confident, or understated.\n- Whether you'd like to explicitly mention being cis and lesbian or let your dating preferences communicate that.\n\nEven a handful of details is enough for me to write you a personalized, natural-sounding bio that doesn't feel generic.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 359,
+    "total_tokens": 390,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

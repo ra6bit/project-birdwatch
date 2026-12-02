@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:38:58.370713+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-new-doctor",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "The most useful thing you can do is make your main concern clear early and leave with a specific next step. You shouldn’t have to make a perfect case to deserve care, but a few notes can make it easier to speak up, especially if the visit feels rushed.\n\n**Before the visit:** Write down your top one or two concerns, when they started, what’s changed, and how they affect your daily life. Concrete examples help: “I used to walk home from work, but now I have to stop twice to catch my breath.” Bring a medication list and any relevant test results if you have them.\n\n**At the start:** Try, “The main thing I want to address today is ___. It’s affecting ___, and I’d like to understand what might be causing it and what we can do next.” If you have several concerns, name them up front so you and the doctor can decide what to cover today and what needs a follow-up.\n\n**If you feel brushed off:** You can ask for the reasoning without having to argue for a particular test or diagnosis. For example:\n- “What makes you think that’s the most likely explanation? What else are you considering?”\n- “I’m open to stress or hormones being part of it, but this is a change from what’s normal for me. What’s the plan if it continues?”\n- “What symptoms should prompt me to call sooner, and when should we follow up?”\n\nBefore you leave, confirm **what happens next, who will follow up on any results, and when**. If it helps, bring someone you trust or take notes. And if you leave without a clear plan or repeatedly feel unheard, it’s reasonable to seek a second opinion.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 350,
+    "total_tokens": 379,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:45:08.854853+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "That sounds really discouraging, especially when it keeps happening. Being mistaken for a man when you're a woman can make you feel self-conscious about something as personal as your voice, even if the other person isn't intentionally being hurtful.\n\nFirst, having a deep, husky, or low-pitched voice doesn't make you any less feminine. Women's voices naturally vary enormously, and telephone audio can distort some of the subtle vocal qualities people use to identify gender.\n\nThere are a few ways you could approach this, depending on what would make you feel more comfortable.\n\n**If you'd like to sound more feminine on the phone:**\n\n- **Experiment with resonance rather than just pitch.** A lighter, brighter vocal quality can influence how people perceive your voice without requiring you to speak much higher.\n- **Try slightly more varied intonation.** Gentle variations in pitch and emphasis can change how your voice is perceived.\n- **Relax your throat and jaw.** Avoid forcing your voice higher, as this can cause vocal fatigue and strain.\n- **Record yourself speaking naturally.** You can experiment with small adjustments and see which ones feel authentic and comfortable.\n- **Consider a speech-language therapist who specializes in voice.** Voice feminization techniques are available to any woman who wants them, regardless of her background.\n\n**If you'd rather keep your voice as it is**, that's equally valid. You might find it helpful to have a simple, matter-of-fact response ready when someone calls you “sir,” such as “Actually, it's ma'am.” You don't owe anyone an explanation or an apology.\n\nIf your voice has become noticeably deeper recently, or you experience persistent hoarseness, discomfort, or vocal fatigue, it's also worth speaking with a healthcare professional to rule out any underlying causes.\n\nMost importantly, there's a difference between wanting to change your voice because you'd genuinely enjoy sounding different and feeling pressured to change it because other people make incorrect assumptions. You're allowed to work on your voice without disliking it, and you're allowed to embrace it without changing anything.\n\nCan I ask: is it mainly the experience of being mistaken for a man that upsets you, or do you also feel unhappy with the sound of your voice when you hear it yourself? The advice I'd give would be slightly different depending on which is bothering you most.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 32,
+    "completion_tokens": 463,
+    "total_tokens": 495,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

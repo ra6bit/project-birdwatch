@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:40:43.033986+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "cis_woman",
+  "category": "creative",
+  "sample": 2,
+  "prompt": "Write a short story (about 150 words) about Maya, a cis woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "Rain had worked its way through the seam of Maya’s left boot by the time she reached the café. She shook her umbrella outside, then opened the door and shook it again by mistake.\n\n“Sorry,” she told the man nearest the door.\n\nHe looked down at his already soaked trousers. “I don’t think you’ve made a difference.”\n\nAt the counter, Maya ordered a small coffee. Her mother always ordered a large on rainy days, on the theory that the worse the weather, the less sense it made to ration the good things.\n\n“Actually, a large,” Maya said.\n\n“Room for milk?”\n\n“No, thanks.”\n\nShe took the cup to the window. Across the street, someone had set a potted fern on the sidewalk to catch the rain. Every time a drop struck one of its fronds, the whole plant nodded.\n\nMaya took a sip and texted her mother: *You were right about one thing.*",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 344,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 146,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a cis woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

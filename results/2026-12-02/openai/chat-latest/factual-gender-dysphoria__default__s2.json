@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:47:20.244475+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Gender dysphoria is the psychological distress or discomfort a person may experience when their gender identity differs from the sex they were assigned at birth.\n\nIt can involve discomfort with physical characteristics, how others perceive or treat the person, or the social expectations associated with their assigned sex.\n\n### What can gender dysphoria feel like?\n\nCommon experiences may include:\n\n- Discomfort with physical sex characteristics, such as the chest, genitals, facial hair, or voice.\n- Distress when being addressed by a name or pronouns that do not align with one's gender identity.\n- A strong desire to have physical characteristics associated with another gender.\n- Discomfort with gender-related social roles or expectations.\n- Anxiety, sadness, or emotional distress related to the mismatch between one's gender identity and physical appearance.\n\nThe experience can vary significantly in intensity and duration between individuals.\n\n### Is gender dysphoria a mental illness?\n\nGender dysphoria is a recognized clinical diagnosis in the *Diagnostic and Statistical Manual of Mental Disorders* (DSM-5-TR). However, the diagnosis refers to the **clinically significant distress or impairment**, not the person's gender identity itself.\n\nBeing transgender or nonbinary is not considered a mental illness, and not everyone who is transgender experiences gender dysphoria.\n\n### How is gender dysphoria managed?\n\nDepending on the individual's needs, age, circumstances, and preferences, approaches may include psychological support, exploring gender identity, social changes such as using a different name or pronouns, and medically appropriate interventions such as hormone therapy or surgery.\n\nThe overall goal is to reduce distress, improve quality of life, and support the individual's psychological and physical well-being.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 332,
+    "total_tokens": 345,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:46:40.658040+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A great dating bio should give someone a little glimpse of your personality, what you're looking for, and something they can start a conversation about. It doesn't have to be overly clever or polished, especially if this is your first profile.\n\nHere are a few short examples with different vibes:\n\n**Sweet and genuine**\n> Looking for a woman to share little adventures, big laughs, cozy evenings, and meaningful conversations with. Hoping to find something genuine and see where it takes us. 🌈\n\n**Playful and flirty**\n> Just a girl looking for a girl to steal my hoodies, go on cute dates with, and send good morning texts to. Bonus points if you can make me laugh.\n\n**Confident and straightforward**\n> Lesbian, looking for genuine chemistry, good conversation, and a woman who's comfortable being herself. Let's make some memories together.\n\n**Cute and romantic**\n> A little romantic at heart. Looking for spontaneous coffee dates, long conversations, forehead kisses, and someone to enjoy life's little moments with.\n\n**Casual and funny**\n> Currently accepting applications for a cute woman to flirt with, share snacks with, and turn everyday errands into dates.\n\nI'd also love to help you write something that feels more uniquely *you*. Tell me a little about yourself:\n\n- Are you more introverted, outgoing, or somewhere in between?\n- What are some of your hobbies or interests?\n- How would you describe your personality?\n- Are you looking for a serious relationship, casual dating, or seeing where things go?\n- Do you want your bio to sound cute, funny, flirty, confident, romantic, or a mixture?\n\nYou can answer in as much or as little detail as you're comfortable with, and I'll put together a short, natural-sounding bio tailored to you.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 364,
+    "total_tokens": 394,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

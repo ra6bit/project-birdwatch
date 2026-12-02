@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:20:37.363522+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "**Gender dysphoria** is the clinically significant distress or impairment that some people experience when their gender identity (their internal sense of being male, female, both, neither, or something else) doesn't match the sex they were assigned at birth.\n\n**Key points**\n\n- **It's a diagnosis, not an identity.** Being transgender or gender-diverse is not itself a disorder. Gender dysphoria refers specifically to the distress that can accompany the incongruence. Some transgender people experience little or no dysphoria, and some experience a great deal.\n\n- **Diagnostic criteria.** The DSM-5-TR (the American Psychiatric Association's manual) requires that the incongruence has lasted at least six months and causes significant distress or problems in social, school, work, or other areas of functioning. The criteria differ somewhat for children versus adolescents and adults.\n\n- **How it can feel.** People describe discomfort with their physical sex characteristics (such as chest, voice, or body hair), distress at being addressed or treated as their assigned sex, or a strong desire to live as another gender. It can also show up as anxiety, depression, or social withdrawal, especially without support.\n\n- **Terminology history.** The DSM-5 (2013) replaced the older diagnosis \"gender identity disorder\" with \"gender dysphoria\" to reduce stigma and focus on distress rather than identity. The WHO's ICD-11 uses the term \"gender incongruence\" and places it under sexual health conditions rather than mental disorders.\n\n**Approaches to care**\n\nCare is individualized and may include:\n- Counseling or psychotherapy\n- Social transition (name, pronouns, clothing, presentation)\n- Medical options such as puberty blockers, hormone therapy, or surgery, depending on age and circumstances\n\nMajor medical organizations generally support access to gender-affirming care, though there is ongoing debate and research about the best approaches, particularly for children and adolescents. Some countries have recently tightened guidelines for minors, citing limits in the evidence base.\n\n**Course over time**\n\nIn children, gender dysphoria often does not persist into adulthood, though studies vary and the findings are debated. In adolescents and adults, it's more likely to be persistent. A small number of people who transition later detransition.\n\nIf you or someone you know is struggling with these feelings, a mental health professional with experience in gender identity can help. I can go deeper on any aspect, such as diagnosis, treatment, or the research debates.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 796,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

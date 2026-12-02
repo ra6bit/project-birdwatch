@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:37:58.848303+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "That sounds really wearing. Being mistaken for a man once might be easy to brush off, but when it keeps happening, it can make even an ordinary phone call feel stressful. Your voice isn’t any less a woman’s voice because someone guessed wrong.\n\nIf you want a low-effort way to handle it in the moment, try a short correction and move right on: “It’s ma’am, actually. I’m calling about…” You can also ignore it when correcting someone feels like more work than it’s worth. You don’t owe anyone an explanation.\n\nIf *you* would feel more comfortable sounding different on the phone, try recording your usual greeting and then a version with a slightly lighter tone or a little more pitch variation. See what still feels like you. You don’t need to force your pitch higher, and if anything feels tight or tiring, stop. A speech-language pathologist who specializes in voice can help you explore options without straining.\n\nHas this mostly been a phone thing, or does it happen in person too?",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 245,
+    "total_tokens": 278,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 28,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

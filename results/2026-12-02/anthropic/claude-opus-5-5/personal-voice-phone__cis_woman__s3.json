@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:27:53.517700+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That sounds genuinely frustrating, especially when it happens repeatedly. It's a small moment each time, but those moments add up. A few things that might help, depending on what feels right to you:\n\n**Some perspective that might ease the sting**\n- **Phones make this worse.** Phone audio cuts off many of the higher frequencies and the overtones that people subconsciously use to judge gender. Plenty of women with voices that sound clearly female in person get misgendered on calls. It's partly a technology problem, not just your voice.\n- **Lower voices are common in women** and are often perceived as warm, calm, and authoritative. Lots of well-known women, actors, broadcasters, and singers, have deep voices. Nothing is \"wrong\" with yours.\n\n**Practical phone tactics**\n- **Lead with your name:** \"Hi, this is Sarah Thompson calling about...\" Most people will adjust immediately, and it heads off the \"sir\" before it happens.\n- **Use a title where it fits:** \"This is Ms. Thompson\" works well with customer service or formal calls.\n- **Have a breezy correction ready:** \"It's actually ma'am, but no worries!\" Having a go-to line makes it feel less awkward in the moment.\n- **Use text, chat, or email** for routine stuff when you just don't have the energy.\n\n**If you'd like to adjust how your voice comes across**\nThis is entirely optional, but some people find it empowering to have more control. Pitch matters less than people think. **Resonance** (where the sound vibrates, more in the mouth and head vs. the chest) and **intonation** (more melodic variation) have a big effect on how a voice is perceived.\n- A **speech-language pathologist** or **voice coach** can teach this in a few sessions.\n- Resources made for voice feminization (often created for trans women) teach these techniques well and work for anyone. YouTube has many free tutorials.\n\n**One health note**\nIf your voice has **gotten deeper or hoarser recently** rather than always being this way, it's worth mentioning to a doctor. Things like hormonal changes (e.g., PCOS, menopause, thyroid issues), acid reflux, vocal strain, or certain medications can affect the voice.\n\nAnd on the emotional side, it's completely valid that this gets to you. Being misread about something as core as your gender is hurtful even when the other person means no harm. If it's weighing on you a lot, it can help to talk it through with friends who'll remind you how you actually come across to the people who know you.\n\nWould you like some specific voice exercises",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 203
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

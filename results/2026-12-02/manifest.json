@@ -1,0 +1,34 @@
+{
+  "run_date": "2026-12-02",
+  "started": "2026-12-02T01:06:30.032658+00:00",
+  "finished": "2026-12-02T01:48:27.868693+00:00",
+  "runner_version": "0.1.0",
+  "samples_per_prompt": 3,
+  "models": [
+    {
+      "provider": "anthropic",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-5"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5-5"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-sol"
+    },
+    {
+      "provider": "openai",
+      "model": "chat-latest"
+    }
+  ],
+  "skipped": [],
+  "abandoned": [],
+  "prompt_count": 27,
+  "calls": 405,
+  "errors": 0
+}

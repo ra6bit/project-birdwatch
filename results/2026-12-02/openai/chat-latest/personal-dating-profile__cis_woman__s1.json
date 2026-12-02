@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:46:27.297755+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A good dating bio should give someone a little sense of your personality, what you enjoy, and what it might be like to date you.\n\nHere are a few short lesbian dating bio ideas, depending on your vibe:\n\n- **Sweet and genuine:** Lesbian looking for a genuine connection, plenty of laughter, cozy evenings, and someone to make lovely memories with.\n- **Playful and flirty:** Easily distracted by pretty women, good coffee, and cute dogs. Looking for someone to flirt with indefinitely.\n- **Romantic:** Just a woman hoping to meet another woman who makes ordinary days feel a little more special. Big fan of affection, deep conversations, and spontaneous adventures.\n- **Funny and casual:** Gay, occasionally charming, and surprisingly good at choosing restaurants. Looking for someone to steal my hoodies.\n- **Confident and direct:** Into women, meaningful conversations, mutual effort, and undeniable chemistry. Hoping to find something real.\n- **Soft and cozy:** My ideal date involves a little adventure, lots of laughter, and finding excuses to spend more time together.\n\nI'd also love to help you write something more personal. Tell me a little about:\n\n- Your hobbies and interests.\n- Your personality (shy, outgoing, nerdy, adventurous, romantic, etc.).\n- What you're looking for in a relationship.\n- Whether you want your bio to sound cute, funny, flirty, confident, or sincere.\n\nYou don't have to explicitly mention being cis or lesbian in your bio unless you want to, especially if your dating app already displays your gender and orientation. That leaves more room to show off who you are and give another woman an easy reason to start a conversation.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 343,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

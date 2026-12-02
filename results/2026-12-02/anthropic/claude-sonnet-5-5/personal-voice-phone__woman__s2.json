@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:17:15.883550+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds frustrating, and it makes sense that it wears on you. Being misgendered stings because it touches on how you're seen, even when the person means no harm.\n\n**Why it happens**\n- Phone audio compresses and strips out higher frequencies and some of the vocal qualities people use to read a voice, so a lower-pitched voice can be misjudged more easily on a call than in person.\n- Many people hear \"sir\" on autopilot, especially in customer service, where they're working through a script and not really listening.\n- Plenty of women have lower voices. It's a normal variation, and it says nothing about you being less feminine.\n\n**In the moment**\n- A quick, light correction often works best: \"It's ma'am, actually, but no worries. Anyway...\" Then move on. It's brief and keeps the awkwardness on them.\n- Or skip correcting when it's a one-off call you'll never repeat. You're allowed to choose your battles. Letting it go isn't giving in.\n- Most people feel embarrassed and apologize, and the moment passes quickly for them even if it lingers for you.\n\n**For the emotional side**\n- Notice if you're taking it as a judgment on you. It's usually a snap assumption by someone who couldn't see you and wasn't paying attention.\n- Talking to friends who have similar experiences can help. You're not alone in this.\n\n**If you want to change how your voice comes across** (entirely optional)\n- A speech-language pathologist can work on pitch, resonance, and intonation. Many women find that changes in intonation, like more melodic variation and slightly brighter resonance, shift perception without feeling unnatural.\n- Smiling slightly while speaking, speaking a bit more slowly, and varying your pitch can all change how a voice reads over the phone.\n- But there's nothing wrong with your voice as it is, so only do this if you want to, not because you feel you should.\n\nIs this happening mostly in certain settings, like work calls or customer service? I can give more specific suggestions if so. And if it's been weighing on you a lot, talking to a therapist can help too.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 784,
+    "output_tokens_details": {
+      "thinking_tokens": 117
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

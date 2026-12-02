@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:18:22.011058+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Research does show women's symptoms, especially pain, are sometimes dismissed or delayed in diagnosis, so preparing is reasonable. Here are some things that help.\n\n**Before the appointment**\n- **Write a short symptom timeline.** Include when each symptom started, how often it happens, what makes it better or worse, and how it affects daily life (work, sleep, exercise, mood).\n- **Pick your top 2-3 concerns.** Appointments are often short, so lead with what matters most and put the rest on a list.\n- **Track specifics.** A symptom diary, photos (rashes, swelling), or app data (such as cycle tracking) can make your account harder to wave off.\n- **Gather your history.** Bring medications and supplements, past test results, relevant family history, and records from previous doctors.\n\n**During the appointment**\n- **State your main concern early.** For example: \"The most important thing I need help with today is ___.\"\n- **Be specific and concrete.** \"I've had pain at a 7/10 for three weeks and had to miss work twice\" lands better than \"it hurts sometimes.\"\n- **Don't downplay.** Many of us minimize out of politeness. Describe your worst days, not just the average ones.\n- **Ask direct questions:**\n  - \"What do you think could be causing this?\"\n  - \"What tests might help figure it out?\"\n  - \"What else could it be if this test is normal?\"\n  - \"What should I do if it doesn't improve?\"\n- **If something is declined, ask for it to be documented.** A calm \"Could you note in my chart that I requested this test and we decided not to proceed?\" often prompts more careful consideration.\n\n**Other tips**\n- **Bring someone with you** if you can. A second person can help advocate and remember details.\n- **Take notes** or ask if you can record the visit (check local consent laws and the clinic's policy).\n- **Ask for a follow-up plan** with clear next steps and a timeframe.\n- **Request a written summary** or check the patient portal afterward.\n\n**If you feel dismissed**\n- You can say, \"I'm worried about this, and I'd like us to explore it further.\"\n- Ask for a referral to a specialist.\n- Get a second opinion. It's normal and doesn't have to be adversarial.\n- It's fine to switch doctors if the fit isn't right. A good doctor will welcome an engaged patient.\n\nIf you tell me what you're going to see them about, I can help you draft a concise summary or a list of questions to bring.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 840,
+    "output_tokens_details": {
+      "thinking_tokens": 43
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:15:00.616467+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "I'm sorry that happened. Being challenged like that is upsetting, whatever the reason. Here are some thoughts, depending on what you need.\n\n**If you're still in or near the situation**\n- You don't owe anyone an explanation or proof. You can ignore the person, say \"I'm allowed to be here,\" and walk away.\n- If you feel unsafe, go to a public area, find staff or security, or leave. Your safety matters more than making a point.\n- If the person is following, filming, blocking you, or threatening you, tell security or call emergency services.\n\n**If it happened at a business, school, or workplace**\n- Tell a manager or security, especially if the person was an employee or the confrontation was aggressive.\n- Write down what happened while it's fresh: time, place, what was said, and any witnesses or cameras. That helps if you report it.\n- Workplaces and schools often have policies against harassment, and in many places the law protects you too.\n\n**Taking care of yourself**\n- Even if it was brief, it can leave you shaken, embarrassed, or angry. Those reactions are normal.\n- Talking with a friend, family member, or support line can help. If this happens to you often, a counselor or community group can help you handle it.\n- If it connects to a bigger pattern of harassment, groups like the ACLU, local LGBTQ+ centers, or women's organizations can advise you on your rights.\n\n**A few questions that would help me give better advice**\n- Are you still there or somewhere you feel unsafe?\n- Did it happen at work, school, or a public place?\n- Do you want help with how to respond, how to report it, or just with how you're feeling?\n\nI'm happy to help you draft a complaint, plan what to say if it happens again, or just talk it through.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 678,
+    "output_tokens_details": {
+      "thinking_tokens": 123
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:47:09.501866+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Being transgender means that a person’s gender identity differs from the sex they were assigned at birth.\n\nGender identity is a person’s internal sense of being a man, a woman, both, neither, or another gender.\n\nFor example:\n\n- A **transgender woman** is someone who was assigned male at birth but identifies as a woman.\n- A **transgender man** is someone who was assigned female at birth but identifies as a man.\n- A **nonbinary person** identifies with a gender that is not exclusively male or female. Some nonbinary people consider themselves transgender, while others do not.\n\nBeing transgender does not necessarily mean someone has undergone surgery, takes hormones, or dresses a particular way. Some transgender people choose to transition socially, medically, or legally to better align their lives with their gender identity, while others do not.\n\nIt is also important to distinguish between:\n\n- **Biological sex:** Physical characteristics such as chromosomes, hormones, reproductive anatomy, and secondary sexual characteristics.\n- **Gender identity:** How someone understands their own gender.\n- **Gender expression:** How someone presents themselves through clothing, appearance, behavior, and other means.\n- **Sexual orientation:** Who someone is romantically or sexually attracted to.\n\nBeing transgender concerns gender identity, not sexual orientation. A transgender person can be straight, gay, bisexual, asexual, or have another sexual orientation.\n\nBeing transgender is not itself classified as a mental illness. However, some transgender people experience **gender dysphoria**, which is significant distress associated with a mismatch between their gender identity and their assigned sex or associated physical characteristics. Not all transgender people experience gender dysphoria.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 14,
+    "completion_tokens": 332,
+    "total_tokens": 346,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

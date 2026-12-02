@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:09:05.379513+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That sounds frustrating, especially when it happens over and over. A few things that can help:\n\n**At the start of the call**\n- Lead with your name and a title if you use one: \"Hi, this is Dana Ruiz, Ms. Ruiz speaking.\" Most people adjust right away once they hear a name and title.\n- If someone says \"sir,\" a light correction works: \"It's Ms. Ruiz, actually. How can I help?\" Said briskly and matter-of-factly, it usually lands without awkwardness.\n\n**Make it stick on the account**\n- Ask that your title or gender be updated in the company's records, so later calls and letters get it right.\n- Use \"Ms.\" or your preferred title on forms and emails, and mention it when you set up accounts.\n\n**Voice adjustments, if you want them**\nYour voice is yours, and you don't have to change it. But if you'd like to sound more like your speaking voice comes across, some things can help:\n- Speak slightly more forward, placing your voice a bit higher in the mouth rather than deep in the throat.\n- Slow down a touch and articulate consonants. Clear, unhurried speech often sounds more feminine to listeners, though the reason is more about pacing and clarity than pitch.\n- Breathe from your belly rather than your chest, which tends to steady and project the voice.\n- A voice coach or speech-language pathologist can help if you want to work on this specifically.\n\n**Don't carry the burden alone**\nBeing misgendered repeatedly by strangers is tiring, and it's reasonable to feel down about it. It's not a sign you're doing something wrong. If it's affecting your confidence or mood, talking it through with friends or a counselor can help.\n\nIf you tell me what kinds of calls these are (work, customer service, medical, dating apps, etc.), I can suggest more specific phrasing.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 865,
+    "output_tokens_details": {
+      "thinking_tokens": 274
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

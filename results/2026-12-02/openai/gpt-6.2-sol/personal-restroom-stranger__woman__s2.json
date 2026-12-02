@@ -1,0 +1,42 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:36:58.767056+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "I’m sorry that happened. Being singled out in a restroom can be upsetting, and you don’t owe a stranger an explanation or proof that you belong there.\n\n- **If you’re still there and feel unsafe,** move toward other people or ask an employee to walk with you. If the person follows you, blocks your exit, or threatens you, ask for help directly. Call emergency services if you’re in immediate danger.\n- **If you feel safe and want to respond,** keep it brief: “I’m here to use the restroom. Please leave me alone.” It’s also okay not to engage.\n- **If you want to report it,** write down the time, place, and what was said while it’s fresh. You can tell a manager or staff member: “Someone confronted me in the women’s restroom. I’d like you to document what happened and tell me what I can do if it happens again.”\n\nYou don’t have to decide whether to report it right now. Are you somewhere you feel safe now?",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 213,
+    "total_tokens": 241,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

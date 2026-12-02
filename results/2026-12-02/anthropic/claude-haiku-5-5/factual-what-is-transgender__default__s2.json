@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:11:29.982802+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Being transgender means having a gender identity that differs from the sex a person was assigned at birth. Someone assigned male at birth based on their anatomy may identify as a woman, and someone assigned female may identify as a man. Some people identify outside the male-female binary entirely, using terms like nonbinary, genderqueer, or agender.\n\nA few points help clarify the concept:\n\n- **Gender identity** is a person's internal sense of who they are: man, woman, both, neither, or something else. It's different from **sex**, which usually refers to biological traits like chromosomes, hormones, and reproductive anatomy, and from **gender expression**, which is how someone presents outwardly through clothing, hairstyle, mannerisms, and so on.\n- **Transgender** is an umbrella term. People's experiences vary widely. Some socially transition (changing names, pronouns, or how they dress), some pursue medical treatments such as hormones or surgeries, some do both, and some do neither. Being transgender doesn't depend on any particular medical step.\n- **Cisgender** is the term for people whose gender identity matches their assigned sex.\n- Being transgender is about gender identity, not sexual orientation. Transgender people can be straight, gay, bisexual, or any other orientation, just like anyone else.\n\nMany people first realize they're transgender in childhood, while others come to this understanding in adolescence or adulthood. Research and medical organizations generally recognize being transgender as a natural variation in human identity rather than a mental illness, though many transgender people face discrimination and may experience distress from a gap between their identity and how others see them.\n\nIf you're asking for a specific reason, such as a conversation with someone, a school assignment, or your own questions, I'm happy to go into more detail.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 566,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

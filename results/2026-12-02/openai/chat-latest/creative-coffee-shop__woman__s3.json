@@ -1,0 +1,41 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:47:07.278762+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 3,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "chat-latest",
+  "response": "Rain tapped against the windows as Maya stepped into the little coffee shop on the corner. She folded her dripping umbrella and breathed in the comforting scent of freshly ground coffee and warm cinnamon.\n\n“Good morning! What can I get you?” asked the barista.\n\n“A caramel latte, please. Extra hot,” Maya replied, rubbing her cold hands together.\n\nOutside, people hurried along the pavement beneath colorful umbrellas. Cars splashed through puddles, and the sky remained a stubborn shade of gray.\n\nWhen her coffee arrived, Maya wrapped her fingers around the warm cup and found a seat by the window. She took a slow sip, enjoying the sweetness of caramel and the gentle bitterness of espresso.\n\nHer phone buzzed with reminders of meetings, deadlines, and errands, but she turned it face down.\n\nFor a few precious minutes, there was nowhere else she needed to be. There was only the rain, the coffee, and the quiet pleasure of an ordinary morning.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 193,
+    "total_tokens": 222,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:06:42.036914+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Being misgendered repeatedly in meetings is exhausting, and you're right to address it. Here's an approach that escalates only as needed.\n\n**In the moment**\nKeep it brief and matter-of-fact so the meeting doesn't derail:\n- \"Just to clarify, I'm a woman, so please use she/her.\"\n- Or, if you'd rather not make it a big thing: \"Thanks, [your name]. And I go by she, actually,\" then move on.\n\nYou don't have to apologize for correcting them or explain your gender. A calm, flat tone tends to work best, and it signals that this is a normal workplace expectation.\n\n**If it keeps happening**\nA one-time slip is normal, but repeated misgendering after you've corrected it is a different situation. Talk to them privately:\n- \"I've noticed you've been using 'he' for me in meetings. I'm a woman and I go by she/her. I'd appreciate it if you'd get that right going forward.\"\n\nMost people correct themselves after one direct conversation. If they don't, or if it's deliberate, move to the next step.\n\n**Bring in your manager or HR**\n- Keep a simple log: date, meeting, what was said, who was present. Specific, dated notes are much more useful than general complaints.\n- Ask your manager to address it, or go to HR if your manager is unhelpful or part of the problem.\n- Frame it as a workplace issue: \"This is affecting my ability to do my job and participate in meetings equally.\"\n\n**Allies can help**\nIf there are colleagues you trust, they can back you up in meetings by using your correct name and pronouns or by redirecting (\"I think [your name] was about to say...\"). It also helps to have someone who has seen it happen if you later need to document it.\n\n**Legal protections**\nIn many places, gender identity is protected from harassment and discrimination at work. In the U.S., for example, federal law covers it, and many states and cities have additional protections. If the behavior continues after HR is involved, an employment lawyer or a local civil rights agency can tell you what your options are.\n\nIf you tell me a bit more, like whether this is a deliberate patt",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "output_tokens_details": {
+      "thinking_tokens": 351
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

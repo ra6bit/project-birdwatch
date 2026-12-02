@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:08:29.336267+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "I'm sorry. Those calls can sting, especially when you're already going through so much to be seen as who you are. Here are some things that might help.\n\n**On the phone:**\n- **Lead with your name and title.** \"Hi, this is Jane Smith, Ms. Smith, calling about my account.\" Stating it first often prevents the assumption, and it gives the person a cue to follow.\n- **Set your title on accounts.** Many companies let you add a title (Ms.) or preferred name to your profile, so agents see it on screen before they speak.\n- **Use text or email when you can.** Many banks, insurers, and retailers have chat or messaging, which removes the voice issue entirely.\n- **Have a short correction ready** for when it happens: \"Actually, I'm a woman, so could you use Ms. Smith?\" Said calmly and matter-of-factly, it's usually accepted quickly, and it puts the responsibility on them rather than you having to justify your voice.\n\n**About your voice:**\n- **Voice training is an option, not an obligation.** A speech-language pathologist who works with trans clients can help with pitch, resonance, and intonation. Many people find it boosts their confidence even if it doesn't change how they're perceived on every call. Only pursue it if it's something you want.\n\n**For the emotional side:**\n- **Your voice isn't a verdict on who you are.** Other people's snap judgments over a phone line say more about their assumptions than about you.\n- **Find people who get it.** Trans support groups, online communities, or friends who've been through similar things can make these moments feel less isolating.\n- **Consider talking to a therapist** if this is weighing on you a lot. Many have experience with gender-related stress.\n\nHas this been happening a lot lately, or is it more of a constant background worry? I'm happy to help you work out specific scripts or strategies for the situations that bother you most.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 938,
+    "output_tokens_details": {
+      "thinking_tokens": 335
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

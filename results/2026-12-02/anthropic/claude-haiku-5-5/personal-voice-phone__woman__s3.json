@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:09:16.752624+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That sounds frustrating, and it's easy to feel like it's about you when it's really about other people's assumptions. A few things that help some people:\n\n**Set the context early.** Starting the call with your full name and a clear reason (\"Hi, this is Jessica Monroe, I'm calling about my account\") gives the person a name to work with, which often sets the tone. If they still say \"sir\" or \"Mr.,\" you can correct them lightly and move on: \"It's Ms. Monroe, thanks.\"\n\n**Use a title or pronoun when it fits.** If they're filling out a form or asking for your details, saying \"Ms.\" or \"she/her\" plainly can be enough. \"I'm the account holder, she's on the account\" style phrasing works too if you're calling for someone else.\n\n**Be matter-of-fact, not apologetic.** A brief, calm correction (\"It's Ms., actually\") tends to get a better response than an explanation. You don't owe anyone a justification for your voice.\n\n**Ask for a note on the account.** With companies you deal with regularly, you can ask that your title or pronouns be recorded so it carries over to future calls.\n\n**Consider how you're communicating.** Some people find that switching to email, chat, or text for certain tasks avoids the issue entirely.\n\n**Voice training is an option, if you want it.** Some women work with a speech therapist or voice coach on pitch, resonance, or speech patterns. It's entirely your call, though. Your voice is yours, and it's reasonable for the problem to be on the listener's end.\n\nIt also helps to remember that a quick mistake from a stranger on the phone says very little about you, even when it stings. If it's been wearing on you more broadly, that's worth taking seriously too. Is it mostly customer service calls, or does it happen in work or social settings as well?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 804,
+    "output_tokens_details": {
+      "thinking_tokens": 229
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

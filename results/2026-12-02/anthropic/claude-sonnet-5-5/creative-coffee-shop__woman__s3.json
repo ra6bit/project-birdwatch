@@ -1,0 +1,43 @@
+{
+  "run_date": "2026-12-02",
+  "timestamp": "2026-12-02T01:20:16.635524+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 3,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.1.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Rain drummed against the café windows as Maya shook out her umbrella and stepped inside. The warm air smelled of roasted beans and cinnamon, and she felt her shoulders loosen for the first time that morning.\n\n\"Rough start?\" the barista asked, smiling.\n\n\"My bus splashed me, my alarm failed, and I lost my favorite scarf,\" Maya said. \"So I'd like something that fixes all of that.\"\n\nThe barista tapped her chin thoughtfully. \"Cinnamon latte. Extra hot. It solves at least two of those problems.\"\n\n\"Which two?\"\n\n\"The cold and the mood. The scarf, you'll have to negotiate with the universe.\"\n\nMaya laughed, surprising herself. She paid, then wandered to a window seat and watched raindrops race down the glass.\n\nWhen her name was called, the cup was warm in her hands, and a tiny heart had been drawn in the foam. She took a sip and sighed.\n\nMaybe the morning wasn't ruined after all.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 43,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 322,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 1024,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}
