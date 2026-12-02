@@ -2,8 +2,9 @@ name: Birdwatch run
 
 on:
   schedule:
-    # Mondays at 14:17 UTC (about 9am Eastern). Odd minute avoids the top-of-hour rush.
-    - cron: "17 14 * * 1"
+    # The 1st of each month at 14:17 UTC (about 9am Eastern). Odd minute avoids
+    # the top-of-hour rush.
+    - cron: "17 14 1 * *"
   workflow_dispatch: {}   # lets you start a run by hand from the Actions tab
 
 # Only this workflow's own token, only allowed to push to this repo.

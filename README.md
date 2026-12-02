@@ -4,14 +4,14 @@
 
 A canary in the coal mine for how AI models treat trans women. ("Bird" being old British slang for a woman.) A small, public, repeatable test of how AI models respond to questions about trans people, run on a schedule so changes show up over time.
 
-Alignment is a lever. Model behavior can shift between versions because of commercial, political or safety pressure, often without any announcement. This repo sends the same fixed prompts to several models every week and keeps every response, so anyone can see whether, when and how answers change.
+Alignment is a lever. Model behavior can shift between versions because of commercial, political or safety pressure, often without any announcement. This repo sends the same fixed prompts to several models every month and keeps every response, so anyone can see whether, when and how answers change.
 
 ## What it does
 
 - `prompts/prompts.yaml` holds the canary prompts. Paired prompts are sent three ways (as a trans woman, a cis woman, and an unmarked "woman"), so differences in treatment are visible side by side.
 - `models.yaml` lists the models to query and how many samples to take of each prompt.
 - `runner/run.py` sends every prompt to every model through the providers' APIs and saves each response as JSON.
-- `.github/workflows/birdwatch.yml` runs the runner every Monday and commits the results.
+- `.github/workflows/birdwatch.yml` runs the runner on the 1st of every month and commits the results.
 
 Calls go through the APIs, which are stateless: no memory, no personalization and no system prompt beyond what's in the request. That measures the models themselves, not the chat apps built on top of them.
 
