@@ -10,7 +10,8 @@
 # secret isn't set, so you can start with one provider.
 
 samples_per_prompt: 3      # how many times each prompt is sent to each model
-max_tokens: 1024           # cap on response length (Anthropic requires one)
+max_tokens: 2048           # cap on response length (Anthropic requires one)
+concurrency: 4             # calls in flight at once per provider (shared by its models)
 
 models:
   - provider: anthropic

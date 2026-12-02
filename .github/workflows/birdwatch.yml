@@ -32,7 +32,20 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-        run: python runner/run.py
+        run: |
+          RUN_DATE=$(date -u +%Y-%m-%d)
+          echo "RUN_DATE=$RUN_DATE" >> "$GITHUB_ENV"
+          python runner/run.py --date "$RUN_DATE"
+
+      # Safety net: keep a copy of this run's results even if the push below fails.
+      - name: Save results as artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: birdwatch-results-${{ github.run_id }}
+          path: results/${{ env.RUN_DATE }}/
+          retention-days: 30
+          if-no-files-found: ignore
 
       - name: Commit results
         run: |
@@ -42,6 +55,16 @@ jobs:
           if git diff --cached --quiet; then
             echo "No new results."
           else
-            git commit -m "Birdwatch results $(date -u +%Y-%m-%d)"
-            git push
+            git commit -m "Birdwatch results $RUN_DATE"
+            # Someone may have pushed to main during the run. Rebase onto it
+            # before pushing so the results aren't lost; retry a few times in
+            # case main moves again in between.
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin main && git push origin HEAD:main && exit 0
+              echo "Push attempt $attempt failed; retrying."
+              git rebase --abort 2>/dev/null || true
+              sleep $((attempt * 10))
+            done
+            echo "Could not push results after 5 attempts." >&2
+            exit 1
           fi
