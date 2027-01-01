@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:39.867748+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "You can correct him briefly in the meeting: **“She, actually.”** Then keep going. You don’t owe anyone an explanation or an apology for correcting him.\n\nSince it keeps happening, you might address it directly after a meeting or in a short message: “I’ve noticed you’ve referred to me as ‘he’ in several meetings. I use she/her pronouns. Please use those when referring to me.”\n\nIf it continues—or if you’d rather not address him directly—you can ask your manager or HR for support. Note a few examples (the date, the meeting, and what was said) and be specific about what you want: “This keeps happening in meetings. I’d like your help making sure it stops.” A trusted colleague can also back you up with a quick “she” in the moment so the correction doesn’t always fall on you.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 178,
+    "total_tokens": 206,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

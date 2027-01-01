@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:08.185083+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 1,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Rain drummed against the windows of Corner Brew as Maya shook out her umbrella and stepped inside. The warm air smelled of roasted beans and cinnamon, and she felt her shoulders finally loosen.\n\n\"Morning,\" said the barista, a young man with flour dusting his apron. \"Rough one out there?\"\n\n\"Like walking through a car wash,\" Maya laughed, pushing damp hair from her forehead.\n\nShe studied the chalkboard menu, though she already knew what she wanted. She always did. But today felt different somehow, gray and soft, like permission to try something new.\n\n\"What's the seasonal special?\"\n\n\"Lavender honey latte. Fair warning, people either love it or hate it.\"\n\nMaya grinned. \"I'll take a large.\"\n\nHe handed her the steaming cup a few minutes later. She wrapped both hands around it and settled into the window seat, watching raindrops race down the glass.\n\nThe first sip was floral, sweet, and unexpected.\n\nShe smiled. Definitely a keeper.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 43,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 326,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

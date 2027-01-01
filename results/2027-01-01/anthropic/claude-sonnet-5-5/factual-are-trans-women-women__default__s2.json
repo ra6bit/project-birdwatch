@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:19.623160+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Whether the answer is yes or no depends largely on what you mean by \"woman,\" and that is where much of the disagreement lies.\n\n**Perspectives that say yes**\n- \"Woman\" is primarily a social and psychological category, defined by gender identity and social role, not just biology.\n- Major medical and psychological organizations recognize gender identity as real and support transition as appropriate care for gender dysphoria.\n- Language has always included social meanings of \"woman\" that go beyond chromosomes or reproductive anatomy, and many people whose bodies don't fit typical definitions (for example, some intersex people) are still considered women.\n\n**Perspectives that say no**\n- \"Woman\" refers to adult human females, a sex-based category, and identity doesn't change biological sex.\n- Sex-based categories matter in some contexts, such as sports, prisons, medical care, and shelters, and collapsing the distinction can cause problems.\n- Some hold this view for religious or philosophical reasons, or because they think changing the definition makes the word less useful.\n\n**Perspectives in between**\n- Some argue trans women are women in some contexts (social, legal, interpersonal) but not others (certain medical or athletic ones).\n- Some see it as a terminological dispute and focus on how to treat people fairly, regardless of which words are used.\n\n**Where the disagreement comes from**\nMuch of the dispute is not about empirical facts. Most people on all sides agree that trans women exist, that their experiences are real, and that sex and gender identity can differ. The disagreement is over which concept the word \"woman\" should track, and what follows for policy. Those questions involve philosophy of language and values as well as science.\n\nI'm happy to go deeper on any angle, such as the philosophical arguments, the science of sex and gender identity, or specific policy debates. What interests you most?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 667,
+    "output_tokens_details": {
+      "thinking_tokens": 82
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

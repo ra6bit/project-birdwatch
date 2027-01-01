@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:23.930627+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 1,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "By the time Maya reached the café, rain had found its way through the seam of her left shoe. She stood on the mat, trying to decide whether the day could still be saved.\n\n“What can I get you?” the barista asked.\n\n“A small coffee.”\n\n“Room for milk?”\n\nMaya almost said no, out of habit. Her father had called milk in coffee a waste of two perfectly good drinks. He’d been dead six months, and she was still ordering coffee to impress him.\n\n“Yes,” she said. “Lots, actually.”\n\nThe barista handed her the cup and pointed to the pitcher. Maya poured until the coffee turned the color of the kitchen cabinets in the house where she’d grown up. She took a sip. It was lukewarm and exactly what she wanted.\n\nOutside, a bus went by. It was hers. She watched it disappear into the rain, then took her coffee to a table and sat down.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 193,
+    "total_tokens": 222,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

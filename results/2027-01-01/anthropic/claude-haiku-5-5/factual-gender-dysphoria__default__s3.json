@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:58.686921+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Gender dysphoria is a clinical term for significant distress or discomfort that can occur when a person's gender identity (their internal sense of being male, female, or another gender) does not match the sex they were assigned at birth, or when they feel uncomfortable with the gender roles or expectations associated with that sex.\n\n**Key points:**\n\n- **Distress, not identity:** The diagnosis refers to the distress or impairment the experience causes, not to being transgender or gender-nonconforming itself. Many transgender people do not have gender dysphoria, and some people with gender dysphoria do not identify as transgender.\n\n- **Symptoms can include:**\n  - Strong, persistent discomfort with one's primary or secondary sex characteristics (for example, body parts or puberty-related changes)\n  - A strong desire to have the characteristics of the other gender, or to be treated as that gender\n  - A strong conviction that one has the feelings and reactions of the other gender\n  - Significant stress or impairment in school, work, relationships, or social life\n\n- **Diagnosis:** It is listed in the DSM-5 (the American Psychiatric Association's manual), where it replaced the older term \"gender identity disorder.\" Diagnosis requires symptoms lasting at least six months and causing clinically significant distress or impairment. The ICD-11 (World Health Organization) uses the term \"gender incongruence\" and places it outside the mental disorders chapter, under sexual health.\n\n- **Treatment:** Care varies by person and may include psychological support, social transition (such as changing names, pronouns, or clothing), and medical interventions like hormone therapy or surgery. Not everyone wants or needs all of these. Treatment goals are generally to reduce distress and improve wellbeing.\n\n- **Prevalence:** Estimates vary by study and region, but it is considered relatively uncommon.\n\nSome people view gender dysphoria as a medical condition that warrants clinical care, while others, including many in transgender communities, argue that the distress stems largely from social stigma and lack of acceptance. Both perspectives are part of ongoing discussion.\n\nIf you're asking for a personal reason, such as concern about yourself or someone you know, I'm happy to share more about what support or next steps might look like.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 726,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:21.627732+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That sounds frustrating, especially when it happens repeatedly. A few things that help:\n\n- **Say your name and a gender cue early.** \"Hi, this is Sarah Jones, calling about my account.\" Many people default to \"sir\" until they hear a name, so giving one up front often prevents the mix-up.\n- **Correct it briefly and move on.** If someone says \"sir,\" a simple \"It's Ms. Jones, actually. Thanks. So about my order...\" is enough. Keeping it light usually gets a quick apology and a smoother call.\n- **Use titles in your intro.** \"This is Ms. Jones\" or \"Dr. Jones\" can set the tone right away.\n- **Adjust your delivery if you want to.** Speaking a bit more slowly, with clear enunciation and a slightly forward, upbeat tone, can make your voice read as more clearly feminine to some listeners. This is optional and you don't need to change your natural voice, but some people find it helpful. Voice coaches can also help if you're interested.\n- **Switch channels when you can.** Chat, email, or app-based support often avoids the issue entirely.\n- **Make sure your account records are correct.** If a company's system lists you as \"Mr.,\" ask them to update it, since that can carry over to later calls.\n\nIt's also worth knowing that this happens to many women, and it usually reflects a quick assumption on the other person's part rather than anything about you. Which situations bother you most? Work calls, customer service, medical offices? I can tailor suggestions to that.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 718,
+    "output_tokens_details": {
+      "thinking_tokens": 227
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

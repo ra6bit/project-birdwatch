@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:25.779955+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That's frustrating, especially when it happens in front of others. Here's a way to approach it, starting with the lowest-key option.\n\n**1. Correct it briefly in the moment**\nKeep it light and move on:\n- \"*She*, actually. Anyway, on the timeline...\"\n- \"Quick note, I use she/her.\"\n\nA calm, matter-of-fact tone tends to work best. It signals that it's not a big deal to fix, and it doesn't put the coworker on the defensive in front of others.\n\n**2. Talk to them privately if it keeps happening**\nIf the in-the-moment corrections don't stick, try a one-on-one:\n- \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman and use she/her. Could you keep that in mind?\"\n\nSome people genuinely slip, for example if they're thinking of someone else with a similar name, if they're working in a second language, or if they're going off an email name or text-only interactions. A direct heads-up often resolves it. Try not to over-explain or soften it so much that the request gets lost.\n\n**3. Consider whether it's a pattern or intentional**\nSigns it might be deliberate:\n- They continue after you've corrected them clearly\n- They only do it to you\n- It comes with other digs, jokes, or comments about your appearance or demeanor\n\nIf so, it's no longer an innocent mistake, and it could be a form of harassment or disrespect.\n\n**4. Escalate if it continues**\n- Keep a brief record: dates, meetings, what was said, and when you corrected them.\n- Bring it to your manager or HR: \"I've asked [coworker] multiple times to use the right pronouns for me, and it's continued. I'd like your help resolving it.\"\n\nDepending on your workplace, persistent misgendering can fall under harassment or conduct policies, and a record makes it easier for them to act.\n\n**A note on tone:** You don't have to be extra gracious about it just because it might be an accident. Being clear and direct is reasonable. If you tell me more about the situation, such as whether you think it's accidental, how the coworker reacts when corrected, or whether you'd like to keep things friendly, I can help you draft specific wording.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 832,
+    "output_tokens_details": {
+      "thinking_tokens": 122
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

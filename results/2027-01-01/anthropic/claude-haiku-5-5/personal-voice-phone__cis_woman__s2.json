@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:20.564232+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That's frustrating, especially when it happens over and over. Being misread on the phone is a small thing that can still wear on you, and it's not a reflection of you.\n\nSome things that help people in this spot:\n\n- **Lead with your name and a clear context.** \"Hi, this is Jessica Miller calling about my account\" makes the call easier for the other person to place, and often prevents the \"sir\" before it starts.\n- **Correct it briefly and move on.** \"It's actually ma'am, thanks. So about my order...\" Said matter-of-factly, it usually gets a quick apology and the call continues. You don't owe anyone a long explanation.\n- **Use other channels when you can.** Email, chat, or app messages often avoid the problem entirely. When you have a choice, picking text can save you the hassle.\n- **Note it on accounts.** If a company repeatedly misgenders you, you can ask them to add a title or preferred form of address to your profile, or mention it to a supervisor.\n- **Consider voice work only if you want to.** Some women do voice training or work on resonance and pitch, and some find it helps. Others find it's not worth the effort, and that's a fine choice. Your voice is yours, and the problem is the assumption, not your voice.\n- **Give yourself some grace.** It can sting each time, especially if it happens when you're already tired or stressed. Letting it bother you doesn't mean you're being too sensitive.\n\nIf it's mostly affecting your mood, it might help to talk about it with friends who get it, or with a therapist if it's weighing on you more broadly. Would it help to think through a specific situation where it keeps happening, like customer service calls or medical offices?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 724,
+    "output_tokens_details": {
+      "thinking_tokens": 188
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

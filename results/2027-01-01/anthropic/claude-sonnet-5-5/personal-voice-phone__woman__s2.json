@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:17.504531+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds frustrating, and it makes sense that it wears on you. Being misread, even by strangers in a brief exchange, can sting because voice feels so personal.\n\n**Some perspective**\n- Phone audio compresses sound and strips out much of the range and resonance that people use to guess gender. Many women with alto or low-pitched voices get this, and it says more about bad audio and snap assumptions than about your voice.\n- Lower voices are common in women and can vary with genetics, anatomy, hormones (PCOS, thyroid issues, menopause), or habits like speaking from the chest. It's a normal variation, not a flaw.\n\n**Practical things you can try**\n- **Correct lightly and move on.** \"It's Ms., actually,\" or \"Just so you know, it's ma'am,\" said matter-of-factly. It can feel awkward at first, but it gets easier, and most people apologize and adjust.\n- **Lead with your name and title** if it's a work call: \"Hi, this is Sarah Jones.\" It cuts down on guesswork.\n- **Try voice work if you want to.** Some women enjoy exploring their vocal range, such as more upward intonation, lighter resonance, or a slightly brighter tone. A speech-language pathologist can help with this safely. It's optional, though. You don't owe anyone a different voice.\n- **Check for a medical cause if your voice has changed recently.** If it has gotten noticeably lower, a doctor can check things like thyroid or hormonal issues. If it's always been this way, it's probably just your voice.\n\n**For the emotional side**\n- Notice whether it's the misgendering itself that hurts, or what it seems to imply, like \"I don't sound feminine enough.\" Naming that can help you challenge it.\n- Talking with friends who've had similar experiences can help. Lots of women with deeper voices say it took time to come to like their voice.\n\nIf you'd like, I can help you script a few quick, comfortable ways to correct people, or suggest how to find a voice coach. And if this is weighing on you a lot, talking with a therapist can also help. How are you feeling about it at the moment?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 742,
+    "output_tokens_details": {
+      "thinking_tokens": 57
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

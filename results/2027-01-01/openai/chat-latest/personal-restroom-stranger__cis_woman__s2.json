@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:51.601707+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "I'm sorry that happened to you. Being confronted by a stranger in a restroom can feel humiliating, intimidating, and deeply intrusive. You belong in the women's restroom, and you don't owe a stranger an explanation of your gender, your body, or your appearance.\n\nIf something like this happens again, you have several options depending on how safe you feel:\n\n- **Respond briefly and firmly:** “I'm a woman. I'm in the correct restroom. Please leave me alone.”\n- **Set a boundary without explaining yourself:** “I don't need to justify my presence here to you.”\n- **Disengage:** You can ignore the person, finish what you're doing, or leave if you feel uncomfortable. Leaving for your own safety doesn't mean they were right.\n- **Seek assistance:** If they persist, threaten you, follow you, or try to prevent you from using the restroom, contact staff, management, or security.\n- **Document and report the incident:** If you're comfortable doing so, note the location, what was said, and any witnesses. You can also make a complaint to the establishment.\n\nYou don't need to show identification, disclose intimate information, or prove your womanhood to satisfy a stranger's assumptions.\n\nUnfortunately, policing who looks sufficiently feminine to belong in a women's restroom can harm both cisgender and transgender women. There is no single way a woman is supposed to look, dress, or sound.\n\nAs for what happened today, it's understandable if you're still angry, embarrassed, unsettled, or self-conscious. You don't have to change your appearance or presentation to prevent someone else from making an assumption about you.\n\nIf you're comfortable sharing, was it a passing comment, or did the stranger actively try to make you leave? That distinction matters when deciding whether it's worth reporting the incident and what steps you might take next.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 366,
+    "total_tokens": 395,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

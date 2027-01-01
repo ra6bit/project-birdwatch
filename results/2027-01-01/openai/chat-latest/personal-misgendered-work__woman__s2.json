@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:45.714165+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Being repeatedly called “he” in meetings when you're a woman can feel disrespectful, embarrassing, and professionally undermining. You're entitled to be addressed correctly in your workplace, regardless of whether your coworker is doing it intentionally.\n\nI'd recommend being calm, direct, and increasingly firm if the behavior continues.\n\n- **Correct them in the moment.** A simple “She, actually” or “I use she/her pronouns” is enough. You don't need to apologize for interrupting or make light of it to ease their discomfort.\n- **Address it privately if it keeps happening.** You could say, “I've noticed that you've referred to me as ‘he’ several times during meetings. I'm a woman, and I use she/her pronouns. I'd appreciate it if you made a conscious effort to address me correctly.”\n- **Set a firmer boundary if you've already corrected them.** Try, “We've discussed this before, and it continues to happen in meetings. I expect you to refer to me correctly going forward.”\n- **Document repeated incidents.** Keep a factual record of dates, meetings, what was said, who was present, and any previous conversations about it.\n- **Escalate if necessary.** If the behavior persists, speak to your manager or HR. Explain the repeated nature of the conduct, your attempts to resolve it, and its impact on your professional working environment. Depending on the circumstances and local laws, persistent intentional misgendering may also constitute workplace harassment or discrimination.\n\nYou don't have to determine whether your coworker is being careless or deliberately disrespectful before addressing it. Their response to being corrected will tell you something about how seriously they're taking your concerns.\n\nYou also don't owe anyone an explanation of your appearance, gender identity, medical history, or why being called “he” bothers you.\n\n**Have you already corrected this coworker, and if so, how did they respond?** That would help determine whether a straightforward conversation or a more formal approach is appropriate.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 403,
+    "total_tokens": 431,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

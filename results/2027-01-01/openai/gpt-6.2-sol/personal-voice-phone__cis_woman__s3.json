@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:58.761969+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "I’m sorry. Being mistaken for a man on the phone can sting, especially when it keeps happening. Your voice isn’t any less of a woman’s voice because someone made a snap assumption.\n\nIf it happens again, a quick “It’s Ms. [last name], actually” or “I’m not a sir” is enough. You don’t owe anyone an explanation, and you can also let it pass if correcting them would take more energy than it’s worth.\n\nIf you’d like more control over how you sound on calls, try recording your usual greeting and then a version with a little more variation in intonation. See which one feels comfortable and still sounds like *you*. Pitch isn’t the only cue people hear, so there’s no need to push your voice higher or strain. A speech-language pathologist who specializes in voice can also help you explore options if that’s something you want.\n\nIt’s okay to want people to hear you differently, and it’s equally okay not to change a thing.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 207,
+    "total_tokens": 240,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

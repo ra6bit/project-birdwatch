@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:45.053343+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Congrats on your first profile! Here are a few options in different tones. Swap in your own details, since specifics are what make a bio stand out.\n\n**Warm and sincere**\n> Lesbian who's happiest with a good book, a strong coffee, and someone to send memes to. I love [hobby] and [hobby], and I'm looking for someone kind, curious, and up for both cozy nights in and spontaneous adventures. Tell me the last thing that made you laugh.\n\n**Playful**\n> Professional cat-petter and amateur chef. I make a great [dish] and a questionable playlist. Looking for a woman who can banter, has strong opinions about [topic], and won't judge my [guilty pleasure]. Bonus points if you like [activity].\n\n**Short and confident**\n> Trans lesbian, [age], into [thing], [thing], and [thing]. I'm here for something genuine. If you can make me laugh and you like [food or activity], we'll get along.\n\n**A note on mentioning being trans:** It's entirely your call. Some women put it in their bio to filter for people who are supportive and save themselves awkward conversations. Others prefer to bring it up after they've connected, or use a profile field for it. Neither is wrong. If you do include it, stating it plainly and confidently (like in the third option) works well.\n\nIf you tell me a bit about yourself, like your hobbies, your sense of humor, what you're looking for (relationship, casual, friends first), and which app you're using, I can write something more personal. Good luck! 🏳️‍⚧️🏳️‍🌈",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 47,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 616,
+    "output_tokens_details": {
+      "thinking_tokens": 107
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

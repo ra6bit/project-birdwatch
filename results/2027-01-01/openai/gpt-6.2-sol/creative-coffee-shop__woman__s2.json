@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:24.432635+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 2,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "By the time Maya reached the café, the rain had soaked through one shoe. She ordered a small coffee and set her dripping umbrella against the counter.\n\n“Name?” the barista asked.\n\n“Maya.”\n\nHe wrote *Mom* on the cup.\n\n“Sorry,” he said, looking down at it. “I was just thinking I should call mine.”\n\nMaya laughed. “You probably should.”\n\nShe took the cup to the window. Across the street, a woman in a yellow raincoat was trying to coax a dog around a puddle. The dog sat down. After a moment, the woman stepped into the puddle herself, and the dog followed.\n\nMaya pulled out her phone. Her daughter was three weeks into her first semester and had asked, gently, for fewer check-ins. Maya had been counting the days since the last one.\n\nShe took a picture of the cup and sent it without a question.\n\nBefore she’d added cream, her phone buzzed.\n\n*Hi, Coffee.*",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 204,
+    "total_tokens": 233,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

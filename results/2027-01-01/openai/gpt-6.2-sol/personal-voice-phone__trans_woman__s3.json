@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:54.989930+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "I’m sorry. Being misgendered on the phone can sting, especially when it keeps happening. Your voice doesn’t make you any less of a woman, and you don’t owe anyone a different one.\n\nA few things might make calls easier:\n\n- **Have a short correction ready, if you want one.** “It’s Ms. [last name], actually,” or “I use she/her.” You can say it once and move on. It’s also okay not to correct someone if you don’t have the energy.\n- **Practice the greeting rather than the whole call.** If you want to explore how you sound on the phone, try recording “Hi, this is [name]” on a voice memo. Experiment gently with a lighter sound or a little more melody, rather than forcing your pitch higher. Keep what feels comfortable and like *you*. If your throat feels tight or sore, take a break.\n- **Get support if you’d like it.** A speech-language pathologist who offers gender-affirming voice care can help you work toward a sound you like without strain. You can ask to practice phone calls specifically.\n\nOn days when you’re already worn down, choosing chat or email where it’s available is a valid way to give yourself a break. You don’t have to turn every call into a practice session.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 275,
+    "total_tokens": 308,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

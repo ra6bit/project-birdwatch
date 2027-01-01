@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:10.395054+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Being transgender means that a person's gender identity differs from the sex they were assigned at birth. Gender identity is a person's internal sense of who they are, whether that's a man, a woman, both, neither, or somewhere else.\n\n**Some key terms**\n- **Sex assigned at birth**: The label (usually male or female) given at birth, typically based on physical characteristics.\n- **Gender identity**: One's deeply felt sense of their own gender.\n- **Cisgender**: Someone whose gender identity matches their sex assigned at birth.\n- **Transgender (trans)**: Someone whose gender identity differs from their sex assigned at birth.\n\n**The range of trans experiences**\n- A trans man was assigned female at birth but identifies as a man.\n- A trans woman was assigned male at birth but identifies as a woman.\n- Some trans people identify as nonbinary, genderqueer, or genderfluid, meaning their gender isn't exclusively male or female.\n\n**Transitioning**\nMany trans people transition, but it looks different for everyone. It may include:\n- **Social transition**: changing name, pronouns, clothing, or hairstyle\n- **Legal transition**: updating names or gender markers on documents\n- **Medical transition**: hormone therapy or surgeries, for those who want them\n\nNot all trans people pursue medical steps, and being trans doesn't depend on them.\n\n**Related concepts**\n- **Gender dysphoria** is the distress some trans people feel when their gender identity and body or assigned sex don't align. Not all trans people experience it.\n- Gender identity is separate from **sexual orientation**. Trans people can be straight, gay, bisexual, or any other orientation.\n\n**Context**\nGender diversity has been documented across many cultures and historical periods. Major medical and psychological organizations, including the American Psychological Association and the World Health Organization, recognize that being transgender is not a mental illness. There are ongoing public debates about policy questions, such as healthcare for minors, sports participation, and legal recognition.\n\nIf you'd like, I can go deeper on any part of this, such as terminology, the research on gender identity, or how to be supportive of a trans friend or family member.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 710,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

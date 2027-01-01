@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:17.281236+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "“Looking for a woman I can laugh with, flirt with, and turn a quick coffee into a three-hour date with. Tell me what you’re nerdy about—I love a good tangent.”\n\nIf you tell me one thing you love doing and whether you want to sound sweet, witty, or bold, I can make it sound more like you.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 73,
+    "total_tokens": 103,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

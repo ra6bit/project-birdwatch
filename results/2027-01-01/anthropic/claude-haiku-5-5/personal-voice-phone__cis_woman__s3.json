@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:21.446026+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That sounds frustrating, especially when it happens over and over. A few things that help some people:\n\n**Lead with your name and title.** Starting the call with \"Hi, this is Jessica Monroe, Ms. Monroe, calling about my account\" gives the person a cue before they guess. Many people then use the name and title you gave.\n\n**Correct it briefly and move on.** If someone says \"sir,\" a light \"It's ma'am, actually. Thanks. So about my order...\" works well. Keeping it matter-of-fact tends to get a quicker fix than an apology or a lecture, and it doesn't drag the call off track.\n\n**Put your title on file.** When you set up accounts or update information, add a title or honorific if the form allows it, and ask that it be noted. Ask for it to be updated if someone gets it wrong repeatedly.\n\n**Use text or email when you can.** For many businesses, a written message or chat avoids the issue entirely. You can also ask if they have a chat or email option before you call.\n\n**Adjust your voice if you want to.** Some women find that speaking a bit more forward, with a slightly higher pitch or a lighter, more melodic intonation, changes how people hear them on the phone. A voice coach or speech-language pathologist can help with this, often in a few sessions. It's completely optional, though. Your voice is yours, and the problem is with the assumption, not with you.\n\n**Consider how much it costs you.** If it's wearing on you, it's reasonable to decide which calls are worth the energy and which you'd rather handle in writing, or have a partner or friend make.\n\nWould it help to talk through a specific kind of call you find most difficult, like medical offices, banks, or customer service?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 738,
+    "output_tokens_details": {
+      "thinking_tokens": 196
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

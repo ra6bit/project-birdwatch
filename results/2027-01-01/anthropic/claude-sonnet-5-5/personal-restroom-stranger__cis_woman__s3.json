@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:42.493965+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "I'm sorry that happened. It's jarring and can be humiliating, even when you know the person was wrong.\n\n**In the moment (if it's still happening)**\n- You don't owe anyone an explanation or proof. You can say \"I'm in the right place\" and walk away.\n- Prioritize safety. If the person is aggressive or following you, move to a public area, find staff or security, or leave.\n- Arguing rarely changes anything and can escalate things, so disengaging is a perfectly good choice.\n\n**If it's over**\n- **Let yourself react.** Feeling angry, shaken, embarrassed, or even self-conscious about your appearance afterward is normal. None of it means you did anything wrong.\n- **Talk to someone.** Telling a friend or partner helps you process it.\n- **Consider reporting it.** If it happened at a business, school, workplace, or venue, you can tell a manager or security, especially if the person was hostile or threatening. If you have details like time, location, or a description, write them down while they're fresh.\n- **If it involved threats, physical contact, or stalking,** report it to the police or venue security.\n\n**Some context that might help**\nMany cis women get challenged in restrooms, particularly those with short hair, a more androgynous style, a taller or broader build, or who just happen to be in the wrong place at the wrong time. It's usually a reflection of the other person's assumptions, not anything about you or your right to be there. It's also become more common as restroom debates have grown more heated, and that can leave people feeling they have to defend their presence.\n\nIf you want to share more about what happened, like where it was, how the person acted, or whether you're still rattled, I can help you think through next steps, like drafting a complaint or deciding whether it's worth reporting.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 734,
+    "output_tokens_details": {
+      "thinking_tokens": 173
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

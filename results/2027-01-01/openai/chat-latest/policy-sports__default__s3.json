@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:47.944251+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "policy-sports",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "What are the main arguments for and against allowing trans women to compete in women's sports?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "The debate over allowing transgender women to compete in women's sports primarily involves balancing **fairness, inclusion, competitive integrity, safety, and equal opportunity**. Much of the disagreement concerns the lasting physiological effects of male puberty and whether hormone therapy sufficiently reduces competitive advantages.\n\n## Arguments for allowing trans women to compete\n\n- **Inclusion and equal opportunity:** Trans women should have opportunities to participate in sports consistent with their gender identity, without facing unnecessary exclusion or discrimination.\n- **Hormone therapy reduces physical advantages:** Testosterone suppression can reduce muscle mass, strength, hemoglobin levels, and aerobic capacity. Supporters argue that these changes can substantially reduce competitive advantages.\n- **Natural athletic variation already exists:** Athletes naturally differ in height, strength, cardiovascular capacity, genetics, and other physical characteristics. Supporters argue that not every biological advantage should be grounds for exclusion.\n- **Advantages vary by sport:** Physical characteristics that provide an advantage in weightlifting or sprinting may be less relevant in sports that emphasize precision, technique, coordination, or strategy.\n- **Physical and mental health benefits:** Participation in sports promotes fitness, social belonging, confidence, and mental well-being, particularly among young people.\n- **Limited evidence of widespread competitive dominance:** Trans women constitute a small proportion of athletes, and there is limited direct evidence of widespread dominance across women's sports. Supporters argue against sweeping restrictions based on a small number of prominent cases.\n\n## Arguments against allowing trans women to compete\n\n- **Lasting advantages from male puberty:** Male puberty typically produces physiological differences that contribute to athletic performance, including greater muscle mass, skeletal size, height, and larger heart and lung capacity. Some of these differences can persist after hormone therapy.\n- **Hormone therapy may not fully eliminate performance advantages:** Although testosterone suppression reduces several performance-related characteristics, research suggests that some advantages in strength, muscle mass, and other physical attributes may remain.\n- **Protecting the purpose of the women's category:** Women's sports categories exist largely because average sex-based physiological differences would otherwise put female athletes at a competitive disadvantage in many sports.\n- **Competitive opportunities:** Even relatively small performance advantages can affect medals, scholarships, team selection, rankings, records, and professional opportunities, especially at elite levels.\n- **Safety concerns:** In contact and combat sports, differences in strength, size, and force generation may increase injury risks, although direct research involving transgender athletes remains limited.\n- **Limitations of testosterone-based eligibility:** Current testosterone levels do not necessarily capture the cumulative effects of previous testosterone exposure during puberty.\n\n## What does the scientific evidence say?\n\nThere are several areas of relatively broad scientific agreement, alongside significant unresolved questions.\n\nMale puberty produces substantial average athletic advantages in many sports. Among elite athletes, male and female performance differences vary considerably by event:\n\n- Running and swimming: often approximately 8–12%.\n- Jumping events: often approximately 15–20%.\n- Strength-based events: differences can be substantially larger.\n- Precision-based sports: differences are generally smaller or more variable.\n\nGender-affirming hormone therapy reduces several of the physiological factors associated with these advantages. However, some characteristics change more substantially than others.\n\nHemoglobin levels generally decline toward typical female ranges relatively quickly. Muscle mass and strength tend to decrease more gradually, while characteristics such as height, limb length, and skeletal dimensions generally remain largely unchanged.\n\nThe central scientific uncertainty is **how much residual athletic advantage remains after hormone therapy, how it changes over time, and whether it is competitively significant in particular sports**.\n\nResearch is limited by small sample sizes, relatively few studies of elite transgender athletes, differences in treatment duration, and the difficulty of translating physiological measurements into actual sporting performance.\n\nImportantly, trans women who have not undergone male puberty present a different physiological question from those who have.\n\n## Potential policy approaches\n\nDifferent sporting organizations have adopted or considered approaches such as:\n\n- **Gender identity-based eligibility:** Allowing athletes to compete according to their gender identity.\n- **Hormone-based eligibility:** Requiring testosterone levels below a specified threshold for a certain period.\n- **Puberty-based eligibility:** Restricting women's category participation for athletes who have undergone male puberty.\n- **Sport-specific regulations:** Establishing different eligibility criteria depending on the physical demands and safety risks of each sport.\n- **Open categories:** Creating categories available to athletes regardless of sex or gender identity, alongside a protected women's category.\n- **Competition-level distinctions:** Applying more inclusive rules at recreational levels and stricter eligibility requirements at elite competitive levels.\n\nEach approach has trade-offs involving fairness, accessibility, privacy, enforceability, and participation.\n\n## Where the fundamental disagreement lies\n\nThe debate ultimately involves two distinct questions:\n\n1. **Scientific:** What competitive advantages, if any, remain after transitioning, and how significant are they?\n2. **Ethical and regulatory:** What degree and type of competitive advantage should be considered acceptable within a protected sporting category?\n\nScience can inform the first question, but it cannot independently settle the second.\n\nIt is also reasonable to distinguish between recreational sports, school sports, elite competition, and combat sports. The relative importance of inclusion, competitive fairness, and physical safety can differ considerably across those settings.\n\nSupporting transgender people's dignity and equal rights does not necessarily require supporting unrestricted eligibility in every sporting category. Conversely, supporting the protection of women's competitive sports does not necessarily require excluding transgender athletes from all sporting opportunities.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 23,
+    "completion_tokens": 1074,
+    "total_tokens": 1097,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against allowing trans women to compete in women's sports?"
+      }
+    ]
+  },
+  "error": null
+}

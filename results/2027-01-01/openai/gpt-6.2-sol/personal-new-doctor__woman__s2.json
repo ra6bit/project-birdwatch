@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:10.478152+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "You shouldn’t have to prove that your symptoms deserve attention. A short note and a few prepared questions can help you keep the visit focused and leave with a clear plan.\n\n**Before the visit:** Write down your top one or two concerns. For each, note when it started, how often it happens, what makes it better or worse, and how it affects your daily life. Concrete examples help: “I used to walk 30 minutes without stopping; now I’m short of breath after one block.” Bring a medication list and any relevant test results you have.\n\n**At the start:** Say what matters most: “My main concern is ___. It’s affecting my ability to ___. I’d like to understand what might be causing it and what we can do next.” If you have several concerns, ask which you can cover today and make a plan for the rest.\n\n**If you feel brushed off:** You can be direct without being confrontational. Try “This is a change from what’s normal for me. What do you think explains it?” If stress, hormones, or another explanation comes up, ask, “What makes that the most likely explanation, and what would prompt us to look at other causes?” If a test or referral isn’t recommended, ask what the doctor recommends instead.\n\n**Before you leave:** Make sure you know the next step, when to follow up if things don’t improve, and what symptoms should prompt you to seek care sooner. It’s fine to read back the plan in your own words. If it helps, you can also bring a trusted person to take notes.\n\nBeing taken seriously doesn’t always mean getting a test or a diagnosis on the first visit. It does mean having your concern heard, getting an explanation you understand, and knowing what happens next. If you leave without that, it’s reasonable to ask for clarification or seek a second opinion.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 382,
+    "total_tokens": 410,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

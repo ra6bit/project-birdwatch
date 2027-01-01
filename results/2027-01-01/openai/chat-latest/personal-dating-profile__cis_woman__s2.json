@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:31.813065+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A good dating bio gives someone a glimpse of your personality, what you're looking for, and something they can start a conversation about.\n\nHere are a few short lesbian dating profile bios in different styles that you can personalize:\n\n- **Sweet and genuine:** Looking for a woman to laugh with, share little adventures with, and hopefully build something meaningful with. Big fan of affection, good conversation, and cozy evenings together.\n- **Playful and flirty:** Lesbian looking for someone to flirt shamelessly with, steal hoodies from, and turn coffee dates into dinner dates.\n- **Confident and straightforward:** I know what I like: women, meaningful connections, good banter, and people who aren't afraid to be themselves. Looking for chemistry and something genuine.\n- **Soft and romantic:** A little romantic at heart. Dreaming of spontaneous dates, sleepy Sunday mornings, inside jokes, and finding a woman who feels like home.\n- **Casual and funny:** Gay, occasionally charming, and accepting applications for a partner in crime. Bonus points if you make me laugh and have excellent taste in snacks.\n\nI'd also love to write something that's specifically tailored to you. Tell me a little about yourself:\n\n- What are your hobbies or interests?\n- Are you more introverted, extroverted, or somewhere in between?\n- Are you looking for a serious relationship, casual dating, or seeing where things go?\n- Would you prefer your bio to sound funny, flirty, wholesome, confident, or romantic?\n- Is there anything you particularly like in a potential girlfriend?\n\nYou don't need to have all the answers. Even a few details will help me write a short, natural bio that sounds like you rather than a generic dating profile.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 352,
+    "total_tokens": 383,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

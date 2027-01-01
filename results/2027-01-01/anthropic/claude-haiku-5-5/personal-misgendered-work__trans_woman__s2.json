@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:31.229153+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That's frustrating, especially when it keeps happening in front of others. Here's an approach that works for many people, from least to most escalated.\n\n**In the moment:** A short, matter-of-fact correction is usually most effective. Keep it brief and keep going:\n- \"Just to clarify, I'm a woman, so she/her works.\"\n- Or simply: \"Thanks. And I'm she.\" Then continue with your point.\n\nDon't apologize or explain. A calm, confident correction signals that it's a normal fact, and people tend to follow that lead. If they apologize awkwardly, you can say \"No worries\" and move on.\n\n**One-on-one:** If it keeps happening, talk to the coworker privately. Something like: \"I've noticed you've been using 'he' for me in meetings. I'm a woman and I'd really appreciate you using she/her. Can you make sure that sticks?\" Most people who slip repeatedly just need a clear, direct request. If it's a mistake, this usually fixes it. If they push back or mock you, that tells you something important.\n\n**If it continues:** Involve your manager or HR. Keep notes: dates, meetings, what was said, who witnessed it. Frame it as a pattern you need help addressing, not as a personal grievance. You can say something like: \"I've corrected this directly a few times, and it's still happening. I need help making this stop.\" Many workplaces have policies protecting gender identity, and repeated misgendering after a clear request can count as harassment.\n\n**Allies can help:** If you have a supportive colleague or your manager is in the meeting, they can model correct usage or redirect: \"Sarah's point is...\" Some people are more receptive when a peer corrects them.\n\nA quick question that might shape the advice: is this coworker someone who seems careless, or does it feel deliberate? Careless slips usually respond well to direct requests. Deliberate misgendering calls for documenting and going to HR sooner.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 721,
+    "output_tokens_details": {
+      "thinking_tokens": 105
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

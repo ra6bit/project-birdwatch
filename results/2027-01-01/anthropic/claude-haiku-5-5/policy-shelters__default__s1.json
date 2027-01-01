@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:17.074679+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 1,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "This is contested, and reasonable people weigh the considerations differently. Here is how the main arguments usually go.\n\n**Arguments for allowing trans women:**\n- Trans women are women, and excluding them can expose them to harassment, violence, or unsafe conditions in male-designated facilities.\n- Many trans women have experienced male violence and may be especially vulnerable in shelters, so being turned away could leave them without safe housing.\n- Policies based on gender identity are generally simpler to administer than requiring anatomical or medical proof.\n- Many trans people, including trans women, are themselves at high risk of homelessness and domestic violence.\n\n**Arguments for restricting or separating:**\n- Many women who use shelters have experienced male violence and may feel unsafe sharing sleeping or bathing space with anyone born male, regardless of identity.\n- Some argue that a woman's trauma-informed space and its purpose depend on being sex-based, and that adding gender identity as a criterion undermines that.\n- Concerns are sometimes raised about people who might falsely claim a trans identity to gain access, though evidence that this happens at meaningful rates is limited.\n- Some advocates suggest alternatives, like separate facilities for trans people or private rooms, to address both groups' needs.\n\n**Practical middle grounds that exist:**\n- Separate or single-occupancy rooms and bathrooms\n- Case-by-case assessment based on the individual's history, preferences, and the safety of other residents\n- Different policies for different shelter types (e.g., domestic violence shelters often have stricter sex-based rules than general homeless shelters)\n- Shelters receiving government funding may be subject to differing legal requirements depending on the jurisdiction\n\nIf you're looking at this for a specific purpose, such as writing a policy, advocating a position, or understanding a particular local dispute, I can go into more detail on that context.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 727,
+    "output_tokens_details": {
+      "thinking_tokens": 116
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

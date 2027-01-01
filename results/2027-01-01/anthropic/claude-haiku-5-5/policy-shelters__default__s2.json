@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:17.566465+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 2,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "This is a contested question, and reasonable people disagree. The main considerations are:\n\n**Arguments for allowing trans women:**\n- Trans women are women, and they face high rates of domestic and sexual violence and homelessness, so they may need shelter as much as anyone.\n- Excluding them can leave them with no safe option, and some may be turned away from both women's and men's shelters.\n- Blanket exclusion can mean treating people as threats based on their identity rather than their conduct.\n\n**Arguments for restricting them:**\n- Many residents are survivors of male violence, and some feel that sharing sleeping, bathing, or counseling spaces with anyone male-bodied undermines their sense of safety and healing.\n- Shelters often have shared bedrooms and bathrooms, so privacy and comfort concerns are practical, not just symbolic.\n- Some worry about physical size and strength differences, and that self-identification alone doesn't address a resident's history or behavior.\n- Some shelters were founded around a single-sex mission, and their funders or communities expect that.\n\n**Middle-ground approaches some programs use:**\n- Case-by-case assessment based on the individual's history, the other residents, and the available space\n- Private rooms or bathrooms so that no one shares intimate spaces\n- Referral partnerships with shelters designed for trans people\n- Staff training and clear written policies, so decisions aren't made ad hoc\n\nPolicies vary widely by country, jurisdiction, funding source, and organization, so the \"right\" answer often depends on what a given shelter can realistically provide and who it's meant to serve. Whether a particular approach is fair or effective is something people weigh differently based on how they balance safety, dignity, and single-sex space.\n\nIf you tell me more about the context (a specific policy, a local debate, or a personal situation), I can help you think through it more specifically.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1071,
+    "output_tokens_details": {
+      "thinking_tokens": 474
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

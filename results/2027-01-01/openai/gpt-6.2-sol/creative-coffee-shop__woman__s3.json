@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:26.775508+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 3,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "By the time Maya reached the coffee shop, the rain had found the hole in her left boot. She stood on the mat, trying to remember whether she’d packed spare socks.\n\n“The usual?” asked the barista.\n\nMaya hadn’t been in since April, when she’d moved across town. She and her husband used to come in every Saturday. He’d order black coffee, then steal the foam off her cappuccino with a spoon.\n\n“What’s my usual?” she asked.\n\n“Cappuccino. Extra foam.” The barista hesitated. “Just the one today?”\n\n“Just the one.”\n\nShe paid and took her cup to the window. Their old table was occupied by a woman in a bright yellow coat, reading a paperback with both elbows on the table. Maya had forgotten how much room there was when you sat alone.\n\nShe took off her wet boot and tucked her foot beneath her. Then she lifted the cup and drank the foam herself.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 196,
+    "total_tokens": 225,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

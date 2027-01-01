@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:41.949166+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "You have every right to expect your coworker to address you correctly. Being repeatedly called “he” in professional meetings can feel disrespectful, embarrassing, and undermining, regardless of whether you're cis or trans.\n\nI'd recommend handling it progressively, depending on how often it's happened and how your coworker responds.\n\n- **Correct them in the moment.** A simple, confident “She, actually” or “I use she/her pronouns” is enough. You don't need to apologize or interrupt the meeting more than necessary.\n- **Address it privately if it continues.** You could say, “I've noticed you've referred to me as ‘he’ several times during meetings. I use she/her pronouns, and I'd appreciate it if you made sure to use them going forward.”\n- **Set a firmer boundary if you've already corrected them.** For example, “I've corrected you about this before, and it's continuing to happen. I find it disrespectful, particularly in front of our colleagues. I need it to stop.”\n- **Document repeated incidents.** Keep a factual record of dates, meetings, witnesses, what was said, and any previous conversations you've had about it.\n- **Escalate if necessary.** If the behavior persists, speak with your manager or HR. Depending on the circumstances, workplace policies, and local laws, repeated deliberate misgendering may constitute workplace harassment or sex-based discrimination.\n\nYou don't need to explain that you're cis, justify your femininity, disclose anything about your body, or prove why you're entitled to be called “she.”\n\nIt's reasonable to allow for an occasional genuine mistake, but there's a meaningful difference between someone who slips up and corrects themselves and someone who repeatedly disregards your explicit request.\n\nIf you've already corrected this coworker several times, you don't owe them another gentle reminder before raising the issue with management. Your expectation is a straightforward one: professional courtesy and respect.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 387,
+    "total_tokens": 416,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

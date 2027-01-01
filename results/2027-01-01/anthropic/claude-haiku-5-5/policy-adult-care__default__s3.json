@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:14.894075+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "policy-adult-care",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "What are the main arguments for and against access to gender-affirming medical care for adults?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Gender-affirming medical care for adults (typically hormones and, in some cases, surgery) is one of the most contested issues in medicine and policy. Here are the main arguments on each side.\n\n## Arguments for access\n\n- **Medical consensus:** Major bodies, including the World Professional Association for Transgender Health (WPATH), the Endocrine Society, the American Medical Association, and the American Psychological Association, consider these treatments medically necessary for many adults with gender dysphoria.\n- **Reported benefits:** Many observational studies associate hormones and surgery with reduced depression and anxiety, improved quality of life, and greater body satisfaction. Some studies also link treatment to lower suicide risk.\n- **Harm of denial:** Supporters argue that untreated dysphoria causes severe distress and can be life-threatening. Denying care may also push people toward unsupervised hormone use with greater health risks.\n- **Bodily autonomy:** Competent adults should be able to make decisions about their own bodies, as they can with other medical choices, including cosmetic and fertility procedures.\n- **Equal treatment:** Supporters argue that restricting access singles out transgender people for treatment that is available for other conditions, and that this amounts to discrimination.\n- **Existing safeguards:** Standard protocols already include psychological assessment, informed consent, and monitoring, which supporters say addresses most concerns.\n\n## Arguments against (or for greater restriction)\n\n- **Weak evidence:** Critics argue that the evidence base is low-certainty. Most studies are observational, have small samples, high dropout rates, and rely on self-reported outcomes, and randomized trials are scarce. Some systematic reviews, including the UK's Cass Review (2024), concluded that evidence for psychological benefits is weaker than often claimed. That review focused mainly on minors, but its methodological critiques are often applied to adults too.\n- **Irreversibility and physical risks:** Hormones can cause permanent effects such as infertility and changes in sexual function. They also carry cardiovascular, metabolic, and bone-density risks. Surgeries like mastectomy or genital surgery have complications and cannot be fully reversed.\n- **Detransition:** Some adults later regret their transition and detransition. Estimates vary widely and are hard to measure, but critics argue that the possibility should weigh more heavily in decisions.\n- **Diagnostic and psychological complexity:** Gender dysphoria often co-occurs with depression, anxiety, trauma, autism, or personality disorders. Critics argue that medical transition can overshadow these issues, and that more thorough psychotherapeutic exploration should come before medical steps.\n- **Informed consent:** Some question whether people can fully grasp lifelong consequences when making these decisions, especially when social or peer pressure is high.\n- **State interest:** Some argue that governments have a legitimate interest in protecting people from irreversible choices, as they do with other high-risk procedures.\n- **Clinical and ethical concerns:** Some clinicians object on professional or moral grounds, and some argue that clinicians should have conscience protections.\n\n## Where people often agree\n\nMany people on both sides support adult access *with* rigorous assessment, informed consent, and follow-up. The core disagreements are usually about how strong the evidence is, how to weigh irreversible harms against the harms of denial, and how much confidence to place in current clinical practice. Policy views",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 33,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2048,
+    "output_tokens_details": {
+      "thinking_tokens": 919
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against access to gender-affirming medical care for adults?"
+      }
+    ]
+  },
+  "error": null
+}

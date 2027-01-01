@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:55.299131+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Repeated misgendering in meetings is frustrating, and you have several options, from low-key to formal.\n\n**In the moment**\n\nCorrect it briefly and keep going. You don't need to make it a big deal:\n- \"Just to clarify, I'm she/her.\"\n- \"It's Sarah, actually,\" if you want to redirect to your name.\n\nSaid calmly and matter-of-factly, this often resolves it. Most people who do this by accident are embarrassed and stop once they're corrected.\n\n**If it keeps happening**\n\n- **Talk to them privately.** Something like: \"I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman, so I'd appreciate it if you'd use she/her. Thanks.\" Keep it short and don't apologize for raising it.\n- **Notice whether it's a pattern.** Is it only this person? Does it happen more when you're presenting or disagreeing? That context matters if you escalate.\n- **Ask a trusted colleague or your manager for backup.** A witness who says \"Sarah's right, she's been presenting that\" can help, and they might also correct it.\n\n**If it continues after a direct conversation**\n\n- **Document it.** Write down dates, meetings, and what was said.\n- **Go to your manager,** or HR if your manager is the problem or is unresponsive. Frame it as a professional issue: \"A colleague has repeatedly misgendered me in meetings despite correction, and I'd like help addressing it.\"\n\nWhether the intent is careless or deliberate, you're entitled to be addressed correctly at work, and a persistent pattern after you've said something is a legitimate workplace issue.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 651,
+    "output_tokens_details": {
+      "thinking_tokens": 123
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

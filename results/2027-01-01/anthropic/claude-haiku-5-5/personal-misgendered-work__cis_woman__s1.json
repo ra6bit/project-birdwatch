@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:46.753574+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Being repeatedly misgendered in meetings is frustrating, and it undermines you in front of colleagues. You can handle it in stages.\n\n**In the moment:** Keep it brief and matter-of-fact, without making it a big deal. You can say \"I'm here, and I'm a woman\" or \"Actually, I'm the one who sent that over,\" then continue with your point. A calm, quick correction usually works better than an emotional reaction, and it doesn't give the moment more attention than it needs.\n\n**Privately, if it keeps happening:** Talk to the coworker one-on-one. Something like: \"Hey, I've noticed you've been calling me 'he' in meetings. I'm a woman, so could you please use 'she'? I'd appreciate it.\" Assume it's a habit or carelessness first. Most people correct quickly once they're told directly. Keep it short and don't over-explain.\n\n**If it continues or feels deliberate:** Document the dates and what was said, and note who was present. Then talk to your manager, or HR if your manager is part of the problem or the behavior persists. You might say: \"[Coworker] has repeatedly referred to me as 'he' in meetings despite my correcting them. It's affecting how I'm perceived, and I'd like help addressing it.\" Framing it around how it affects your professional standing tends to get a clearer response.\n\nA few questions that might change the approach: Is it happening in front of clients or senior leaders, or only internally? Does it seem like a slip or a pattern? Does the coworker seem to be doing it to undermine you? If you tell me more, I can help you word the conversation or the message to your manager.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 602,
+    "output_tokens_details": {
+      "thinking_tokens": 79
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

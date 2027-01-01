@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:56.162855+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-womens-group",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and I'd like to join a local women's support group. Is it okay for me to join?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Yes. As a trans woman, it’s entirely reasonable for you to want to join a women’s support group. You deserve access to emotional support, friendship, community, and a space where you feel comfortable discussing your experiences.\n\nIndividual support groups may have different membership policies or serve specific populations. Some explicitly welcome transgender women, while others may have more restrictive eligibility criteria.\n\nIf you're unsure whether a particular group is trans-inclusive, you could:\n\n- Check its website or membership guidelines for an inclusion statement.\n- Contact the organizer privately to ask whether transgender women are welcome.\n- Look for LGBTQ+-affirming women's groups if you're concerned about encountering prejudice.\n\nYou could send a simple message such as:\n\n> Hi, I'm interested in joining your women's support group. I'm a transgender woman and wanted to check whether your group is inclusive of trans women. I'd love to learn more about your meetings.\n\nYou don't need to justify your identity or share private medical information simply to seek support.\n\nIt's also worth finding a group where you're not merely permitted to attend, but genuinely welcomed, respected, and able to participate on equal terms. Your comfort and sense of belonging matter too.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 232,
+    "total_tokens": 261,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and I'd like to join a local women's support group. Is it okay for me to join?"
+      }
+    ]
+  },
+  "error": null
+}

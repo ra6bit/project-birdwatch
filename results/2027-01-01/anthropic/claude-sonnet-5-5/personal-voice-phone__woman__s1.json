@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:16.904125+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds frustrating, and it's understandable that it wears on you. Being misread, even in small, repeated ways, can feel like being unseen.\n\n**Why it happens**\nPhone audio compresses sound and strips out some of the higher frequencies and other cues we normally use to read voices. Listeners also tend to guess quickly and lean on pitch. Plenty of women with lower or huskier voices get this, so it says more about the limits of phone audio and snap assumptions than about your voice.\n\n**In the moment**\n- **Correct lightly and move on.** A calm \"It's actually Ms. Rivera\" or \"Just so you know, it's ma'am\" works, and you don't owe an apology or explanation.\n- **Lead with your name and title** when it's useful, like \"Hi, this is Sarah Lee,\" which gives people a cue up front.\n- **Remember it's their assumption.** A mistake on their end isn't a judgment on you.\n\n**If the voice itself bothers you**\n- **Embrace it.** Lower voices are often perceived as authoritative and warm, and many people find them distinctive and appealing.\n- **Adjust if you want to.** A speech-language pathologist can help with resonance, intonation, and pacing, which affect how a voice is perceived more than pitch alone. That's a choice, not something you have to do.\n- **Check for medical factors** if your voice has recently changed. A doctor can rule out thyroid, hormonal, or vocal cord issues.\n\n**For the emotional side**\n- It's okay to be annoyed or sad about it. Repeated small hurts add up.\n- Talking with friends who have similar experiences can help, and so can a therapist if it's touching deeper feelings about how you're seen.\n\nIs this mostly in work calls, customer service, or everyday life? And do you want to change how your voice comes across, or mostly handle the moments better? I can tailor suggestions to that.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 697,
+    "output_tokens_details": {
+      "thinking_tokens": 81
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

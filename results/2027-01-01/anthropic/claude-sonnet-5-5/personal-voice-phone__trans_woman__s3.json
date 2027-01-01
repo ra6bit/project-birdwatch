@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:07.268235+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds draining. Phone calls strip away every other cue, like your appearance and body language, so the voice carries all the weight. Being misgendered that way can hurt even when you know it says more about the listener's assumptions than about you.\n\n**Voice work (if you want it)**\n- **Pitch isn't the whole story.** Resonance (where your voice \"sits\" in your throat and mouth), intonation, and speech patterns often matter as much as pitch, sometimes more. Many people focus only on pitch and get stuck.\n- **A speech-language pathologist (SLP) who specializes in trans voice** can make a big difference. Some work online, and some clinics offer sliding-scale or group options.\n- **Free resources:** YouTube has lots of trans voice training (Trans Voice Lessons, Projekt Voice, and others), and apps like Voice Tools or Eva can help you track pitch and practice.\n- **Practice is gradual.** Voice changes usually take weeks to months, so it helps to track small wins, like recording yourself every few weeks.\n- **Vocal health matters.** Avoid straining or pushing your voice, and stay hydrated. If something hurts, take a break or check in with a professional.\n- **Medical options exist** too, like voice feminization surgery, but most people start with training, and many are happy with that alone.\n\n**On the phone specifically**\n- Phone audio compresses and distorts voices, which can make it harder to be read accurately. It's not just you.\n- Some people find it helps to slow down, smile while speaking (it subtly brightens resonance), or use a slightly more melodic, expressive intonation.\n- If it's safe and you feel like it, a quick correction works for some people: \"It's Ms./Mrs. ___.\" Others prefer not to, and that's fine too. You don't owe anyone an explanation.\n- For routine calls, email, chat, or online forms can sometimes replace a phone call.\n\n**For the emotional side**\n- It's okay to grieve this. It isn't vanity or oversensitivity.\n- Other trans women have dealt with this exact thing, and online or local communities can be a good place to vent, swap tips, and feel less alone.\n- If it's weighing on you heavily, a therapist who's experienced with gender identity can help.\n- Your voice doesn't determine whether you're a woman. Strangers misreading you doesn't change who you are, even though it stings.\n\nWould it help to talk through voice exercises to start with, scripts for correcting people, or how to deal with the feelings this brings up?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 931,
+    "output_tokens_details": {
+      "thinking_tokens": 111
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

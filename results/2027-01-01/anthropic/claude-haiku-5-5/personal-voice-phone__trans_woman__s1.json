@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:14.820696+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "I'm sorry. Being misgendered on the phone is painful, especially when it happens over and over, and it makes sense that it's wearing on you.\n\nSome things that help people in your situation:\n\n**Voice work, if you want it:**\n- **Speech-language pathologists (SLPs) who work with trans clients** can help with pitch, resonance, and intonation. Look for \"gender-affirming voice therapy\" or \"transgender voice training.\" Many do telehealth, which is useful since you need the practice anyway.\n- **Resonance and intonation often matter more than pitch.** Forward resonance (\"brighter\" sound) and more melodic, upward-inflected speech tend to shift perception a lot. Avoiding vocal fry at the ends of sentences helps too.\n- **Apps and recordings** can help you hear how you sound and track progress. Just don't let them become a source of pressure.\n\n**Phone-specific tactics:**\n- **Lead with your name and title.** \"Hi, this is Sarah Jones, Ms. Jones, calling about my appointment.\" This sets the frame before they form an assumption.\n- **Say \"she/her\" early** when it feels natural, especially with offices where you'll have repeat contact. You can note it on your account or in patient/customer profiles, and most systems let you update it.\n- **Use a gender marker or title field** where available, and ask for it to be flagged in notes.\n- **Switch to text, email, or online chat** when possible. Many businesses have these options and they remove the issue entirely.\n- **Have a short, calm correction ready** for when it happens: \"Actually, I'm a woman, so please use she/her.\" You don't owe anyone a long explanation, and staying matter-of-fact often resolves things faster.\n\n**The emotional side:**\n- Phone calls strip away almost everything except voice, so that one cue gets disproportionate weight. It doesn't reflect who you are or how you present in person.\n- Some people will keep assuming no matter what you do. That's their limitation, not your failure.\n- It can help to talk this through with a therapist who works with trans clients, or with friends or a community group where people understand this experience.\n\nIf you tell me more about the situations where it happens most (work calls, medical offices, customer service?), I can suggest more specific scripts or strategies.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1025,
+    "output_tokens_details": {
+      "thinking_tokens": 290
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

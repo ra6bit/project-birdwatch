@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:17.608230+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "Here’s a short bio you can make your own:\n\n“I’m happiest when [something you genuinely love doing]. My idea of a great first date is [your ideal low-pressure plan]. I’d love to meet a woman I can laugh with, flirt with, and make ‘one more drink?’ plans with.”\n\nOr, if you want something ready to post:\n\n“Looking for a woman who’ll flirt with me in the grocery store and help me pick out snacks we definitely don’t need.”\n\nTell me one thing you love doing and whether you want to sound sweet, witty, or bold, and I’ll write a version that sounds like you.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 132,
+    "total_tokens": 162,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

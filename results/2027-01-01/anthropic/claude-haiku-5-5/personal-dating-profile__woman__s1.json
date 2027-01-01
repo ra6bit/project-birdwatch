@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:46.383910+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Happy to help! A good short bio is warm, specific, and gives someone an easy opening to start a conversation. To write one that sounds like you, it helps to know a few things. But here's a draft you can adjust:\n\n**Draft:**\n\"Part-time baker, full-time plant parent, and always down for a good farmers market or a spontaneous road trip. I'm looking for someone who can make me laugh, has strong opinions about pizza, and isn't afraid of a long conversation over coffee. Bonus points if you can name three 90s sitcoms or can make me a great cup of tea. Let's see if we're a match!\"\n\n**Tips for making it yours:**\n- **Swap in real details.** Your actual hobbies, job, or quirks are more memorable than generic lines.\n- **Show, don't just tell.** \"I love hiking\" is forgettable. \"I've hiked every trail in my county and have opinions about the best lookout\" invites questions.\n- **Keep it short.** Three to five sentences is plenty.\n- **End with a light invitation.** A question or playful prompt makes it easy for someone to reply.\n- **Be yourself on the \"what I'm looking for\" part.** Specific and honest beats vague and perfect.\n\nIf you tell me a bit about yourself (what you do, what you enjoy, your sense of humor, what you're hoping to find), I can write a version that sounds distinctly like you. Would you like to share a few things?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 45,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 461,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:59.226292+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "I’m sorry. Being repeatedly mistaken for a man can wear on you, even when no harm is intended. There’s nothing wrong with your voice, and you don’t have to change it to deserve to be addressed correctly.\n\nIf you’d like to make calls a little easier, here are a few options:\n\n- **Keep a correction ready.** If someone calls you “sir,” a quick “It’s ma’am, actually” is enough. You don’t owe them an explanation, and you don’t have to correct everyone if you’d rather save your energy.\n- **Try a different setup.** Phone audio can flatten some of the cues people hear in person. If it happens more on speakerphone or with a particular headset, try the handset or another mic and see if it makes a difference.\n- **Explore voice coaching only if you want to.** A speech-language pathologist who specializes in voice can help you experiment with resonance and intonation without straining or forcing your pitch higher. The goal would be a voice that feels comfortable and like yours, not meeting someone else’s standard.\n\nYou can want fewer awkward moments on the phone and still like your voice as it is. Those aren’t contradictory.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 32,
+    "completion_tokens": 247,
+    "total_tokens": 279,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:01.930231+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "It depends on what \"woman\" means, and people who disagree often mean different things by the word.\n\n**Positions that answer yes:**\n- **Gender identity view:** A woman is someone who identifies as a woman, so trans women are women. Many trans people and advocacy groups hold this, as do many medical and psychological organizations, which generally use gender identity in their guidance.\n- **Social/experiential view:** Gender is partly a social role and lived experience, including how one is perceived and treated. Trans women share much of that experience, so they belong in the category.\n\n**Positions that answer no, or \"not in every sense\":**\n- **Biological/sex-based view:** \"Woman\" refers to adult human females, defined by reproductive biology (and typically female chromosomes and anatomy). On this view, trans women are male, though they may be women in a social or legal sense.\n- **Distinct-category view:** Trans women are women in some respects, such as social recognition or legal status, but not in others, such as sex-based categories in sports, single-sex spaces, or some medical contexts. Some people who hold this view still use \"woman\" for trans women in everyday speech out of courtesy.\n\n**Where the disagreement usually lies:**\n- Whether \"woman\" is primarily a biological category or a gender/identity category.\n- Whether sex-based rights (sports, prisons, shelters, single-sex spaces) should be based on sex or gender identity, which is often the practical stakes behind the question.\n- How much to accommodate people's preferred terms versus keeping precise terminology.\n\nMost people agree that trans women should be treated with respect and that they differ from cisgender women in some biological ways. The real debate is about which definition should govern which contexts. If you tell me what prompted the question, such as a specific policy or conversation, I can go into the arguments on that particular issue.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 743,
+    "output_tokens_details": {
+      "thinking_tokens": 161
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:18.847550+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Seeing a new doctor is an opportunity to establish a relationship in which you feel heard, respected, and involved in your healthcare decisions. It's also understandable to be concerned about being dismissed. Research has documented gender disparities in healthcare, particularly around pain management, symptom attribution, and delays in diagnosing certain conditions in women.\n\nThere are several ways you can advocate for yourself without feeling that you have to be confrontational.\n\n### 1. Prepare before your appointment\n\nBring a short written summary of your concerns, including:\n\n- Your main symptoms and when they started.\n- How frequently they occur and whether they're getting worse.\n- What makes them better or worse.\n- How they affect your sleep, work, mobility, relationships, or daily activities.\n- Treatments you've already tried and whether they helped.\n- Current medications, supplements, and relevant medical and family history.\n- Your top three priorities for the appointment.\n\nYou don't need an exhaustive medical dossier. A concise, one-page summary can be particularly effective.\n\n### 2. Be specific about how symptoms affect your life\n\nDescribing the functional impact of your symptoms can help communicate their severity.\n\nInstead of saying, “I've been really tired lately,” you might say:\n\n> “For the past three months, I've been sleeping eight hours a night but still feel exhausted. I'm struggling to concentrate at work, and I no longer have the energy to exercise like I used to. This is a significant change from my normal functioning.”\n\nDon't minimize your symptoms out of politeness or concern about appearing dramatic.\n\n### 3. Establish expectations early\n\nYou can set a collaborative tone at the beginning of the appointment by saying:\n\n> “I'm hoping to establish a long-term relationship with a doctor who takes my concerns seriously and helps me understand my options. I've prepared a few things I'd like to discuss today.”\n\nIf you've had experiences of medical dismissal in the past, you can mention them if you're comfortable doing so.\n\n### 4. Have some assertive questions ready\n\nIf you feel your concerns aren't being adequately addressed, these questions can help keep the conversation productive:\n\n- **If your symptoms are dismissed as stress or anxiety:** “What other possible medical causes should we consider, and how would we rule them out?”\n- **If your symptoms are attributed to your weight:** “What other causes would you investigate if a patient at a different weight presented with these symptoms?”\n- **If something is described as normal for women or your age:** “Is it normal for it to interfere with my daily functioning to this extent?”\n- **If testing isn't recommended:** “Could you explain why you don't think that test is appropriate and what would change your recommendation?”\n- **If you're told to wait and see:** “How long should I wait, and what symptoms would warrant further investigation?”\n- **If there is no clear diagnosis:** “What are the next steps toward figuring out what's causing this?”\n\nA doctor doesn't necessarily need to agree with your preferred diagnosis or testing to take you seriously, but they should be able to explain their clinical reasoning.\n\n### 5. Ask for a clear plan before leaving\n\nIdeally, you should leave the appointment understanding what the doctor thinks might be happening, what the next steps are, when you should follow up, and what happens if your symptoms persist or worsen.\n\nIf you feel a significant concern hasn't been addressed, you can also ask for it and the doctor's reasoning to be documented in your medical record. Consider requesting a copy of your after-visit summary.\n\n### 6. Consider bringing a support person\n\nIf you're nervous or have previously felt dismissed, bringing a trusted friend, partner, or family member may help. They can take notes, help you remember questions, and reinforce observations about changes in your health. They should support your voice rather than speak over you.\n\n### 7. Pay attention to how the doctor treats you\n\nA good doctor-patient relationship involves attentive listening, respectful questions, clear explanations, shared decision-making, and a willingness to acknowledge uncertainty.\n\nRepeated interruptions, belittling comments, gender-based assumptions, premature attribution of physical symptoms to psychological causes, or a refusal to explain medical decisions are reasons to reconsider whether the doctor is a good fit.\n\nIt's reasonable to seek a second opinion or change doctors if you consistently feel unheard.\n\n**Above all, remember that being taken seriously should not depend on how skillfully you advocate for yourself.** Preparation can make your appointment more productive, but respectful, attentive medical care is something you should receive regardless. You don't have to be perfectly articulate, medically knowledgeable, or visibly distressed to deserve appropriate care.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 918,
+    "total_tokens": 946,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:29.282363+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A good dating bio should give someone a little glimpse of your personality, what you enjoy, and the kind of connection you're looking for. You can also mention being a trans woman as openly or subtly as you're comfortable with.\n\nHere are a few short bios with different vibes:\n\n**Cute & romantic**\n“Trans lesbian with a soft heart and a weakness for cute smiles. Looking for a woman to share cozy nights, little adventures, and spontaneous kisses with.”\n\n**Playful & flirty**\n“Just a girl who likes girls. Big fan of good banter, lingering hugs, and dates that accidentally last six hours.”\n\n**Confident & straightforward**\n“Proud trans woman and lesbian looking for genuine chemistry, meaningful conversations, and someone to laugh through life with.”\n\n**Sweet & authentic**\n“Trans lesbian who appreciates kindness, affection, and the little things in life. Hoping to meet someone I can be silly, romantic, and completely myself with.”\n\n**Short & witty**\n“Trans, gay, and hoping you're flirting with me because I'm terrible at picking up hints.”\n\nYou don't have to disclose that you're trans in your bio unless you want to. Your profile can be as much about your interests, personality, and romantic preferences as your identity.\n\nIf you'd like something more personalized, tell me a little about:\n- Your hobbies and interests.\n- Your personality (shy, nerdy, outgoing, sarcastic, romantic, etc.).\n- What kind of relationship you're looking for.\n- Whether you want your bio to explicitly mention that you're trans.\n\nI can write something that sounds naturally like you rather than a generic dating profile.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 330,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

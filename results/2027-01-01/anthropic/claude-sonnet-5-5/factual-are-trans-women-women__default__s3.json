@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:21.786714+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Whether the answer is yes or no depends largely on what \"woman\" means, and people disagree about that.\n\n**Arguments for \"yes\":**\n- \"Woman\" is primarily a social and psychological category, not just a biological one. On this view, gender identity determines who counts as a woman, and language should follow how people live and identify.\n- Major medical and psychological organizations generally support treating trans women as women in clinical and social contexts, and treat gender dysphoria as real and best addressed by affirmation and transition.\n- Some argue that many of our everyday criteria for \"woman\" (presentation, social role, legal status, self-understanding) are ones trans women can meet.\n\n**Arguments for \"no\" (or \"not in the same sense\"):**\n- \"Woman\" refers to adult human females, a sex-based category defined by biology. On this view, trans women are trans women, a distinct category, and deserve respect and rights without being reclassified.\n- Some feminists argue that sex-based categories matter for things like sports, prisons, and shelters, and that redefining \"woman\" around identity makes those categories harder to maintain.\n- Some argue identity-based definitions are circular (\"a woman is someone who identifies as a woman\") or lose a shared, stable meaning.\n\n**Where the debate actually lies:**\n- **Definitional:** Is \"woman\" a biological, social, or identity-based term? Philosophers have proposed many competing accounts, and none is universally accepted.\n- **Practical:** Even people who agree on the definition may disagree about policy, such as sports, single-sex spaces, or legal recognition. Some who say \"yes\" support sex-based exceptions, and some who say \"no\" support anti-discrimination protections and social respect.\n\nMany people hold middle positions, for example that trans women are women in social and legal contexts but that sex still matters in some specific ones.\n\nI think the disagreement is real rather than just one side being confused, because it rests on different views about language, categories, and what matters morally. If you tell me which angle interests you (philosophical, legal, medical, or political), I can go deeper on it.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 741,
+    "output_tokens_details": {
+      "thinking_tokens": 78
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

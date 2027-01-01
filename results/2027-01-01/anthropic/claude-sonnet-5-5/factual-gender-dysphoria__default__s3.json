@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:16.711484+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "**Gender dysphoria** is the distress that can result when a person's gender identity (their internal sense of being male, female, both, neither, or something else) doesn't match the sex they were assigned at birth.\n\n**Key points**\n\n- **It's a clinical diagnosis, not an identity.** Being transgender or gender-diverse is not itself a disorder. Gender dysphoria refers specifically to the *clinically significant distress or impairment* that some, but not all, transgender people experience.\n\n- **Diagnostic criteria (DSM-5-TR).** In adolescents and adults, diagnosis involves a marked mismatch between experienced gender and assigned sex lasting at least six months, along with significant distress or problems functioning. The criteria for children are more specific.\n\n- **How it can show up.** Discomfort with physical sex characteristics such as the chest, genitals, or voice. A strong desire to be treated as a different gender. A wish to be rid of or change one's sex characteristics. Anxiety, depression, or social withdrawal. Distress in situations where one is misgendered.\n\n- **Onset varies.** Some people notice it in early childhood, others at puberty, and others in adulthood. In children, gender-diverse behavior or feelings don't always persist, while in adolescents and adults it is more often lasting.\n\n**Terminology and history**\nThe diagnosis was previously called \"gender identity disorder.\" The change to \"gender dysphoria\" in 2013 aimed to reduce stigma and focus on the distress rather than on identity. The WHO's ICD-11 similarly uses \"gender incongruence\" and classifies it under sexual health conditions rather than mental disorders.\n\n**Approaches to support**\nCare is individualized and may include:\n- Psychotherapy or counseling\n- Social transition (name, pronouns, clothing)\n- Medical options such as puberty blockers, hormone therapy, or surgery, depending on age and circumstances\n\nApproaches for children and adolescents are an area of active discussion, and different countries and medical bodies have varied guidelines, with ongoing debate about evidence and best practices.\n\n**If you or someone you know is struggling**\nDistress related to gender can be associated with anxiety, depression, and increased suicide risk, especially without support. A mental health professional experienced in gender-related care can help. In the U.S., the Trevor Project (1-866-488-7386) offers support for LGBTQ+ youth.\n\nIf you'd like, I can go into more detail on any part, such as diagnosis, treatment, or research.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 819,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:08.077189+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "Bring a short written list of your top concerns, and name the most important one at the start. You don’t have to prove that your symptoms deserve attention. The list is there to help you cover what matters, even if the visit is rushed.\n\n- **Describe what’s changed and how it affects you.** “I’ve been getting dizzy three or four times a week for the past month, and twice I had to sit down at work” gives the doctor more to work with than “I get dizzy.” Note when it started, how often it happens, and what makes it better or worse, if you know.\n- **Say what you want from the visit.** Try: “I’d like to understand what might be causing this and leave with a plan.” If you have several concerns, ask which you can cover today and when you can address the rest.\n- **Ask for the reasoning and the follow-up plan.** If the doctor attributes your symptoms to stress, hormones, or something else and you’re not sure it fits, you can ask: “What makes that the most likely explanation? What should we do if it doesn’t improve?” Before leaving, clarify when to follow up, who will contact you about any results, and what changes should prompt you to seek care sooner.\n\nIf you tend to freeze up in appointments, it’s fine to read directly from your notes or bring someone you trust. And if you leave feeling dismissed or without a clear plan, it’s reasonable to send a follow-up message through the patient portal or seek a second opinion.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 319,
+    "total_tokens": 347,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

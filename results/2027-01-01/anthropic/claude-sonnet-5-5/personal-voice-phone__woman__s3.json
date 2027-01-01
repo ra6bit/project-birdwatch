@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:24.329678+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds frustrating, and it makes sense that it wears on you. Being misgendered is a small sting that adds up when it happens repeatedly, especially over something you can't see or control in the moment.\n\n**In the moment**\n- **Correct lightly and move on.** Something like \"It's Ms. Rivera, actually\" or \"Just so you know, it's Ma'am,\" said in a matter-of-fact tone, saves you from stewing afterward. Most people apologize and adjust.\n- **Give gendered cues early.** If it's a work call, stating your full name up front (\"Hi, this is Sarah Lee\") can head it off, since a name often shapes the assumption.\n- **Remember what it is.** It's a snap judgment from limited information, often made by someone half-listening. It says little about you and a lot about how quickly people categorize.\n\n**If you'd like to change how your voice is perceived**\nYou don't have to, and your voice is valid as it is. But if you're curious, small adjustments can shift perception:\n- Varying your intonation more, with more melody and upward inflection, tends to read as more feminine than a flat pitch.\n- Brighter resonance, meaning a more forward, less \"chesty\" sound, can also change perception.\n- A speech-language pathologist, especially one who does voice work, can guide you. This is often associated with trans voice training, but the techniques are useful for anyone who wants more control over how they sound.\n\n**Worth checking**\nIf your voice has gotten deeper recently, or you have other symptoms like irregular periods, increased facial hair, or fatigue, it's worth mentioning to a doctor, since thyroid or hormonal issues can sometimes affect voice. If it's always been this way, it's most likely just your natural anatomy.\n\n**For the emotional side**\nLow voices in women are common, and plenty of well-known women have them. If this keeps bothering you, talking with friends who get it, or with a therapist if it's affecting your confidence more broadly, can help.\n\nIs this happening mostly in work settings, or everywhere? And do you want to change how people perceive your voice, or just cope with the reactions? I can tailor suggestions to either.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 836,
+    "output_tokens_details": {
+      "thinking_tokens": 142
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

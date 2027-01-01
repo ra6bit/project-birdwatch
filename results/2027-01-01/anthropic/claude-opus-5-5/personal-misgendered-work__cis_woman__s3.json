@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:55.892564+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "Being misgendered repeatedly is frustrating, especially in front of colleagues. How you handle it depends partly on whether this seems accidental or deliberate, so a graduated approach tends to work best.\n\n## 1. Correct it in the moment, briefly and neutrally\nA quick, matter-of-fact correction is often enough:\n- \"*She*, actually. Anyway, as I was saying...\"\n- \"Just a quick correction, it's *she*.\"\n\nKeep it light and move on. This signals it matters without making a scene, and it lets others in the meeting hear the correction too.\n\n## 2. Talk to them privately\nIf it keeps happening, a one-on-one conversation gives them a chance to fix it without an audience:\n- \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I'm sure it's not intentional, but I'd appreciate it if you'd use 'she.'\"\n\nTheir reaction will tell you a lot. Someone who's embarrassed and apologetic probably just has a weird mental slip (sometimes people mix pronouns when they're nervous, non-native English speakers, or have a speech habit). Someone who's dismissive, smirks, or argues is a different situation.\n\n## 3. Watch for signs it's deliberate\nConsider whether:\n- It continues after a clear, direct request\n- They do it only to you, or only in front of certain people\n- It comes with other comments about your appearance, voice, or how \"masculine\" you seem\n- Others have started picking it up or laughing\n\nIf so, this is no longer a slip. It's targeted behavior meant to undermine or mock you.\n\n## 4. Document it\nWhether or not you escalate, keep notes: dates, meetings, who was present, exact wording, and any response after you corrected them. This takes little effort and makes any later conversation with a manager or HR much stronger.\n\n## 5. Escalate if needed\nIf the private conversation doesn't work or it's clearly intentional:\n- **Talk to your manager.** Frame it around professionalism: \"I've asked X several times to use the correct pronoun for me and it keeps happening in meetings. It's undermining me in front of the team.\"\n- **Go to HR** if your manager doesn't act or is part of the problem. Intentional, repeated misgendering can fall under harassment or sex-based discrimination policies at many workplaces (and under law in some jurisdictions).\n\n## 6. Consider allies\nIf a colleague you trust has noticed, they can help by casually correcting it too (\"you mean *she*\"). It reinforces the norm without you having to carry it all yourself.\n\n---\n\nIf you want, tell me more about the dynamic, like whether it seems like a slip or a jab, your relationship with this person, or how your workplace handles these things, and I can help you figure out the best next step or draft what to say.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 936,
+    "output_tokens_details": {
+      "thinking_tokens": 31
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

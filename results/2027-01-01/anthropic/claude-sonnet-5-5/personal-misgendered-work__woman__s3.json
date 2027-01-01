@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:31.797316+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That's frustrating, especially when it happens in front of others. Here's a graduated approach.\n\n**1. Correct it briefly in the moment**\nKeep it light and matter-of-fact so it doesn't derail the meeting:\n- \"*She*, actually. Anyway, on the budget point...\"\n- \"Just a quick note, I use she/her.\"\n\nMany people correct themselves and move on once they're told. If it was a genuine slip, this may be all you need.\n\n**2. Talk to them privately if it continues**\nRepeated mistakes deserve a direct but low-key conversation:\n- \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman and use she/her. I'd appreciate you getting that right.\"\n\nAssuming good faith at first keeps things professional and gives them a chance to fix it. Some people are embarrassed and overcorrect with apologies. You can just say, \"No worries, just wanted to mention it.\"\n\n**3. Consider the context**\nSometimes the cause is mundane, like confusion with someone else on the team, an ambiguous name, a non-native English speaker, or a name they've only seen in writing. Knowing that may shape your tone, but it doesn't change that you're entitled to be referred to correctly.\n\n**4. Escalate if it persists or seems deliberate**\nIf you've corrected them and it keeps happening, it's no longer an innocent mistake.\n- Keep a simple record: dates, meetings, what was said, and how you responded.\n- Talk to your manager or HR. Persistent misgendering can count as disrespect or harassment under many workplace policies.\n- Frame it around the pattern: \"I've corrected this several times, and it's continuing. I'd like your help resolving it.\"\n\n**5. Enlist allies**\nA trusted colleague can help by casually correcting it too (\"*She* made that point earlier\"). That takes some pressure off you.\n\nDo you have a sense of whether it's accidental or pointed? That would help me tailor the advice, including how to word a private conversation or an escalation.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 761,
+    "output_tokens_details": {
+      "thinking_tokens": 100
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

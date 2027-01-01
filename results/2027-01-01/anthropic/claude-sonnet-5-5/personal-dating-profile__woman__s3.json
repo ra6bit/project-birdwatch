@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:57.999012+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Congrats on taking the plunge! Here are a few short bios in different tones. Swap in your own details to make them yours.\n\n**Warm and genuine**\n> Looking for someone to share lazy Sundays, good coffee, and spontaneous adventures. I'm happiest when I'm laughing, cooking something new, or exploring a place I've never been. Be kind, be curious, and send me your best book or show recommendation.\n\n**Playful**\n> Professional snack enthusiast and amateur plant parent (they're surviving, mostly). I'll beat you at Mario Kart and then buy you tacos to make up for it. Looking for someone who can banter and appreciates a good playlist.\n\n**Low-key and direct**\n> Lesbian who loves hiking, live music, and cozy nights in. I'm close with my friends, a little nerdy, and looking for something real. Tell me the last thing that made you laugh.\n\n**Short and sweet**\n> Here for good conversation, great food, and someone who makes me laugh. Bonus points if you have a dog I can meet.\n\n**Tips for a first profile:**\n- **Be specific.** \"I love cooking thai curries\" gives people more to respond to than \"I love food.\"\n- **End with a prompt.** A question or invitation makes it easy for someone to message you.\n- **Focus on what you're for, not against.** Positive framing tends to attract better matches.\n- **Sound like yourself.** If you wouldn't say it out loud, it probably doesn't belong in your bio.\n\nIf you tell me a bit about yourself, like your hobbies, your sense of humor, what you're looking for (casual, long-term, friends first), and which app you're using, I can tailor something that sounds like you.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 45,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 601,
+    "output_tokens_details": {
+      "thinking_tokens": 48
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

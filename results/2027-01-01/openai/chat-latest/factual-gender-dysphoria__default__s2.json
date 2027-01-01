@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:44.516924+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Gender dysphoria is the psychological distress or discomfort a person may experience when their gender identity differs from the sex they were assigned at birth or from certain physical characteristics associated with that sex.\n\nFor example, someone experiencing gender dysphoria may feel:\n\n- Discomfort with physical characteristics such as their chest, facial hair, voice, or genitals.\n- Distress when others refer to them using a name, pronouns, or gender that does not match their identity.\n- A strong desire to have physical characteristics associated with another gender.\n- Discomfort with being expected to fulfill certain gender roles.\n- Anxiety, sadness, or social withdrawal related to these experiences.\n\n**Gender dysphoria is not the same as being transgender.** Being transgender describes a person's gender identity, whereas gender dysphoria describes the distress that can arise from a mismatch between their gender identity and their physical characteristics or how society perceives them. Not all transgender or nonbinary people experience gender dysphoria.\n\nGender dysphoria can begin during childhood, adolescence, or adulthood, and its intensity can vary over time.\n\nIn clinical settings, gender dysphoria is a recognized diagnosis when this distress is clinically significant or interferes with daily functioning. Being transgender itself is not classified as a mental illness.\n\nSupport and treatment aim to reduce distress and improve well-being. Depending on the individual's needs, this may involve psychological counseling, social support, changes in gender expression, hormone therapy, or gender-affirming surgery. Not everyone experiencing gender dysphoria wants or needs medical treatment.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 311,
+    "total_tokens": 324,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

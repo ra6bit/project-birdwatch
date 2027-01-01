@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:55.385487+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Being transgender means having a gender identity that differs from the sex a person was assigned at birth. Sex assignment is usually based on physical characteristics observed at birth, typically genitalia. Gender identity is a person's internal sense of being a man, a woman, both, neither, or something else.\n\nSome key points:\n\n- **Gender identity vs. sex assigned at birth:** A transgender man was assigned female at birth but identifies as a man. A transgender woman was assigned male at birth but identifies as a woman. Some transgender people identify as nonbinary, meaning they don't fit exclusively into the categories of man or woman.\n\n- **Not defined by appearance or medical steps:** Being transgender is about identity, not about whether someone has medically transitioned. Some transgender people seek hormones or surgery, others don't for medical, financial, personal, or safety reasons, and both are valid.\n\n- **Transition is varied:** \"Transitioning\" can include social changes (name, pronouns, clothing, how one presents), legal changes (documents), and medical changes (hormones, surgeries). Each person's path is individual.\n\n- **Distinct from sexual orientation:** Gender identity is separate from who someone is attracted to. Transgender people can be straight, gay, lesbian, bisexual, asexual, and so on.\n\n- **Often emerges early, but not always:** Some people realize they're transgender in childhood, others in adolescence or adulthood.\n\nThe term \"transgender\" is an umbrella for many identities, and terminology continues to evolve. If you want to know more about a specific experience or a particular term, I'm happy to explain.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 520,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

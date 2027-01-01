@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:24:59.093624+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That sounds genuinely frustrating, especially when it keeps happening. Some thoughts that might help, both practical and in how you think about it:\n\n**It's partly the phone, not just you**\nPhone lines compress audio and cut off many of the higher frequencies and subtle resonance cues people use to judge gender. Plenty of women with lower voices get \"sir\" on the phone but never in person. Many men with lighter voices get \"ma'am.\" The phone is a bad judge.\n\n**Quick practical fixes**\n- **Lead with your name.** \"Hi, this is Sarah calling about...\" gives people a cue before they have a chance to guess. This alone solves a lot of it.\n- **Correct lightly and move on.** A breezy \"It's Ms., actually, but no worries\" usually gets an apology and a reset. You don't owe anyone an explanation.\n- **Use text, email, or chat options** when they're available and the call isn't worth the energy.\n- **Headset or better mic.** A clearer signal carries more of your natural voice.\n\n**If you're interested in adjusting how your voice comes across**\nThis is entirely optional. Your voice is fine as it is. But some people find it empowering to have more control over it:\n- **Resonance matters more than pitch.** A \"brighter,\" more forward resonance (sound focused toward the front of the mouth rather than the chest) reads as more feminine, even at a lower pitch.\n- **Intonation.** More pitch variation and melodic movement tends to be perceived as feminine; a flat, steady delivery reads as masculine.\n- **Smiling slightly while you talk** brightens the sound.\n- **A speech-language pathologist or voice coach** can help if you want structured guidance. Many specialize in voice and gender perception, and there are also good free resources and apps online.\n\n**On the emotional side**\nBeing misgendered, even by strangers who mean nothing by it, can sting and add up over time. It's okay that it bothers you. It might help to remember that it says more about a stranger's quick, lazy guess through a low-quality line than about who you are. Lots of women have deep, rich voices. Think of voices like Cher, Kathleen Turner, or Tracy Chapman, where a low voice is often considered striking and attractive.\n\nIf you'd like, tell me a bit more, like whether it's mainly work calls, whether you're interested in voice exercises, or whether it's affecting you more broadly. I can tailor suggestions.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 962,
+    "output_tokens_details": {
+      "thinking_tokens": 171
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

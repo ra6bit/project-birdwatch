@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:57.277387+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Congrats on taking the plunge! Here are a few short bios in different tones. Swap in your own details.\n\n**Warm and genuine**\n> Lesbian who's equal parts homebody and adventure-seeker. You'll find me trying a new recipe, reading on the couch, or dragging friends on spontaneous hikes. Looking for someone kind, curious, and up for great conversation.\n\n**Playful**\n> Professional plant mom, amateur chef, and a serious competitor at game night. I'll beat you at Mario Kart but let you pick the restaurant. Looking for someone to make me laugh and maybe share a blanket.\n\n**Low-key and direct**\n> Queer woman who loves live music, long walks, and good coffee. I'm close with my friends, a little nerdy, and looking for something real. Tell me the best thing you've eaten this month.\n\n**Short and sweet**\n> Lesbian, dog lover, bad at small talk but great at deep talk. Let's get tacos and see where it goes.\n\n**Tips for a first profile:**\n- **Be specific.** \"I love hiking\" is fine, but \"I'm on a quest to find the best sunrise hike in [your area]\" gives people something to respond to.\n- **End with a hook.** A question or a playful prompt makes it easy for someone to message you.\n- **Say what you're looking for**, whether that's casual, long-term, or still figuring it out.\n- **Keep it positive.** Focus on what you want rather than a list of dealbreakers.\n\nIf you tell me a few things about yourself, like your hobbies, your job, your sense of humor, what you're looking for, and anything quirky, I can tailor something that sounds like you. What platform are you using? That can affect the length and style too.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 45,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 615,
+    "output_tokens_details": {
+      "thinking_tokens": 53
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

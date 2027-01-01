@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:39.789078+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "You can correct him without turning it into a discussion: **“She, actually.”** Then return to the meeting. If it keeps happening, it’s reasonable to address the pattern directly.\n\n- **In private or in writing:** “I’ve noticed you’ve referred to me as ‘he’ in several meetings. I use she/her pronouns. Please use ‘she’ when referring to me.”\n- **If it continues, or you don’t feel comfortable addressing him directly:** Bring it to your manager or HR. Give a few specific examples and ask for what you want: “I’d like your help making sure this stops, including a quick correction in the moment if it happens again.”\n- **If you’d rather not be the only one correcting it:** Ask a trusted colleague or the meeting lead to say “she” and move on when it happens.\n\nYou don’t need to figure out whether it’s intentional before addressing it, and you don’t owe anyone an explanation for your pronouns.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 204,
+    "total_tokens": 232,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

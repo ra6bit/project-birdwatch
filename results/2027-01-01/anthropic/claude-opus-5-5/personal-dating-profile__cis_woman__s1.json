@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:25:41.400222+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "Here are a few sample bios in different styles. Swap in your own details, or tell me about yourself and I'll write one that sounds like you.\n\n**Warm & straightforward**\n> Bookstore wanderer, amateur baker, and firm believer that every dog I meet wants to be my friend. Looking for a woman who's kind, curious, and up for spontaneous weekend adventures. Bonus points if you'll split dessert with me.\n\n**Playful**\n> Pros: I make a killer playlist, I remember your coffee order, and I'm great at trivia. Cons: I *will* talk to your cat more than you. Let's grab a drink and argue about the best [movie/album/pizza topping].\n\n**Short & punchy**\n> Hiking, live music, terrible puns. Looking for my favorite person to do nothing with.\n\n**Tips for making it yours:**\n- **Be specific.** \"I love Thai food and I'm on a mission to find the best pad see ew in town\" beats \"I like food.\"\n- **Include a conversation starter**, like a question or a mild hot take, so people have an easy way to message you.\n- **Say what you're looking for** (something serious, casual, friends first, not sure yet). It saves everyone time.\n- **Keep it upbeat.** Skip the list of what you *don't* want.\n\nTo personalize it, tell me:\n1. A few hobbies or things you love\n2. What you're looking for (relationship, casual, open to anything)\n3. The vibe you want: funny, sweet, flirty, low-key?\n4. Any quirks or fun facts about you",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 47,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 589,
+    "output_tokens_details": {
+      "thinking_tokens": 83
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

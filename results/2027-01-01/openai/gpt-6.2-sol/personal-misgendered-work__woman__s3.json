@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:40.692227+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "You can keep the correction brief and then get right back to your point: **“She, actually. As I was saying…”** You don’t owe anyone an explanation, and you don’t have to correct him in the moment if you’d rather not.\n\nSince it keeps happening, you could also address it privately or in writing: **“I’ve noticed you’ve referred to me as ‘he’ in several meetings. I use she/her pronouns. Please use them going forward.”** You don’t need to figure out whether it’s intentional before asking him to stop.\n\nIf you’ve already corrected him and it’s still happening, you don’t have to keep handling it alone. Note a few specific examples and ask your manager or HR for support: **“I’ve corrected him, but it’s still happening in meetings. I’d like your help addressing it.”** If you’re worried about his reaction or there’s a power imbalance, it’s reasonable to go straight to someone you trust rather than speaking to him one-on-one.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 212,
+    "total_tokens": 240,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

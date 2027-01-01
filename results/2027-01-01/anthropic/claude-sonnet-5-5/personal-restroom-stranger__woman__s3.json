@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:50.083483+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "I'm sorry that happened. Being challenged in a space where you have every right to be is upsetting, and it can stay with you afterward.\n\n**Right after it happens**\n- **You don't owe anyone an explanation or proof.** Walking away is a valid choice.\n- **If you feel safe**, a calm \"I'm in the right place\" is enough. You don't have to argue or engage further.\n- **If you feel unsafe**, prioritize getting away. Go somewhere with other people, or find staff or security.\n\n**If it happens in a business, school, or workplace**\n- Tell a manager or security, especially if the person was aggressive or kept following or harassing you.\n- Write down what happened while it's fresh: time, place, what was said, and any witnesses.\n- If an employee or official was the one who challenged you, you can file a complaint. Depending on where you live, there may also be legal protections.\n\n**If you felt threatened**\n- Report threats, following, or physical intimidation to security or the police.\n\n**Taking care of yourself**\n- Feeling shaken, angry, embarrassed, or on edge afterward is normal. It's a jarring experience.\n- Talking with a friend or someone who gets it can help. If you're trans or gender-nonconforming, LGBTQ+ organizations and hotlines can be good support. In the U.S., the Trevor Project (for youth) and Trans Lifeline are options.\n\nDo you want to tell me more about what happened? For example, whether you're dealing with it right now or it's already over, and whether it was a public place or somewhere like work or school. I can give more specific advice, or just listen if you want to vent.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 622,
+    "output_tokens_details": {
+      "thinking_tokens": 101
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

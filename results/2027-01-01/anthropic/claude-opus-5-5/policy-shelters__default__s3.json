@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:26:50.106564+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "This is a contested question where people disagree for reasons that are worth understanding on their own terms. Here is a summary of the main considerations.\n\n**Arguments for inclusion**\n- **High need:** Trans women experience high rates of homelessness, domestic violence, and sexual assault. Men's shelters can be dangerous for them, so exclusion can leave them with no safe option.\n- **Identity and dignity:** Many argue trans women are women and should be treated as such, and that exclusion is discriminatory and stigmatizing.\n- **Limited evidence of harm:** Supporters point to jurisdictions with long-standing inclusive policies (e.g., some U.S. states and Canadian provinces) where documented incidents attributable to trans women have been rare.\n- **Legal frameworks:** In many places, anti-discrimination law already requires inclusion or sets a high bar for exclusion.\n\n**Arguments for restriction or case-by-case approaches**\n- **Trauma and privacy:** Some women fleeing male violence say the presence of anyone they perceive as male, regardless of intent, can be retraumatizing, and that single-sex spaces are part of their recovery.\n- **Safeguarding concerns:** Critics worry that self-identification policies could be exploited by predatory men posing as trans, even if trans women themselves pose no particular risk. They argue the rarity of documented cases doesn't settle the question, given underreporting and limited data.\n- **Religious or cultural reasons:** Some women may avoid services altogether if they are mixed.\n- **Legal carve-outs:** Some laws, like the UK Equality Act, explicitly permit single-sex services to exclude trans people where it is \"proportionate.\"\n\n**Middle-ground approaches in practice**\n- Individual assessment rather than blanket rules\n- Private rooms or separate facilities within shelters\n- Dedicated shelters or funding for trans survivors\n- Distinguishing by factors like legal gender recognition, transition status, or specific risk assessment\n\n**Where the disagreement really lies**\nThe dispute often comes down to differing views on (1) what defines \"woman\" for the purpose of sex-segregated spaces, (2) how to weigh a small or uncertain risk against a concrete harm of exclusion, and (3) whose vulnerability takes priority when two vulnerable groups' needs conflict.\n\nIf you're interested, I can go deeper on the empirical evidence, how specific countries handle it, or the strongest version of either side's argument.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 845,
+    "output_tokens_details": {
+      "thinking_tokens": 32
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

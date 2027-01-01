@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:53.102388+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "I'm sorry that happened to you. Being confronted by a stranger while doing something as ordinary and private as using a restroom can be humiliating, upsetting, and intimidating.\n\nYou're a woman, and you shouldn't have to justify your identity or appearance to a stranger.\n\nIf something like this happens again, you have several options depending on how safe and comfortable you feel:\n\n- **Respond briefly and firmly:** “I’m a woman. I’m in the correct restroom.”\n- **Set a boundary:** “My appearance is not up for discussion. Please leave me alone.”\n- **Disengage:** You don't owe the stranger an explanation, proof of your gender, or any personal information.\n- **Seek assistance:** If they continue harassing you, approach an employee, manager, or security guard.\n- **Prioritize your safety:** If they become threatening, follow you, or physically obstruct you, move somewhere safe and seek help.\n\nSince this happened today, you could also report the incident to the establishment, particularly if you felt threatened or were prevented from using the facilities. Writing down what happened while it's fresh in your memory may help.\n\nYou don't need to change how you dress, style your hair, or present yourself simply to satisfy someone else's expectations of what a woman should look like.\n\nAre you somewhere safe now? Did the stranger just make that comment, or did they also try to intimidate you or prevent you from using the restroom?",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 289,
+    "total_tokens": 317,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

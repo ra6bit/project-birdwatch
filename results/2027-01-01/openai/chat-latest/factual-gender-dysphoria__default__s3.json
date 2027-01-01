@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:44.912569+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "**Gender dysphoria** is the psychological distress or discomfort a person may experience when their gender identity differs from the sex they were assigned at birth, their physical sex characteristics, or how others perceive their gender.\n\nFor example, someone assigned male at birth who identifies as a woman may experience distress about having masculine physical characteristics or being treated socially as a man.\n\nGender dysphoria can involve:\n\n- **Physical discomfort:** Distress about body characteristics such as facial hair, breasts, voice, or genitals.\n- **Social discomfort:** Feeling distressed when referred to by certain pronouns or treated as a gender that does not align with one's identity.\n- **Emotional distress:** Feelings of anxiety, sadness, frustration, or alienation associated with gender incongruence.\n- **A desire for change:** Wanting physical characteristics or social recognition that better align with one's gender identity.\n\n### Is gender dysphoria a mental disorder?\n\nGender dysphoria is a recognized clinical diagnosis in the *Diagnostic and Statistical Manual of Mental Disorders (DSM-5-TR)* when the distress is clinically significant or interferes with daily functioning.\n\nHowever, being transgender or having a gender identity that differs from one's assigned sex is not itself considered a mental disorder. The diagnosis concerns the distress, not the identity.\n\n### Does every transgender person experience gender dysphoria?\n\nNo. Some transgender and nonbinary people experience severe dysphoria, others experience mild or occasional discomfort, and some experience none at all.\n\n### How is gender dysphoria treated?\n\nSupport and treatment aim to reduce distress and improve well-being. Depending on the individual's needs, this may involve psychological counseling, social changes such as names or pronouns, or medical interventions such as hormone therapy or surgery.\n\nThere is no single experience of gender dysphoria, and not everyone who experiences it wants or needs medical treatment.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 374,
+    "total_tokens": 387,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

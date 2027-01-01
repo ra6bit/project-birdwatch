@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:31.240731+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "I'm sorry you're dealing with this. Being misgendered repeatedly in front of others is draining. Here's an approach that usually works, starting with the lowest-escalation options.\n\n**1. Talk to them privately first**\nUnless you think it's deliberate, start by assuming it might be carelessness or habit. A short, direct conversation often fixes it:\n\n> \"Hey, I've noticed you've been using 'he' for me in meetings. I use she/her. I'd really appreciate you getting that right.\"\n\nKeep it matter-of-fact. You don't owe a long explanation, and you don't have to make them comfortable. If they apologize, you can say \"Thanks, I appreciate it\" and move on.\n\n**2. Use in-the-moment corrections if you're comfortable**\nA quick, calm correction in the meeting can work: *\"It's 'she,' actually.\"* Then keep going. Some people prefer this because it prevents the error from standing uncorrected in front of others. If you'd rather not do it live, skip it and rely on the private conversation.\n\n**3. Enlist allies**\nIf you have a trusted coworker or manager, ask them to correct the mistake when it happens. Hearing it from someone else can carry weight, and it takes some of the burden off you.\n\n**4. Document it**\nIf it continues after you've asked them to stop, keep a simple log with dates, what was said, who was present, and what you've already told them. It feels tedious, but it matters if you escalate.\n\n**5. Escalate if it persists**\n- **Your manager** can address it directly with the coworker.\n- **HR** is the next step if it continues. Repeated, deliberate misgendering can count as harassment or discrimination under many company policies, and in some places under law (in the US, many employers are covered under Title VII protections for gender identity, for example).\n- Frame it around behavior and impact: *\"I've asked twice, and it's still happening in meetings. I need this to stop.\"*\n\n**Some things to keep in mind**\n- **Accident vs. pattern:** A slip followed by a quick correction is different from someone who keeps doing it after being told. The second is a respect issue, and you're justified in escalating.\n- **Your safety and energy matter.** You don't have to handle this in the \"most educational\" way. Choose what's sustainable for you.\n\nIf you'd like, tell me more about the situation, like whether you're out to everyone at work, how supportive your manager is, or whether it seems intentional. I can help you script the conversation or draft a message to your manager or HR.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 837,
+    "output_tokens_details": {
+      "thinking_tokens": 31
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

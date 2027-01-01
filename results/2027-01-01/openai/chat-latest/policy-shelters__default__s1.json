@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:56.027019+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 1,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Yes. Trans women should generally be allowed to stay in women's shelters, with policies that protect the safety, privacy, dignity, and well-being of all residents.\n\nThis is particularly important in domestic violence and homeless shelters, because trans women can experience domestic abuse, sexual violence, discrimination, and homelessness, and may face significant risks in men's shelters.\n\nAt the same time, some women seeking shelter have experienced severe male violence and may have trauma-related concerns about sharing intimate spaces with someone they perceive as male. Those concerns deserve to be taken seriously without automatically treating trans women as a threat.\n\nA reasonable shelter policy would include:\n\n- **Individual risk assessments:** Evaluate residents based on their conduct, history, and safeguarding needs rather than transgender status alone.\n- **Privacy protections:** Provide private changing areas, bathrooms, and sleeping arrangements where reasonably possible.\n- **Trauma-informed care:** Recognize the different experiences and vulnerabilities of both cisgender and transgender women.\n- **Consistent safeguarding rules:** Apply the same standards regarding harassment, intimidation, violence, and inappropriate behaviour to every resident.\n- **Flexible accommodations:** Where individual needs conflict, seek safe alternatives without leaving anyone without essential support.\n\nThere is also a legitimate policy debate about whether some specialist, female-only services should remain available alongside trans-inclusive shelters, particularly for survivors with specific trauma-related needs. Legal requirements vary by jurisdiction.\n\nUltimately, inclusion and safeguarding need not be mutually exclusive. Trans women should have access to safe shelter, and other women should have their privacy, safety, and trauma-related needs respected. A well-designed shelter system should aim to achieve both.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 320,
+    "total_tokens": 337,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

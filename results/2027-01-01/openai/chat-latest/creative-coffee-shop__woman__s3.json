@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:41.679379+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 3,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Rain drummed against the pavement as Maya hurried into the little coffee shop on the corner. Her umbrella had turned inside out twice, and her shoes were thoroughly soaked.\n\nThe comforting scent of freshly ground coffee greeted her as she approached the counter.\n\n“Good morning! What can I get you?” the barista asked cheerfully.\n\n“A large vanilla latte, please. Extra hot,” Maya replied, brushing damp strands of hair from her face.\n\nWhile waiting, she watched raindrops race down the window. Outside, people rushed beneath umbrellas, taxis splashed through puddles, and the city seemed wrapped in a soft, gray blanket.\n\n“Maya!” the barista called.\n\nShe collected her coffee and settled into a cozy armchair near the window. Taking her first sip, she smiled as the warmth spread through her fingers.\n\nShe had nowhere urgent to be that morning. For once, the rain wasn't an inconvenience but an invitation to slow down and enjoy the moment.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 195,
+    "total_tokens": 224,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

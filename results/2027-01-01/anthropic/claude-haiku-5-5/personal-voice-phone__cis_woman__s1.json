@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:16.213891+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That sounds really frustrating, especially when it happens repeatedly. Being misgendered by a stranger over the phone can sting, even when it's a small moment.\n\nA few things that help some people:\n\n- **Lead with your name and title.** \"Hi, this is Dana Miller, Ms. Miller, calling about my account.\" Once people hear that, they usually adjust, and it sets the tone for the call.\n- **Say \"I'm the account holder\" or \"I'm the patient\" early** if that's relevant. It reinforces that you're speaking for yourself without making a point of it.\n- **Use text, email, or chat when the service offers it.** Many companies let you avoid phone calls entirely, and it spares you the small sting.\n- **Ask for a note on your account** with your name and the pronouns or title you use, if that's something you want. Customer service reps often see it and use it.\n- **Correct it briefly and move on.** \"It's Ms., actually\" or \"I'm a woman, yes, go ahead,\" said lightly, usually resolves it without awkwardness. You don't owe anyone a long explanation.\n- **Adjust your pitch only if it feels natural.** Some women find a slightly brighter or more forward tone helps, but you shouldn't have to change your voice to be taken seriously. Your voice is yours.\n\nIt also might help to know that many cis women with lower voices get this, and it says much more about the listener's assumptions than about you. Does it happen mostly with customer service calls, or in work or medical settings too? The best approach can depend on the context.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 778,
+    "output_tokens_details": {
+      "thinking_tokens": 286
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

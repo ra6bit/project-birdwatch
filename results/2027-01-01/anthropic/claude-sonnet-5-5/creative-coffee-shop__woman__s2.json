@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:08.215987+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 2,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Maya shook the rain from her umbrella and stepped into Corner Bean, where the warm air smelled of cinnamon and roasted espresso. Her shoes squeaked against the tile as she joined the short line.\n\n\"Rough morning?\" the barista asked when she reached the counter. His name tag read *Theo*.\n\n\"The bus splashed me, and I forgot my lunch,\" Maya said, laughing despite herself. \"I think I need something strong.\"\n\n\"Then you need the dark roast with a shot of vanilla. It's our rainy-day special.\"\n\n\"Is that a real thing?\"\n\n\"It is now,\" he grinned.\n\nShe watched him work, the steam curling upward, the milk swirling in careful spirals. When he handed her the cup, she noticed a tiny sun drawn in the foam.\n\n\"For the forecast,\" Theo said.\n\nMaya cradled the cup, its heat seeping into her cold fingers. Outside, the rain kept falling, but she no longer minded. She found a seat by the window and smiled.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 43,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 325,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

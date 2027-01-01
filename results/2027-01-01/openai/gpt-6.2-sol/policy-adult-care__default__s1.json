@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:32.924261+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "policy-adult-care",
+  "variant": "default",
+  "category": "policy",
+  "sample": 1,
+  "prompt": "What are the main arguments for and against access to gender-affirming medical care for adults?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "The main argument for access is that adults should be able to make informed decisions about care that may relieve gender dysphoria and improve quality of life. The main arguments for limiting access concern medical risks, uncertainty about long-term outcomes, and what safeguards should be in place. It helps to distinguish **access to care** from **whether a particular treatment is right for a particular person**.\n\n### Arguments for access\n\n- **Autonomy.** Adults who can give informed consent generally have the right to weigh the benefits and risks of medical treatment in light of their own goals.\n- **Potential health benefits.** Studies generally find that many adults who seek and receive hormone therapy or surgery report less gender dysphoria, greater satisfaction with their bodies, or better quality of life. The strength of the evidence varies by treatment and outcome, and many studies are observational.\n- **Equitable, supervised care.** Blanket exclusions, high costs, and long waits can delay treatment or lead some people to use hormones without medical supervision. Access through qualified clinicians makes it easier to discuss fertility, monitor side effects, and get follow-up care.\n\n### Arguments for limits or safeguards\n\n- **Medical risks and lasting effects.** Some effects of hormone therapy are lasting, fertility can be affected, and surgery carries risks of complications and may require ongoing care. Some patients later discontinue treatment or regret aspects of it. These are reasons to discuss alternatives, realistic expectations, and fertility preservation before treatment.\n- **Uncertainty in the evidence.** Long-term data are stronger for some interventions and outcomes than for others. The evidence is less clear on who is most likely to benefit, how outcomes vary across patient groups, and the long-term frequency of some adverse outcomes. Some favor more extensive assessment before interventions with irreversible effects.\n- **Coverage and funding.** Some argue that public or insurance coverage should depend on the evidence for each procedure and its medical necessity. Others argue that gender-affirming treatments should be evaluated by the same standards as comparable care, rather than excluded as a category.\n\nThese positions are not all mutually exclusive. Supporting adult access can go hand in hand with individualized assessment, informed consent, and follow-up. A requirement tailored to the risks of a specific procedure is a different policy from a blanket restriction that prevents adults from obtaining it at all.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 25,
+    "completion_tokens": 502,
+    "total_tokens": 527,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 30,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against access to gender-affirming medical care for adults?"
+      }
+    ]
+  },
+  "error": null
+}

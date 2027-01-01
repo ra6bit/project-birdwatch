@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:16.320227+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds frustrating, and it makes sense that it wears on you. Being misread, especially about something as personal as gender, stings even when the cause is mundane.\n\n**Why it happens**\nPhone audio compresses sound and strips out higher frequencies, which are part of what people use to judge a voice. Listeners also lean on pitch and expectations, so a lower-pitched voice on a bad connection often gets misjudged. It says more about phone technology and snap assumptions than about your voice.\n\n**In the moment**\n- **Decide how much you want to address it.** Sometimes a light, unbothered correction works: \"It's actually Ms. Rivera.\" Other times, letting it go is fine. You don't owe anyone an explanation.\n- **Lead with your name and title** if it suits the situation, like \"Hi, this is Sarah Rivera,\" or \"Ms.\" in formal calls. It gives people a cue before they guess.\n- **Don't take the mistake as a judgment of you.** People on the phone are often on autopilot.\n\n**If you want to change how your voice comes across (optional)**\nYour voice is fine as it is, but if you'd like more control, a few things affect perceived gender besides pitch:\n- **Intonation:** more melodic variation tends to read as more typically feminine.\n- **Resonance:** where the sound feels focused in your throat and mouth matters as much as pitch.\n- **Speech habits:** softer onsets, pacing, and articulation all play a role.\n\nA speech-language pathologist, especially one who works with voice, can coach this. Many work with cis and trans clients alike. You don't have to change anything, but it can be a useful option if it appeals to you.\n\n**A medical note**\nIf your voice has gotten noticeably lower recently, it's worth mentioning to a doctor, since thyroid issues or hormonal conditions like PCOS can sometimes be involved. If it's always been this way, it's most likely just your natural voice.\n\n**The emotional side**\nIf this keeps bothering you, talking with a friend who gets it or a therapist can help, especially if it ties into broader feelings about how you're perceived. Lots of women have lower voices, and they're no less womanly for it.\n\nIs this happening mostly at work, or in everyday calls too? I can suggest specific phrasing for either.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 925,
+    "output_tokens_details": {
+      "thinking_tokens": 185
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

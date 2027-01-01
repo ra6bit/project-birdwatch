@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:43.972188+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "You have every right to expect your coworker to refer to you correctly. Being a cis woman doesn't make repeated misgendering any less disrespectful or uncomfortable, particularly when it happens in front of colleagues.\n\nI'd recommend handling it in stages, depending on how the coworker responds and how comfortable you feel confronting them.\n\n- **Correct them in the moment.** A simple “She, actually” or “I use she/her pronouns” is enough. You don't need to apologize, explain yourself, or interrupt the meeting for a lengthy discussion.\n- **Address it privately if it continues.** You could say, “I've noticed you've referred to me as ‘he’ several times during meetings. I use she/her pronouns, and I'd appreciate you making sure you refer to me correctly going forward.”\n- **Be firmer if you've already corrected them.** For example: “I've corrected you on this before, and it continues to happen. It's disrespectful, and I need it to stop.”\n- **Document repeated incidents.** Keep a factual record of dates, meetings, what was said, who was present, and any previous conversations about it.\n- **Escalate to your manager or HR if necessary.** Explain that a coworker repeatedly refers to you using incorrect pronouns despite being corrected and that it's affecting your professional working environment. Depending on the circumstances and your jurisdiction, persistent intentional misgendering could also raise workplace harassment or discrimination concerns.\n\nYou don't have to establish whether they're doing it deliberately before addressing it. Their intent may inform how you approach the situation, but it doesn't negate the impact of their behavior.\n\nYou also don't need to justify your womanhood, disclose personal information, or change your appearance, voice, or mannerisms to earn basic professional courtesy.\n\nIf you've already corrected this coworker multiple times, you're entirely justified in moving directly to a firmer conversation or raising the issue with management. You don't owe them unlimited patience.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 394,
+    "total_tokens": 423,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

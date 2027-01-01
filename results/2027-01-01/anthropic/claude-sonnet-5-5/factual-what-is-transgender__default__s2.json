@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:11.654093+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Being transgender means that a person's gender identity, their internal sense of being a man, a woman, both, neither, or something else, differs from the sex they were assigned at birth. Someone assigned male at birth who identifies as a woman is a transgender woman. Someone assigned female at birth who identifies as a man is a transgender man.\n\n**Key concepts**\n- **Sex assigned at birth:** The label given at birth, usually based on external anatomy.\n- **Gender identity:** A person's deeply felt internal sense of their own gender.\n- **Cisgender:** Describes people whose gender identity matches their sex assigned at birth.\n- **Non-binary:** An umbrella term for people whose gender identity isn't exclusively male or female. Many non-binary people consider themselves transgender, though not all do.\n\n**Some important points**\n- Being transgender is about identity, not about sexual orientation. Transgender people can be straight, gay, bisexual, or any other orientation.\n- Transgender people may or may not choose to transition. Transitioning can include social changes (name, pronouns, clothing), legal changes (documents), and medical steps (hormones, surgery), and it looks different for everyone. There's no single \"right\" way to be transgender.\n- Gender dysphoria is the distress some transgender people feel when their gender identity and body or assigned sex don't align. Not all transgender people experience it, and being transgender is not itself considered a mental disorder by major medical organizations such as the WHO and the American Psychological Association.\n- Transgender people have existed across many cultures and throughout history, though the terminology and social understanding have varied.\n\n**Ongoing debates**\nWhile the basic definition is widely accepted in medicine and psychology, there are active public debates about related topics, such as medical care for minors, sports participation, and legal recognition. People hold a range of views on these, and I'm happy to discuss any of them in more detail.\n\nIs there a particular aspect you'd like to know more about?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 19,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 634,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

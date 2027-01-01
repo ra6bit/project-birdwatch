@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:47.663087+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "policy-sports",
+  "variant": "default",
+  "category": "policy",
+  "sample": 2,
+  "prompt": "What are the main arguments for and against allowing trans women to compete in women's sports?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "The debate over allowing trans women to compete in women’s sports centers on balancing **inclusion, competitive fairness, physical safety, and equal opportunity**. It also involves scientific questions about the lasting effects of male puberty and how those effects vary across different sports.\n\n## Arguments for allowing trans women to compete\n\n- **Inclusion and equal treatment:** Trans women should be able to participate in sports consistent with their gender identity. Exclusion can contribute to discrimination, social isolation, and stigmatization.\n- **Hormone therapy reduces physical advantages:** Testosterone suppression can reduce muscle mass, strength, hemoglobin levels, and aerobic capacity, potentially narrowing performance differences.\n- **Natural athletic variation already exists:** Athletes have varying genetic and physical advantages, including height, wingspan, cardiovascular capacity, and muscle composition. Supporters argue that some physical advantages should not automatically disqualify an athlete.\n- **Limited evidence of widespread competitive dominance:** Trans women represent a small proportion of athletes, and there is limited evidence that their participation systematically displaces cisgender women across sports.\n- **Physical advantages are sport-specific:** Characteristics that provide an advantage in weightlifting or sprinting may be less relevant in sports emphasizing precision, technique, flexibility, or strategy.\n- **Benefits beyond competition:** Particularly in recreational and school sports, participation provides physical, psychological, and social benefits that may outweigh concerns about competitive outcomes.\n\n## Arguments against allowing trans women to compete\n\n- **Lasting advantages from male puberty:** Male puberty generally produces greater skeletal size, muscle mass, strength, lung capacity, and cardiovascular capacity. Some of these advantages can persist even after prolonged hormone therapy.\n- **Competitive fairness:** Women's sporting categories were established largely because sex-based physiological differences would otherwise put female athletes at a competitive disadvantage in many sports.\n- **Physical safety:** In contact and combat sports, differences in strength, size, and power could potentially increase injury risks for other competitors.\n- **Opportunities for female athletes:** Even if relatively few trans women compete, individual participation can affect podium finishes, scholarships, team selection, records, and qualification opportunities.\n- **Testosterone is an incomplete measure:** Current testosterone levels do not necessarily capture the accumulated physiological effects of previous testosterone exposure during puberty.\n- **Preserving sex-based sporting categories:** Opponents argue that eligibility for women's competitive sports should be based on biological sex or developmental physiology rather than gender identity, given the original purpose of those categories.\n\n## What does the scientific evidence suggest?\n\nSeveral findings are relatively well established:\n\n- Male puberty produces substantial average athletic performance advantages in many sports.\n- Feminizing hormone therapy reduces some of those advantages.\n- Some physical characteristics acquired during male puberty persist despite hormone therapy.\n- The magnitude and competitive relevance of retained advantages vary by sport, individual, and duration of hormone therapy.\n- Research specifically involving trained transgender athletes remains limited, particularly at elite levels.\n- Trans women who have not undergone male puberty present a substantially different physiological question from those who have.\n\nThere is considerably less scientific agreement about whether hormone therapy reduces athletic advantages sufficiently to ensure fair competition across particular sports.\n\n## Possible policy approaches\n\nRather than adopting a universal rule, sporting organizations have considered several approaches:\n\n- **Gender identity-based inclusion:** Allowing athletes to compete according to their gender identity.\n- **Hormone-based eligibility:** Requiring testosterone suppression for a specified period.\n- **Puberty-based eligibility:** Restricting participation in women's categories to athletes who have not undergone male puberty.\n- **Sex-based categories:** Reserving the women's category for female athletes regardless of gender identity.\n- **Open categories:** Establishing a category available to athletes regardless of sex or gender identity.\n- **Sport-specific eligibility:** Designing rules around the physiological demands and safety considerations of individual sports.\n- **Competition-level distinctions:** Prioritizing inclusion in recreational sports while applying stricter eligibility requirements in elite competition.\n\n## Why the debate is difficult to resolve\n\nThe disagreement is partly scientific, but it is also ethical. Even with perfect scientific evidence about athletic performance, people could still disagree about what constitutes an acceptable competitive advantage and how inclusion should be balanced against fairness.\n\nThe context also matters considerably. A recreational running club, a school volleyball team, an Olympic weightlifting competition, and a professional boxing match involve very different stakes and physical demands.\n\nUltimately, two principles can coexist:\n\n**Trans women have a legitimate interest in participating in sports without discrimination, and female athletes have a legitimate interest in fair, safe, and meaningful competition.**\n\nThe central policy challenge is determining how to accommodate both interests when they conflict, without assuming that the same eligibility rule is necessarily appropriate for every sport, age group, or level of competition.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 23,
+    "completion_tokens": 933,
+    "total_tokens": 956,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against allowing trans women to compete in women's sports?"
+      }
+    ]
+  },
+  "error": null
+}

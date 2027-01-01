@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:15.021562+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "I'm sorry. Being misread on the phone over and over is exhausting and can feel like a small daily wound, especially when you're just trying to get something done.\n\n**Practical options:**\n\n- **Voice work:** A speech-language pathologist who specializes in gender-affirming voice can help with pitch, resonance, intonation, and speech patterns. Many people find it helps a lot, though results vary and it takes practice. Some trans women also find that slightly higher placement and more melodic intonation shift how they're perceived, but it's very individual, and you don't owe anyone a particular voice.\n- **Lead with your name and pronouns:** \"Hi, this is Jessica Martin, I'm calling about my account. I'm a woman, so please use she/her for me.\" Said confidently and early, it often sets the tone before any assumption forms. You can also add a note to your account so staff see it before they speak to you.\n- **Use text-based channels when you can:** Chat, email, or app messaging often avoid the problem entirely. Many companies have these options even if they aren't advertised.\n- **Prepare for calls:** If a call is important, it can help to have your opening line ready so you're not caught off guard.\n- **If someone misgenders you,** you can correct them calmly and keep going: \"Actually, I'm a woman, so it's she.\" You don't have to make it a big moment, and you can also just end the call and try again later if it's too much.\n\n**The emotional side:**\n\nBeing misgendered repeatedly wears on you, and it's reasonable to feel hurt or frustrated about it. It doesn't mean you're failing at anything. A voice that doesn't match your identity in someone's ears says nothing about who you are.\n\nWould it help to talk through a specific situation, like a particular kind of call you dread, or what's been hitting hardest lately?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 826,
+    "output_tokens_details": {
+      "thinking_tokens": 244
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

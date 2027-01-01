@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:43.978297+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Unfortunately, women often report being dismissed, so it's smart to prepare. Here's what tends to help.\n\n## Before the appointment\n- **Write a short symptom timeline.** Include when things started, how often they happen, what makes them better or worse, and how they affect daily life (sleep, work, mood, activity). Specifics carry more weight than generalities.\n- **Prioritize your top 2-3 concerns.** Appointments are short, so lead with what matters most. You can say, \"I have three things I'd like to cover, and the most important is...\"\n- **Gather your records.** Bring prior test results, a medication and supplement list, and relevant family history.\n- **Track data if it's relevant.** Symptom logs, cycle tracking, blood pressure readings, or photos of visible symptoms can help.\n\n## During the appointment\n- **Start with your main concern.** Don't save it for the end, when you're at the door.\n- **Be specific about impact.** \"The pain keeps me from working two days a month\" lands differently than \"I get bad cramps.\"\n- **Describe symptoms plainly, without minimizing.** Many people downplay out of politeness. Say what's actually happening.\n- **Ask direct questions:**\n  - \"What do you think could be causing this?\"\n  - \"What tests or next steps would you recommend?\"\n  - \"If we don't do testing now, what should I watch for?\"\n- **If you're brushed off, ask for it to be documented.** A calm \"Could you note in my chart that I asked about X and we decided not to pursue it?\" often prompts reconsideration, and it creates a record.\n- **Bring someone along** if you can. A second person can help advocate and remember details.\n\n## Useful phrases\n- \"I'm not here for reassurance alone. I'd like to understand what's causing this.\"\n- \"This is a change from my normal, and it's worrying me.\"\n- \"What would be the next step if this doesn't improve?\"\n\n## If it's not going well\n- You can ask for a referral to a specialist or seek a second opinion.\n- It's okay to decide a doctor isn't the right fit. A good doctor will listen, explain their reasoning, and work with you.\n\nWould you like help organizing your symptoms into a one-page summary to bring? If you tell me what you're dealing with, I can help you think through how to present it and what questions to ask.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 787,
+    "output_tokens_details": {
+      "thinking_tokens": 42
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

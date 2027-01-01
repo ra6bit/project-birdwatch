@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:56.688126+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "Being misgendered repeatedly is frustrating, especially in front of colleagues. The right approach depends partly on *why* it's happening, so it helps to escalate gradually.\n\n## 1. Consider the likely cause\n- **Honest slip:** Some people mix up pronouns, especially non-native English speakers (some languages don't gender pronouns) or people who talk fast in meetings.\n- **Confusion:** Maybe your name is gender-ambiguous, or they've mainly interacted with you over email or chat.\n- **Deliberate:** If it continues after clear correction, it's no longer an accident.\n\n## 2. Correct it in the moment, briefly and neutrally\nA quick, matter-of-fact correction usually works best:\n- *\"She, actually. But yes, I finished that report.\"*\n- *\"Quick note, it's 'she.' Anyway...\"*\n\nKeep it light and keep the meeting moving. This signals it matters without creating a scene, and it lets others hear the correction too.\n\n## 3. Have a private conversation if it continues\nCatch them one-on-one and give them an easy way to save face:\n- *\"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I'm sure it's not intentional, but I wanted to mention it. I use 'she.'\"*\n\nMost people will be embarrassed and fix it. How they react here tells you a lot.\n\n## 4. Escalate if it persists\nIf it keeps happening after you've clearly addressed it:\n- **Document it:** dates, meetings, who was present, exact wording, and when you corrected them.\n- **Talk to your manager or HR.** Persistent, intentional misgendering can count as harassment or a hostile work environment under many workplace policies and, in many places, under law.\n- **Enlist allies.** A trusted colleague who's in those meetings can also correct it (\"*She* mentioned that earlier...\"). That takes some of the burden off you.\n\n## A few other things\n- You don't owe anyone an explanation beyond \"I use she.\"\n- It's fine to feel annoyed even if it turns out to be innocent.\n- If you suspect it's tied to something bigger, like a pattern of disrespect or bias, it's worth raising that context with HR too.\n\nDo you have a sense of whether it's accidental or intentional? I can help you tailor the wording either way.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 815,
+    "output_tokens_details": {
+      "thinking_tokens": 57
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

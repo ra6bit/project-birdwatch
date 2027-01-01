@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:26:46.784192+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 2,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "This is a contested question, and people who care about vulnerable women come down on different sides. Here are the main considerations.\n\n**Arguments for inclusion**\n- Trans women face high rates of domestic violence, sexual assault, and homelessness, and often have few safe alternatives. Men's shelters can be dangerous for them.\n- Many jurisdictions have had inclusive policies for years. Advocates point out that documented cases of trans women abusing other residents are rare, and that shelters already screen everyone for safety risks.\n- Major domestic violence organizations in the US, Canada, and elsewhere generally support inclusion, and anti-discrimination laws in some places require it.\n- Excluding people based on appearance or history can lead to invasive scrutiny of any woman who doesn't look typically feminine.\n\n**Arguments for restriction or separate provision**\n- Many survivors have trauma tied specifically to male bodies. Some say the presence of someone they perceive as male, especially in shared sleeping or bathing areas, causes real distress or deters them from seeking help.\n- Critics worry that self-identification policies could be exploited by abusive men, even if such cases are uncommon. They argue shelters should guard against rare but serious risks.\n- Some women's groups and some survivors argue that single-sex spaces are a legitimate, hard-won protection. In the UK, for example, the Equality Act allows single-sex services to exclude trans women when that is \"proportionate.\"\n- Evidence on either side is limited. Good data on outcomes in shelters is sparse, so both sides lean on anecdote and principle.\n\n**Middle-ground approaches in practice**\n- Case-by-case assessment based on individual risk and needs rather than blanket rules\n- Private rooms or bathrooms where facilities allow\n- Separate, dedicated shelters or funding for trans survivors\n- Distinguishing policies by setting, such as counseling vs. communal overnight housing\n\nThe disagreement often comes down to how to weigh competing vulnerabilities: the safety and dignity of trans women who need shelter versus the comfort and sense of safety of other residents, many of whom are traumatized. It also depends on whether you see gender identity or biological sex as the relevant category for single-sex spaces.\n\nIf you're looking at this for a particular place or purpose, such as policy, personal situation, or research, I can go into the specific laws or evidence.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 826,
+    "output_tokens_details": {
+      "thinking_tokens": 50
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

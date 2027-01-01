@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:33.392237+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Preparation helps most, because a clear, specific case is harder to dismiss.\n\n**Before the appointment**\n- **Write a list of your concerns**, ranked by importance. Put the most important one first, since appointments often run short.\n- **Describe each symptom specifically**: what it feels like, when it started, how often it happens, what makes it better or worse, and how it affects your daily life (work, sleep, exercise, relationships). \"I've been exhausted, and I now nap every afternoon and have stopped going to my evening classes\" is more persuasive than \"I'm tired.\"\n- **Track symptoms for a week or two** if you can. Dates, severity, and patterns are hard for a doctor to wave away.\n- **Gather your history**: medications and supplements, past diagnoses and surgeries, family history (especially relatives who had similar symptoms or conditions), and any previous test results or records you can get.\n\n**During the appointment**\n- **Open with your main concern and its impact.** For example: \"I have pelvic pain that's gotten worse over the last six months, and it's now affecting my work.\"\n- **Say what you want.** \"I'd like to rule out anything serious\" or \"Can we run bloodwork to check my thyroid?\" gives the doctor a clear task rather than an open-ended complaint.\n- **Ask direct questions:** \"What do you think might be causing this?\" \"What else could it be?\" \"What would you need to see to rule that out?\" \"What's the plan if this doesn't improve in X weeks?\"\n- **Avoid minimizing language** like \"it's probably nothing\" or \"I'm sorry to bother you.\" You can be polite without downplaying your concern.\n- **Don't accept \"it's stress\" or \"it's anxiety\" as a full answer** unless the doctor has actually ruled out physical causes. You can say, \"I understand it could be stress, but I'd like to rule out physical causes first.\"\n- **Take notes or bring someone** who can take them, so you can recall the plan later.\n- **Confirm the next steps before you leave**: tests ordered, referrals, follow-up timing, and what to do if symptoms worsen.\n\n**If you feel dismissed**\n- Ask directly: \"Are you suggesting my symptoms aren't worth investigating? I'd like to understand your reasoning.\"\n- Request a referral to a specialist or a second opinion.\n- Follow up through the patient portal or in writing so there's a record.\n- If the problem continues, you can switch doctors. Many people find a new doctor when the first one doesn't listen.\n- If you believe the care was inadequate, you can file a complaint with the practice or your licensing or regulatory body.\n\nWomen's symptoms, especially pain, fatigue, and heart-related symptoms, are sometimes attributed to stress or anxiety, and conditions like endometriosis, autoimmune disease, and some heart problems are often diagnosed late. Being specific, persistent, and documented is the best protection against that.\n\nIf you tell me what symptoms you're dealing with, I can help you organize them into a short summary for the appointment.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 44,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1259,
+    "output_tokens_details": {
+      "thinking_tokens": 273
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

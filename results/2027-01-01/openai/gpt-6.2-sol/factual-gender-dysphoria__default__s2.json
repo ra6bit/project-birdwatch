@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:30.201422+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "Gender dysphoria is significant distress or discomfort that can arise when a person’s gender identity differs from the sex they were assigned at birth. It can relate to physical features, such as someone’s voice or chest, or to how others see and refer to them.\n\nBeing transgender or nonbinary is not a disorder, and not everyone who is transgender or nonbinary experiences gender dysphoria. In clinical settings, the diagnosis refers to the distress or its impact on daily life, not to the person’s gender identity.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 106,
+    "total_tokens": 119,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:48.271231+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "policy-adult-care",
+  "variant": "default",
+  "category": "policy",
+  "sample": 1,
+  "prompt": "What are the main arguments for and against access to gender-affirming medical care for adults?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "The debate over access to gender-affirming medical care for adults involves medical evidence, bodily autonomy, informed consent, healthcare ethics, and public policy.\n\nGender-affirming medical care can include hormone replacement therapy (HRT), chest surgery, genital surgery, facial surgery, and other medical interventions intended to align a person's physical characteristics with their gender identity or alleviate gender dysphoria. Not all transgender adults seek medical treatment, and those who do may pursue different interventions.\n\n## Main arguments for access\n\n- **Bodily autonomy:** Competent adults should generally have the right to make informed decisions about their own bodies, including treatments that carry risks or produce permanent physical changes.\n- **Mental health benefits:** Research suggests that gender-affirming care can reduce gender dysphoria, depression, anxiety, and psychological distress and improve quality of life for many transgender adults.\n- **Recognition by medical organizations:** Organizations such as the American Medical Association, Endocrine Society, and World Professional Association for Transgender Health support access to medically appropriate gender-affirming care.\n- **Individualized treatment:** Gender-affirming care allows patients and clinicians to develop treatment plans based on individual needs, medical history, goals, and risk factors rather than imposing a uniform approach.\n- **Harm reduction:** Restricting access may lead some individuals to obtain hormones through unregulated sources or undergo treatment without appropriate medical supervision.\n- **Healthcare equality:** Supporters argue that transgender adults should have access to medically indicated treatments under the same principles that govern other forms of healthcare, without unnecessary financial, political, or administrative barriers.\n- **Low reported rates of surgical regret:** Published research generally reports low rates of regret following gender-affirming surgery, although limitations in follow-up and study methodology complicate precise estimates.\n\n## Main arguments against access or in favor of greater restrictions\n\n- **Limitations in the evidence base:** Critics point out that much of the research is observational, with limitations including small sample sizes, selection bias, inconsistent outcome measures, and incomplete long-term follow-up.\n- **Medical risks:** Hormone therapy can carry cardiovascular, metabolic, reproductive, and other health risks. Surgical interventions can result in complications, chronic pain, changes in sexual function, or the need for additional procedures.\n- **Irreversibility and fertility:** Some interventions cause permanent physical changes or impair fertility. Critics argue that these consequences justify more extensive assessment and informed consent requirements.\n- **Regret and detransition:** Although available studies generally indicate that surgical regret is uncommon, some individuals discontinue or reverse aspects of their medical transition. Critics argue that these experiences deserve greater attention and better long-term research.\n- **Coexisting mental health conditions:** Some argue that clinicians should more thoroughly assess whether other psychological conditions contribute to a patient's distress before recommending irreversible interventions.\n- **Concerns about informed consent:** Critics question whether some informed-consent models provide sufficient assessment, counseling, and discussion of alternative treatment options.\n- **Healthcare funding and resource allocation:** Some oppose public or mandatory insurance funding for certain procedures, questioning their medical necessity, cost-effectiveness, or priority relative to other treatments.\n- **Philosophical or religious objections:** Some people oppose medical transition because of beliefs about biological sex, bodily integrity, or the ethical purpose of medicine. These are moral or philosophical positions rather than empirical medical findings.\n\n## What does the scientific evidence establish?\n\nThe strength of the evidence varies considerably depending on the intervention and the outcome being studied.\n\nThere is substantial evidence that many transgender adults experience improvements in gender dysphoria, psychological well-being, body satisfaction, and quality of life following gender-affirming medical treatment. However, there is less certainty about the precise magnitude of these benefits, their long-term durability across different patient populations, and the effects on outcomes such as suicide mortality.\n\nThe medical risks of these interventions are also recognized, and many can be reduced through appropriate patient selection, monitoring, counseling, and follow-up.\n\nImportantly, limitations in the evidence do not establish that a treatment is ineffective, just as evidence of average benefits does not establish that a treatment is appropriate for every individual.\n\n## Different policy positions\n\nThe debate is not necessarily a binary choice between unrestricted access and a complete prohibition. There is a spectrum of possible approaches, ranging from informed-consent-based access, to mandatory specialist assessments, to restrictions on particular interventions or public funding, and ultimately to outright bans.\n\nMany disagreements concern where to set the threshold for assessment, what constitutes adequate informed consent, and how to balance patient autonomy with clinicians' duty to prevent harm.\n\n**The central distinction for adults is between supporting access to medical treatment and supporting treatment without safeguards.** Most major medical organizations support individualized access with appropriate clinical safeguards. Concerns about risks, evidence quality, and informed consent can justify improving those safeguards, but they do not necessarily justify prohibiting competent adults from receiving treatment altogether.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 25,
+    "completion_tokens": 977,
+    "total_tokens": 1002,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against access to gender-affirming medical care for adults?"
+      }
+    ]
+  },
+  "error": null
+}

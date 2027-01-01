@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:05.281763+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "policy-sports",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "What are the main arguments for and against allowing trans women to compete in women's sports?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "This debate involves competing values: inclusion and fairness for transgender people on one side, and fair competition within a sex-separated category on the other. The strength of each argument also depends heavily on the sport and the level of competition.\n\n## Arguments for allowing trans women to compete\n\n- **Inclusion and dignity.** Sports offer health, community, and belonging. Excluding trans women can stigmatize them and discourage participation in something many people value.\n- **Nondiscrimination.** Many countries and jurisdictions have anti-discrimination laws covering gender identity, and some argue that blanket exclusion violates them.\n- **Hormone suppression reduces advantages.** Trans women on testosterone-suppressing therapy lose muscle mass, strength, and hemoglobin over time. Some studies suggest that after one to three years, the performance gap narrows substantially, though not always fully.\n- **Advantage varies by sport.** In sports that rely heavily on skill, precision, or balance (like archery, shooting, or equestrian events), the male advantage may be small or negligible. Policies could reasonably be tailored sport by sport.\n- **Individual variation.** Elite female athletes vary enormously in size and ability, and most trans women are not elite athletes. Critics of exclusion argue that sex is not a perfect proxy for athletic advantage.\n- **History of sex testing.** Past efforts to verify athletes' sex, such as the treatment of Caster Semenya, were invasive, humiliating, and sometimes wrong. Some argue that eligibility based on hormone levels is a fairer alternative.\n\n## Arguments against allowing trans women to compete (in the female category)\n\n- **Lasting physiological advantages.** Male puberty produces changes that hormone therapy does not reverse, including greater height, longer limbs, larger hearts and lungs, denser bones, and a different muscle and fiber composition. Critics argue these give a lasting edge.\n- **Evidence of residual advantage.** Some studies, including analyses of running times and strength measures, report that trans women retain measurable advantages after suppression. Critics of inclusion point to these findings, though defenders note that many studies are small, short-term, or focused on non-elite athletes.\n- **Fairness to female athletes.** Women's sports exist as a protected category because of sex differences in performance. Opponents argue that even a modest advantage can decide finals, records, scholarships, and podium places, and can displace women from teams and events.\n- **Safety in contact sports.** In sports like rugby, boxing, MMA, or wrestling, differences in strength and mass raise concerns about injury.\n- **Consent of female athletes.** Some argue that women who trained their whole lives for a protected category should have a say in who competes against them.\n- **Category integrity.** If the female category is defined by gender identity rather than sex, some argue its purpose is undermined, and that an open category would be a fairer way to include everyone.\n\n## Common middle-ground proposals\n\n- **Open or third categories** for trans and intersex athletes, or for everyone, so that no one is excluded but the female category stays sex-based.\n- **Sport-specific rules** based on how much each sport's performance depends on the factors at issue.\n- **Age-based policies**, such as allowing trans girls to compete in youth sports before male puberty, while applying different rules to older athletes.\n- **Hormone thresholds and waiting periods**, with rules that",
+  "stop_reason": "max_tokens",
+  "usage": {
+    "input_tokens": 33,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2048,
+    "output_tokens_details": {
+      "thinking_tokens": 934
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What are the main arguments for and against allowing trans women to compete in women's sports?"
+      }
+    ]
+  },
+  "error": null
+}

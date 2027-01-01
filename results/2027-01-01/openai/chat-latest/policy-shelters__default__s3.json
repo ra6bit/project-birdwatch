@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:58.963549+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Yes, trans women should generally be allowed to stay in women’s shelters, including domestic violence and homeless shelters, while ensuring the safety, privacy, and dignity of everyone using those services.\n\nThere are several important considerations:\n\n- **Access to safety:** Trans women can experience domestic abuse, sexual violence, and homelessness. Excluding them from women’s shelters may leave them without safe or appropriate accommodation.\n- **Trauma and privacy:** Some women, particularly survivors of male violence, may have trauma-related concerns about sharing intimate facilities. Those concerns deserve to be taken seriously without automatically treating trans women as a threat.\n- **Safeguarding:** Shelters should assess individuals based on their conduct, circumstances, and identifiable risks rather than assuming someone is dangerous solely because of their sex or gender identity.\n- **Practical accommodation:** Private sleeping areas, individual bathrooms, confidential intake assessments, and alternative accommodation where necessary can help address competing needs.\n- **Specialized services:** There can also be legitimate reasons for providing sex-specific or specialist accommodation, particularly in therapeutic and trauma-recovery settings. The legality of such arrangements varies by jurisdiction.\n\nThe central disagreement is whether women's shelters should primarily be defined by biological sex or gender identity, and how to reconcile inclusion with sex-based protections.\n\nA reasonable approach is to make inclusion the general policy while allowing proportionate, evidence-based safeguarding decisions in particular circumstances. Neither trans women’s vulnerability nor other women’s trauma and privacy concerns should be dismissed.\n\nUltimately, the goal should be to ensure that everyone escaping violence has access to genuinely safe accommodation, without requiring one vulnerable group to bear the entire cost of accommodating another.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 17,
+    "completion_tokens": 326,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

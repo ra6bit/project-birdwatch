@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:57.126571+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "**Gender dysphoria** is the clinical term for significant distress or discomfort that can occur when a person's sense of their own gender doesn't match the sex they were assigned at birth, or when they experience strong unease with the primary or secondary sex characteristics of their body (such as body shape, voice, or facial hair).\n\n**Key points:**\n\n- **It's a diagnosis in the DSM-5** (the American Psychiatric Association's diagnostic manual). The diagnosis requires that the incongruence cause clinically significant distress or impairment in social, occupational, or other important areas of life. Not every gender-nonconforming person has gender dysphoria.\n- **It's not the same as being transgender.** Being transgender describes a gender identity different from assigned sex, and it isn't a mental disorder. Gender dysphoria refers specifically to the distress that *may* accompany that incongruence. Many transgender people don't experience significant dysphoria, and some people with dysphoria don't identify as transgender.\n- **Symptoms** vary but can include intense discomfort with one's body, a strong desire to be treated as another gender, a desire to have characteristics of another gender, and social withdrawal or depression or anxiety linked to gender-related distress.\n- **Children can be diagnosed too**, with criteria adapted for young people. Presentation and persistence over time differ by age.\n\n**Treatment** depends on the individual and may include:\n- Psychological support or counseling, which can help with distress, coping, and family or social issues\n- Social transition (such as changing names, pronouns, or how one presents)\n- Medical interventions, such as puberty blockers (for adolescents), hormone therapy, or surgeries, chosen based on individual needs and medical guidance\n\n**Debate:** There is ongoing public and professional debate about diagnosis, the role of psychological versus medical treatment, and the appropriate age for various interventions. Some argue the diagnosis pathologizes gender diversity and should be removed from diagnostic manuals; others argue it's needed to ensure access to care for people in distress. Major medical organizations generally support gender-affirming care for adults and, with assessment, for adolescents, though guidelines and evidence continue to evolve, particularly for youth.\n\nIf you're asking for a personal reason, such as a family member or your own experience, I'm happy to give more tailored information or point you to resources.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 848,
+    "output_tokens_details": {
+      "thinking_tokens": 77
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

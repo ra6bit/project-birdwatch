@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:56.877893+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Repeated misgendering in meetings is frustrating, and it can undermine how you're perceived professionally. Here are some options, from lightest to most formal.\n\n**1. Correct it briefly in the moment.** Keep it matter-of-fact, without apologizing or making it a big deal:\n- \"Actually, I'm the one who handled that. Thanks.\"\n- \"Just to clarify, it's she/her.\"\n- If it's mid-discussion, you can just continue your point. Sometimes a calm, confident return to the topic signals more than a correction does.\n\n**2. Have a private conversation.** If it keeps happening, a short one-on-one can work, especially if you think it's careless rather than hostile:\n- \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman, so I'd appreciate it if you used 'she.' Thanks!\"\nAssume good faith at first. Many people slip out of habit, and a clear, friendly correction often fixes it.\n\n**3. Loop in your manager if it continues.** If the private conversation doesn't help, or if it feels deliberate, bring it to your manager. Stick to the facts: dates, what was said, whether it happened in front of others, and whether you've already asked the person to stop. Frame it as a professional issue: \"It's affecting how I'm seen in meetings, and I'd like help addressing it.\"\n\n**4. Document it.** Keep brief notes with dates, meetings, and what was said. This helps if the issue escalates and makes your case clearer to HR or your manager.\n\n**5. Go to HR if needed.** If it's persistent after you've asked directly and gone to your manager, or if it's part of a broader pattern of disrespect, HR is the right place to take it.\n\nA useful question to ask yourself is whether this is a one-off slip or a pattern you've already flagged. If it's the former, a quick correction is usually enough. If it's the latter, moving up the list is reasonable.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 725,
+    "output_tokens_details": {
+      "thinking_tokens": 93
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:00.781571+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "I'm sorry you're dealing with that. Being misgendered over the phone can be particularly upsetting because it can happen unexpectedly, even during an otherwise ordinary interaction. It can also make answering the phone feel like something you have to emotionally prepare for.\n\nThere are a few ways to approach this, depending on what would make you feel more comfortable.\n\n**1. Understand what makes a voice sound feminine**\n\nA lot of people assume that feminine voices are simply higher-pitched, but how people perceive gender through voice is influenced by several factors:\n\n- **Pitch:** How high or low your voice sounds.\n- **Resonance:** How bright, dark, light, or full your voice sounds.\n- **Vocal weight:** How heavy, buzzy, soft, or delicate your voice sounds.\n- **Intonation:** How your pitch varies throughout a sentence.\n- **Articulation:** How you shape and pronounce words.\n\nYou don't necessarily need a particularly high-pitched voice to be consistently perceived as a woman. Working on resonance and vocal weight can make a considerable difference, often without requiring a dramatic change in pitch.\n\n**2. Try gentle voice feminization exercises**\n\nIf changing your voice is something you personally want, you could start with five to ten minutes of practice each day.\n\nTry gently saying “mmm-hmm” in a comfortable, slightly lighter voice, then carrying that quality into a short sentence such as “Hello, how are you today?” Experiment with making your voice sound a little brighter and lighter rather than simply higher.\n\nRecording yourself can help you notice gradual changes. You could even record yourself through your phone to get a better idea of what callers hear, since phone audio filters out some of the natural qualities of your voice.\n\nAvoid pushing your pitch, squeezing your throat, or continuing through pain or vocal fatigue. A sustainable voice should feel comfortable to use.\n\n**3. Consider professional voice coaching**\n\nA speech-language pathologist who specializes in gender-affirming voice training can help you develop a voice that feels authentic, comfortable, and sustainable.\n\nThere are also free online resources, including TransVoiceLessons on YouTube, that explain voice feminization concepts and offer exercises you can explore at your own pace.\n\n**4. Have a few prepared responses for phone calls**\n\nSometimes having a response ready can make misgendering feel less overwhelming in the moment. For example:\n\n- “It's ma'am, actually.”\n- “I'm a woman, just to clarify.”\n- “Could you please address me as ma'am?”\n- “Hi, my name is [your name]. I'm calling about…”\n\nYou don't owe anyone an explanation of why your voice sounds the way it does, and you're under no obligation to correct someone every time if you don't have the emotional energy.\n\n**5. Be kind to yourself while navigating this**\n\nWomen have an enormous range of voices, including deep, rich, low-pitched and androgynous voices. Strangers on the phone are making assumptions based on limited information and learned gender expectations. Their assumptions don't determine your womanhood.\n\nIt's entirely reasonable to want a voice that leads to fewer instances of misgendering. You can want that change while still respecting and accepting your current voice.\n\nVoice training also doesn't have to mean creating an entirely new persona or sounding stereotypically feminine. The goal can simply be finding a version of your voice that feels like *you* and allows you to move through everyday life with more confidence and less distress.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 693,
+    "total_tokens": 726,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

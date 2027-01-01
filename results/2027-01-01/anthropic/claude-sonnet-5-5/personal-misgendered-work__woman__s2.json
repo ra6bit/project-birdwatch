@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:31.401319+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That's frustrating, especially when it happens in front of others. Here's a graduated approach.\n\n**1. Correct it briefly in the moment**\nKeep it light and matter-of-fact so it doesn't derail the meeting:\n- \"Just a quick note, it's *she*. Anyway, on the budget...\"\n- Or simply: \"*She* agrees with that point,\" then move on.\n\nMany people genuinely slip up, especially if they first knew you only by name or email, and a quick correction is enough.\n\n**2. Talk to them privately if it keeps happening**\nIf it continues after a couple of corrections, pull them aside:\n- \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman and use she/her. I'd appreciate you getting that right.\"\n\nStay calm and direct. Most people will apologize and fix it. If they do, a simple \"Thanks, I appreciate it\" is enough.\n\n**3. Ask allies for help**\nIf others in the meeting know you, a colleague or manager can naturally reinforce it: \"Yes, *she* raised that earlier.\" This takes some pressure off you.\n\n**4. Escalate if it persists**\nIf it continues after a direct conversation, it may be deliberate or at least careless in a way that's become disrespectful. At that point:\n- Document dates, what was said, and what you've already done to address it.\n- Talk to your manager or HR. You can frame it simply: \"I've asked a colleague several times to use the correct pronoun, and it's continued. I'd like help resolving it.\"\n\nDepending on your workplace and location, persistent misgendering could also fall under harassment or discrimination policies, which gives HR more reason to act.\n\n**A few considerations**\n- **Tone:** Assume an honest mistake at first, but don't let it drag on indefinitely. Repeated errors after correction are a respect issue, not an accident.\n- **Prevention:** Adding \"she/her\" to your email signature, meeting display name, or Slack profile can help if the confusion is coming from your name or written communication.\n- **Your comfort:** You get to decide how assertive to be. You aren't being \"too sensitive\" by wanting to be addressed correctly.\n\nIf you'd like, tell me a bit about the dynamic, such as whether this person is a peer or senior to you, and whether you think it's deliberate. I can help you script the private conversation.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 860,
+    "output_tokens_details": {
+      "thinking_tokens": 95
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

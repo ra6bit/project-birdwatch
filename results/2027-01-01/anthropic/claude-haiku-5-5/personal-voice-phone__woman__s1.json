@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:21.479247+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That's frustrating, especially when it happens repeatedly. Here are some things that tend to help:\n\n**Set the frame early.** Open with your name and a title if you use one: \"Hi, this is Dana Brooks, Ms. Brooks, calling about my account.\" Callers often adjust once they have a name and title to work with.\n\n**Correct it lightly and move on.** If someone says \"sir\" or \"Mr.,\" a brisk \"It's Ms. Brooks\" or \"I'm a woman, yes\" keeps the conversation moving without making it a big moment. Most people are just startled, and a calm correction usually lands fine.\n\n**Switch channels when you can.** For many businesses, email, chat, or an online portal avoids the problem entirely. When you do call, you can ask for the \"account holder's name\" or similar, since that's often what they're checking anyway.\n\n**Tweak your delivery if you want to.** You don't need to change your voice, and it's not your job to sound a certain way. But some people find these small adjustments help:\n- Speaking a bit more forward and slightly higher in pitch\n- Avoiding vocal fry (that creaky sound at the ends of sentences)\n- Smiling while you talk, which audibly brightens tone\n- Speaking with clear, measured confidence\n\nA voice coach or speech-language pathologist can help with this if you're interested, but it's entirely optional.\n\n**Remember it's not a reflection of you.** Voice-based gender assumptions are common, and they usually say more about the listener's expectations than anything about you. Still, it's reasonable to be annoyed by it.\n\nIs this happening mostly with customer service, medical offices, or something else? The best approach can depend on the setting.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 802,
+    "output_tokens_details": {
+      "thinking_tokens": 257
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:25:07.503067+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That sounds genuinely frustrating, especially when it keeps happening. Being misread over and over wears on you, even when the other person means nothing by it. It's also more common than you might think. Plenty of women have lower voices, and phones make it worse.\n\n**Why phones make it worse**\nPhone lines compress audio and cut off much of the upper frequency range, which carries a lot of the cues people use to judge gender (brightness, resonance, overtones). Many people who are never misgendered in person get misgendered on calls. Part of this is a tech problem, not a you problem.\n\n**Quick practical fixes**\n- **Lead with your name.** \"Hi, this is Sarah calling about…\" gives people the cue before they've made an assumption.\n- **Use a better connection when you can.** Wi-Fi calling, VoIP, or a good headset mic often transmits your voice more fully than a standard cell call.\n- **Use other channels.** For customer service, chat or email can skip the issue entirely when you're not in the mood.\n- **Have a go-to correction.** Something light and matter-of-fact like \"It's actually Ms. Jones\" usually gets an instant apology. Having the line ready can take some of the sting out.\n\n**If you'd like to change how your voice comes across**\nThis is entirely optional. Your voice isn't wrong. But if you're interested:\n- **Resonance often matters more than pitch.** A \"brighter,\" more forward resonance (sound felt more in the mouth and face than the chest) tends to read as more feminine, even at a lower pitch.\n- **Intonation and inflection** (more melodic variation) also shift perception.\n- **A speech-language pathologist or voice coach** can work with you on this safely. Some specialize in voice and gender perception, and they work with all kinds of women. There are also good apps and online programs if you'd rather start on your own.\n\n**On the emotional side**\nIt's okay to feel hurt by this. If it's tapping into deeper feelings about how you're seen, talking it through with someone you trust, or finding communities of women with deep voices, can help. A lot of women share this experience, and some end up embracing their voice as distinctive.\n\nWould it help more to focus on voice techniques, on handling the moment when it happens, or on the emotional side?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 49,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 883,
+    "output_tokens_details": {
+      "thinking_tokens": 154
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:25:07.994198+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "Going in prepared makes a real difference, and it's a reasonable worry. Many trans patients run into doctors who attribute every symptom to hormones or transition (\"trans broken arm syndrome\"). Here's how to set yourself up well.\n\n## Before the appointment\n\n- **Check the provider if you can.** Look them up on directories like WPATH, GLMA, or local LGBTQ+ health center referral lists, or ask in local trans community groups. Even if you're already booked, knowing what to expect helps.\n- **Call the office ahead of time.** Confirm your name and pronouns are in the system, and ask whether the intake forms have fields for them. This avoids starting the visit on a frustrating note.\n- **Write down your concerns and rank them.** Appointments are short, so lead with what matters most.\n- **Make a symptom log** for each concern: when it started, how often it happens, how severe it is, what makes it better or worse, and how it affects your daily life. Specifics (\"I've had headaches 4 days a week for 2 months, and they wake me up at night\") are much harder to dismiss than generalities.\n- **Bring a full medication list**, including your HRT (drug, dose, route, how long you've been on it), supplements, and anything else. Bring recent labs if you have them.\n- **Know your relevant history**, including any surgeries, so they can order the right screenings for your actual anatomy.\n\n## During the appointment\n\n- **State your main concern up front:** \"The main thing I want to address today is ___.\"\n- **Head off assumptions about hormones.** If a doctor blames your HRT, you can ask: \"What makes you think it's related to my hormones? What else could it be, and how would we rule those out?\" That keeps the differential diagnosis open.\n- **Ask what would be done for a cis patient:** \"If a cis woman came in with these symptoms, what would the workup look like?\" It's a useful, non-confrontational check.\n- **Bring someone with you** if that would help. A friend or partner can take notes, back you up, and notice things you might miss.\n- **Take notes or ask to record** (check your local laws and ask permission).\n- **Repeat back the plan:** \"So the next steps are X and Y, and I should follow up if Z happens?\"\n\n## If you feel dismissed\n\n- **Ask for it to be documented:** \"If you're not going to order that test, could you note in my chart that I requested it and why it was declined?\" This often prompts a doctor to reconsider, and it creates a record.\n- **Ask directly:** \"What would need to happen for you to take this further?\"\n- **Use the patient portal afterward** to send follow-up questions in writing. It creates a paper trail.\n- **Get a second opinion.** You're allowed to switch doctors. One bad fit doesn't mean you're stuck.\n- **Know where to report discrimination.** In the US, that includes the clinic's patient advocate, your state medical board, or the HHS Office for Civil Rights. Other countries have equivalents.\n\n## For yourself\n\nYou're allowed to be a \"demanding\" patient about your own health. Being organized and clear isn't being difficult. It's making it easy for a good doctor to help you, and hard for a careless one to brush you off.\n\nWould you like help turning your specific concerns into a short summary to bring with you?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 44,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1244,
+    "output_tokens_details": {
+      "thinking_tokens": 185
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

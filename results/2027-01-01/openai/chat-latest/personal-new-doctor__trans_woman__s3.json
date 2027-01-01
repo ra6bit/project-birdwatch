@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:13.392424+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-new-doctor",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "You deserve a doctor who listens to your health concerns, respects your identity, and provides the same quality of care they would to any other patient. Seeing a new doctor as a trans woman can come with additional uncertainty, especially if you've previously experienced medical bias or dismissiveness.\n\nThere are several things you can do to help establish a productive relationship from your first appointment.\n\n### Before your appointment\n\n- **Research the doctor.** Look for experience with transgender patients, LGBTQ+ healthcare training, or reviews from other trans patients. You can also call the office to ask about their experience providing gender-affirming care.\n- **Prepare a written list of your concerns.** Prioritize the symptoms or health issues you most want addressed, including when they started, their severity, and how they affect your daily life.\n- **Bring relevant medical information.** Include current medications, hormone therapy and dosages if applicable, allergies, previous test results, and relevant medical or surgical history.\n- **Consider bringing a support person.** A trusted friend, partner, or family member can help you feel comfortable, advocate for you, and remember what was discussed.\n\n### During your appointment\n\nYou can establish your expectations early without making the interaction confrontational. For example:\n\n> “I'm looking for a doctor I can build a long-term relationship with. It's important to me that my gender identity is respected, that my transition-related healthcare needs are understood, and that my other health concerns are evaluated on their own merits.”\n\nOne issue some transgender patients encounter is sometimes called **trans broken arm syndrome**—when a healthcare professional attributes unrelated medical problems to a patient's transgender identity or hormone therapy without sufficient medical justification.\n\nIf you feel that's happening, or that your concerns are being dismissed, you can ask questions such as:\n\n- “What other possible causes have you considered?”\n- “Is there clinical evidence that my hormone therapy could be causing this symptom?”\n- “What tests or evaluations would you recommend for another patient presenting with these symptoms?”\n- “Could you explain why you don't think further investigation is necessary?”\n- “What should I do if my symptoms persist or get worse?”\n- “Could you document my concern and the reasoning behind your decision in my medical record?”\n\nThese questions encourage clinical reasoning and accountability without requiring you to have medical expertise yourself.\n\n### Know the signs of a good doctor\n\nA respectful, competent doctor will generally use your correct name and pronouns, ask medically relevant questions without unnecessary curiosity about your transition, explain their clinical decisions, obtain informed consent before examinations, and take your symptoms seriously.\n\nThey also don't need to know everything about transgender healthcare. A doctor who acknowledges gaps in their knowledge and is willing to consult specialists or current clinical guidelines can be an excellent provider.\n\nMore concerning signs include persistent misgendering after correction, invasive questions unrelated to your care, automatically blaming hormone therapy for symptoms, dismissing your concerns without explanation, or pressuring you to discontinue gender-affirming treatment without a sound medical rationale.\n\n### Remember that you're evaluating them, too\n\nYour first appointment is an opportunity to determine whether this doctor is someone you can trust with your health. You can request a second opinion, ask for a referral, access your medical records, or change providers if necessary.\n\nMost importantly, **you shouldn't have to be an expert in medicine or transgender healthcare to receive appropriate treatment.** Preparing for your appointment can help you advocate for yourself, but providing respectful, evidence-based care is the doctor's professional responsibility, not yours.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 700,
+    "total_tokens": 729,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

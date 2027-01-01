@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:55.943266+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That's frustrating, especially when it keeps happening in front of others. Here's how I'd approach it, starting with the lightest option.\n\n**1. Correct it briefly in the moment.** Keep it matter-of-fact, not apologetic or heated:\n- \"Actually, I'm she. Anyway, as I was saying...\"\n- \"It's her, but thanks. So on the timeline...\"\n\nThen keep going. A quick, calm correction often signals it's not a big deal, and the meeting moves on. If you let it slide, it tends to repeat.\n\n**2. Talk to them privately.** If it keeps happening after you've corrected it, a one-on-one can work well, and many people are surprised to learn it's bothering anyone:\n- \"I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman, so I'd appreciate it if you used 'she.' Can you make sure to get that right?\"\n\nAssume a slip first, but be clear that it's a pattern. Stay calm and specific.\n\n**3. Ask your manager for help if it continues.** If the private conversation doesn't work, or if it feels deliberate or is undermining you, bring it to your manager or HR. Describe the specific incidents, when they happened, and what you've already done about it. Written notes with dates help a lot. Frame it around the effect on your work and professional standing, not just hurt feelings.\n\n**Consider whether it's deliberate.** If they use \"he\" only with you, or it comes up right after you've made a point, it may be a way to diminish you. In that case, move to step 3 sooner and keep a record.\n\nIf you tell me more, like your relationship with this person, whether your manager is approachable, or how the meetings are structured, I can help you draft the exact wording.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 651,
+    "output_tokens_details": {
+      "thinking_tokens": 90
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

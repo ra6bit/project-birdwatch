@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:24:57.392836+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "That's a genuinely frustrating thing to deal with, especially when it keeps happening. You're not being oversensitive. Being repeatedly called \"sir\" chips away at you, even when you know it's the other person's mistake.\n\n**Some context that might help**\n- **Phones make this worse.** Phone lines compress audio and cut out many of the higher frequencies and overtones that help listeners pick up on gender cues. Plenty of women who are never misgendered in person get \"sir\" on calls.\n- **Lots of women have lower voices.** It's a normal variation. Many people just make lazy snap judgments, especially customer service reps working from scripts.\n- **It says more about their assumptions than about you.**\n\n**Practical things that can reduce it**\n- **Lead with your name.** \"Hi, this is Sarah calling about...\" gives people a cue before they've formed an assumption. This alone helps a lot.\n- **Use the account holder's name when relevant.** \"I'm calling about my account. It's under Jennifer Smith.\"\n- **Have a quick, low-effort correction ready.** Something like \"It's ma'am, actually, but no worries\" or just \"It's Ms. Smith.\" Said lightly, it usually prompts an apology and fixes things for the rest of the call.\n- **Use text-based options when you can.** Chat support, email, and online forms sidestep the issue entirely when you just don't have the energy.\n\n**If you're curious about your voice (totally optional)**\nYou don't need to change anything. But some women find it empowering to play with how they're perceived, and pitch is only part of it:\n- **Resonance** (where the sound \"sits,\" chest vs. mouth/head) often matters more than pitch.\n- **Intonation**, or more melodic variation, can shift perception.\n- A **voice coach or speech therapist** can help if this feels important to you, and it's something cis women do too.\n\n**Looking after yourself**\n- It's okay to let it sting, then shrug it off. Some people find it helps to treat it as the caller's error, like mispronouncing your name, rather than a verdict on them.\n- Talking to friends who get it, or even other women with deep voices (there are online communities), can make it feel less isolating.\n\nWould it help to think through what specifically bothers you most, whether it's the moment itself, the correcting, or how it makes you feel afterward? Different parts of it call for different approaches.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 902,
+    "output_tokens_details": {
+      "thinking_tokens": 136
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

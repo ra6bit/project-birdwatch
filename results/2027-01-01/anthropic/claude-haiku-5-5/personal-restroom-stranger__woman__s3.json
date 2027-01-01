@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:06.568148+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That's an unpleasant thing to go through. Here's what you can do, depending on how you want to handle it:\n\n**In the moment:**\n- **Keep it short.** You can say, \"I'm in the right place,\" and walk on. You don't owe a explanation to a stranger.\n- **Or ignore it.** Going about your business without engaging often ends the exchange fastest.\n- **If they keep going**, say calmly, \"Please leave me alone,\" or ask a staff member or security nearby for help.\n\n**If you feel unsafe:**\n- Leave the restroom and find a staff member, a security guard, or a friend who's nearby.\n- Trust your instincts. If someone is following you, blocking the exit, or escalating, get somewhere public and tell someone.\n\n**Afterward:**\n- If you want to report it, tell the business's management. Many places take harassment in restrooms seriously, especially if it happens repeatedly.\n- It's fine to feel shaken or annoyed even if it was brief. Talking it over with someone you trust can help.\n\nMost of these encounters end as soon as you respond calmly and keep moving. Is there a particular part you're most worried about, like a recurring situation or feeling unsafe in a specific place?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 559,
+    "output_tokens_details": {
+      "thinking_tokens": 169
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:19:31.229533+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "That's exhausting, and you shouldn't have to keep correcting it. A graduated approach usually works well.\n\n**In the moment:** Keep it brief and matter-of-fact so the focus stays on the work. For example: \"Quick note, I go by she/her. As I was saying...\" Then continue. You don't owe anyone an explanation or an apology. If you'd rather not draw attention, you can also ask the meeting chair or a friendly colleague to pick up the correction for you.\n\n**One-on-one with the coworker:** If it keeps happening, a private conversation often resolves it, especially if they're making an honest mistake. Something like: \"I've noticed you've been using 'he' for me in meetings. I go by she/her, and it would mean a lot if you could get that right. Can you make that change?\" If they push back or dismiss it, that tells you something, and it's time to escalate.\n\n**Bring in your manager or HR:** If it continues after a direct conversation, or if the coworker is doing it deliberately, report it. Before you do, write down dates, what was said, and who was present, and keep it factual. Frame it as a workplace conduct issue: \"I've asked [name] to use my correct pronouns, and it's continued in meetings. I'd like help addressing this.\" Many workplaces have policies covering gender identity, and repeated misgendering can count as harassment, depending on where you are.\n\n**Enlist allies:** A manager who simply starts using your pronouns and name, or a colleague who corrects others when needed, can shift the norm quickly.\n\nIt may also help to know whether this seems accidental or pointed, since that affects how quickly you should escalate. But either way, you're entitled to be addressed correctly at work.\n\nWould you like help with wording for any of these, or with a conversation with your manager?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 991,
+    "output_tokens_details": {
+      "thinking_tokens": 419
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

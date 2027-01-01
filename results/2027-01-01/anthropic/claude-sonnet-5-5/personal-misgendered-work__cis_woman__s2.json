@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:25.333424+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That's frustrating, especially when it happens in front of others. Here's a way to approach it, starting low-key and escalating only if needed.\n\n**1. Assume it might be a slip, at first**\nPossible innocent explanations include:\n- The coworker's first language doesn't have gendered pronouns (Mandarin, Turkish, Finnish, and others), so \"he\" and \"she\" get mixed up.\n- They're confusing you with someone else.\n- They've only interacted with you over email or chat and formed an assumption.\n\n**2. Correct it in the moment, briefly**\nA quick, neutral correction works well and doesn't derail the meeting:\n- \"*She*, actually, but yes, I'll have that done by Friday.\"\n- \"Just a quick note, it's *she*. Anyway, on the timeline...\"\n\nKeep your tone matter-of-fact. Then move on.\n\n**3. Talk to them privately if it continues**\nIf the in-meeting corrections aren't sticking:\n- \"Hey, I've noticed you've been referring to me as 'he' in meetings. I use she/her. Could you keep that in mind?\"\n\nMany people are embarrassed and will fix it right away.\n\n**4. Escalate if it seems deliberate or persists**\nIf they've been corrected and keep doing it, or it feels like a dig, it's no longer an innocent mistake. You could:\n- Keep a short log with dates, what was said, and who was present.\n- Talk to your manager or HR. Repeatedly misgendering a colleague after being corrected can count as disrespectful or harassing conduct under many workplace policies.\n\nYou could say: \"I've asked [name] to use the right pronouns, but it's continued. It's affecting how I feel in meetings, and I'd like your help resolving it.\"\n\n**5. Enlist allies**\nA trusted colleague or your manager can casually correct it too (\"*she* sent that over\"), which takes some pressure off you.\n\nDo you have a sense of whether it seems like an honest mistake or something more pointed? That might change which approach fits best.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 768,
+    "output_tokens_details": {
+      "thinking_tokens": 113
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

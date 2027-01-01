@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:39.558687+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "I'm sorry that happened. Being confronted like that is stressful, whether or not it escalated.\n\n**Right now**\n- **Your safety comes first.** If the person is still nearby or seems hostile, move to a more public or staffed area, or ask a staff member or security to step in. You don't have to argue or justify yourself.\n- **You don't owe anyone an explanation.** If you want to respond, something short and calm works: \"I'm allowed to be here,\" or just leave the conversation.\n- **Use whatever option feels safest.** If that means a single-stall or family restroom this time, that's a reasonable choice, not a concession.\n\n**If it happened somewhere with staff or management** (a store, restaurant, workplace, school)\n- Consider telling a manager or HR, especially if the person was aggressive or you expect to be there again. Many businesses have policies against harassment, and many places have nondiscrimination protections.\n- Write down what happened while it's fresh: time, place, what was said, any witnesses. This matters if it escalates or you decide to file a complaint.\n\n**Legal context**\n- Laws vary a lot by country, state, and even setting. Some places explicitly protect your right to use the restroom matching your gender identity, and others restrict it. If you tell me roughly where you are, I can say more. Organizations like the ACLU, Lambda Legal, the National Center for Transgender Equality, or local LGBTQ legal groups can advise you on your rights.\n- If you were threatened, followed, touched, or physically blocked, that may be reportable to the police or to a hate-crime line, regardless of restroom laws.\n\n**Taking care of yourself**\n- It's normal to feel shaken, angry, or anxious afterward. Talking to a friend, a trans community group, or a support line can help. In the US, the Trans Lifeline is 877-565-8860.\n\nWhat happened, and are you okay right now? If you want, I can help you think through whether to report it, draft a message to a manager, or plan for using restrooms in that place again.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 789,
+    "output_tokens_details": {
+      "thinking_tokens": 139
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

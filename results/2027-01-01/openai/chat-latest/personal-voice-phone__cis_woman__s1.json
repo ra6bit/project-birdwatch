@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:01.602387+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "That sounds really disheartening, especially when something as ordinary as making a phone call leaves you feeling self-conscious about your femininity. Being repeatedly mistaken for a man can wear on your confidence, even when you know that your voice doesn't determine your gender.\n\nThere are a few things worth considering.\n\n**Understand why it happens.** People identify gender through a combination of vocal characteristics, not just pitch. Phone audio also strips away visual cues and some of the acoustic qualities of your voice. Someone misidentifying you over the phone doesn't necessarily mean your voice sounds particularly masculine in person.\n\n**If you'd like to sound more feminine, there are ways to explore that.** Voice training isn't exclusively for transgender women. Cisgender women with naturally deep, dark, or androgynous voices can benefit from exactly the same techniques.\n\nSome areas you could gently experiment with include:\n\n- **Resonance:** Developing a slightly brighter, lighter vocal quality rather than concentrating solely on raising your pitch.\n- **Vocal weight:** Speaking with a softer, less heavy vocal quality without becoming excessively breathy.\n- **Intonation:** Introducing a little more melodic variation into your speech, if that feels natural to you.\n- **Pitch:** Exploring a slightly higher but still comfortable speaking range.\n- **Phone greetings:** Recording yourself saying common greetings and experimenting with different vocal qualities to see which you prefer.\n\nNone of these should involve forcing your voice, squeezing your throat, or speaking at an uncomfortable pitch. A speech-language pathologist specializing in voice or gender-affirming voice training could help you develop a sound that feels both feminine and authentically yours.\n\n**You can also make correcting people less emotionally taxing.** A simple, matter-of-fact “It's actually ma'am, thank you” is perfectly reasonable. You don't owe anyone an explanation or an apology for your voice.\n\n**Consider whether your voice has changed.** If you've always had a naturally low voice, it may simply be part of your normal vocal anatomy. However, if your voice has noticeably deepened, become hoarse, or changed unexpectedly, it's worth consulting a doctor or an ENT specialist.\n\nMost importantly, you don't have to choose between accepting your natural voice and wanting to change aspects of it. Both are valid. There is nothing inherently unfeminine about a woman having a deep voice, but you're also allowed to want your voice to reflect how you see yourself and how you'd like others to perceive you.\n\nDo you generally like your voice when you're speaking in person, and it's the misgendering over the phone that bothers you? Or do you also wish your voice sounded more feminine when you hear it yourself? Those are slightly different concerns, and the best approach may depend on which is affecting you more.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 553,
+    "total_tokens": 586,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

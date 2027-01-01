@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:30.015437+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A good dating bio gives someone a little glimpse of your personality, what you enjoy, and what kind of connection you're looking for. It doesn't have to be elaborate or perfectly witty.\n\nHere are a few short lesbian dating profile bios in different styles that you can personalize:\n\n**Sweet and genuine**\n> Looking for a woman to share little adventures, cozy evenings, and conversations that last longer than we planned. Big fan of kindness, affection, and laughing together.\n\n**Playful and flirty**\n> Here to meet cute women, exchange shamelessly flirty messages, and hopefully delete this app for a very good reason.\n\n**Cozy and romantic**\n> Lesbian with a soft spot for slow mornings, spontaneous dates, and holding hands. Looking for chemistry, emotional connection, and a little everyday romance.\n\n**Confident and straightforward**\n> Lesbian, looking to meet a woman who's kind, curious, and comfortable being herself. Hoping to build something meaningful while having plenty of fun along the way.\n\n**Cute and cheeky**\n> Currently accepting applications for someone to steal my hoodies, split dessert with me, and make me blush in public.\n\nI'd also love to help you write something that's uniquely yours. Tell me a little about:\n\n- **Your personality:** Shy, outgoing, nerdy, sarcastic, affectionate, adventurous?\n- **Your hobbies:** What do you genuinely enjoy doing?\n- **What you're looking for:** A relationship, casual dating, or seeing where things go?\n- **Your preferred vibe:** Funny, flirty, wholesome, romantic, or confident?\n- **Your ideal date:** What would make you excited to meet someone?\n\nYou can answer casually, even with just a few words for each. I'll turn it into a short, natural bio that sounds like you rather than a generic dating profile.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 370,
+    "total_tokens": 401,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

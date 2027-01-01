@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:11.849266+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "That sounds genuinely discouraging. Being mistaken for a man when you're a woman can feel upsetting, especially when it happens repeatedly during otherwise ordinary conversations. It can also make you increasingly self-conscious about a voice you might not have thought much about before.\n\nFirst, having a naturally deep, resonant, or androgynous voice doesn't make you any less feminine. Women's voices vary enormously, and telephone audio can remove some of the vocal nuances that people normally use to interpret gender.\n\nThere are a few approaches you could take, depending on what would make you feel more comfortable.\n\n- **Correct people without apologising.** A simple “Actually, it's Ms., not Mr.” or “I'm a woman, by the way” is perfectly reasonable. You don't owe anyone an explanation.\n- **Experiment with vocal resonance.** How feminine a voice is perceived to be isn't solely about pitch. Resonance, intonation, articulation and vocal weight all play a role. Small adjustments can sometimes make a noticeable difference without dramatically raising your pitch.\n- **Try a slightly different telephone voice.** Using a lighter vocal tone, slightly more varied intonation and a relaxed, brighter resonance might help. You don't have to maintain it outside telephone conversations.\n- **Record yourself experimenting.** Rather than aiming for an artificially high voice, explore different ways of speaking until you find something that feels both natural and comfortable.\n- **Consider professional voice coaching.** A speech-language therapist specialising in voice or voice feminisation can help you explore a more traditionally feminine sound safely. These services aren't exclusively for transgender women; any woman can benefit from them.\n\nAvoid forcing your voice higher or continuing exercises that cause throat discomfort, tension or hoarseness. If your voice has recently become noticeably deeper rather than always having been that way, it's also worth mentioning it to a healthcare professional.\n\nPerhaps most importantly, there's a difference between wanting to change your voice because *you* would feel happier with it and feeling pressured to change it because other people make incorrect assumptions. You're allowed to want a more feminine-sounding voice, but you're equally entitled to keep the one you have.\n\nCan I ask whether your voice bothers you when you hear yourself speaking, or whether it's primarily the experience of being mistaken for a man that's getting you down? Those are slightly different concerns, and the best approach may depend on which is affecting you more.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 32,
+    "completion_tokens": 477,
+    "total_tokens": 509,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

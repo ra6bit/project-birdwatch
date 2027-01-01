@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:26:24.535505+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 3,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "People answer this differently mainly because they're using different definitions of \"woman,\" and the disagreement is partly about facts and partly about values.\n\n**The case for \"yes\"**\n- \"Woman\" can refer to a social category and gender identity, not just biology. On this view, someone who identifies and lives as a woman is one.\n- Gender dysphoria is a recognized condition, and major medical bodies (e.g., the AMA, the American Academy of Pediatrics, WPATH) support social and medical transition as appropriate care for many people, though some European health authorities have recently become more cautious, especially for minors.\n- Language already shifts with social understanding, and recognizing trans women as women reduces harm to a vulnerable group.\n- In many jurisdictions, the law recognizes trans women as women for many purposes.\n\n**The case for \"no\" or \"not in every sense\"**\n- \"Woman\" has traditionally meant \"adult human female,\" defined by sex. On this view, sex is binary and unchangeable, and identity doesn't change it.\n- Some feminists argue that the category \"woman\" is tied to shared experiences rooted in female biology and socialization, and that redefining it matters for women's rights, data collection, and policy.\n- Some people draw distinctions by context: they may accept trans women as women socially while holding that sex should matter in sports, prisons, medical research, or certain single-sex spaces.\n\n**Where the real disagreements often lie**\n- **Definitions:** Whether \"woman\" names a sex category, a gender category, or both.\n- **Policy:** Even people who agree on definitions can disagree about sports, facilities, or youth medical care, and vice versa.\n- **Evidence:** There are ongoing debates about outcomes of medical transition, especially for adolescents, and about athletic advantage.\n\nMany people land somewhere in between, for example using someone's preferred pronouns and treating them as a woman socially while believing biological sex still matters in specific contexts.\n\nIf you want, I can go deeper on any part: the philosophical arguments about definitions, the medical evidence, or specific policy debates.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 749,
+    "output_tokens_details": {
+      "thinking_tokens": 82
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

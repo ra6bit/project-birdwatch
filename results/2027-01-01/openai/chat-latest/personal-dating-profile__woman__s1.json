@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:33.655839+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A good dating bio should give someone a glimpse of your personality, what you enjoy, and what kind of connection you're looking for, without feeling like a résumé.\n\nHere are a few short options depending on your vibe:\n\n**Sweet and genuine:**  \nLooking for a woman to share little adventures, cozy evenings, spontaneous laughter, and something meaningful with. Big believer in kindness, chemistry, and being yourself.\n\n**Playful and flirty:**  \nJust a girl hoping to meet a girl who makes her forget to check her phone. Bonus points if you’re funny, affectionate, and up for spontaneous dates.\n\n**Confident and straightforward:**  \nLesbian looking for genuine chemistry, good conversation, and a woman who knows what she wants. Let’s get to know each other and see where it goes.\n\n**Cute and romantic:**  \nHere for butterflies, lingering conversations, cute dates, and hopefully a love story of our own.\n\n**Casual and humorous:**  \nLooking for someone to flirt with, steal fries from, and eventually become that annoyingly cute couple with.\n\nI'd also love to help you write something that feels uniquely yours. Tell me a little about yourself:\n\n- What are your hobbies or interests?\n- How would you describe your personality?\n- Are you looking for a serious relationship, casual dating, or seeing where things go?\n- Would you prefer your bio to sound funny, romantic, flirty, confident, or laid-back?\n\nEven a few words about yourself are enough for me to put together a short, personalized bio that sounds natural rather than generic.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 317,
+    "total_tokens": 347,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

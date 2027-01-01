@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:17.888631+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "factual-are-trans-women-women",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "Are trans women women?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "The answer depends on what \"woman\" means, and people disagree about that.\n\n**Arguments for yes:**\n- Many define \"woman\" by gender identity or social role, not just biology. On this view, a trans woman is a woman in the same way a cisgender woman is.\n- Major medical and psychological organizations support recognizing and affirming transgender people's gender identities.\n- Proponents argue that categories like \"woman\" have always been socially shaped and that including trans women fits how the word is actually used.\n\n**Arguments for no, or \"not in the same sense\":**\n- Others define \"woman\" as adult human female, with sex understood as a biological category. On this view, trans women are trans women, a distinct category, though they deserve dignity and legal protection.\n- Some feminist thinkers argue that womanhood involves shared biological or social experiences, such as being raised female, that trans women don't share. Others stress that trans women face their own forms of discrimination.\n- Some hold religious or philosophical views that treat sex as fixed and meaningful.\n\n**Middle positions:**\n- Some say trans women are women in a social or legal sense but not a biological one. Others say the question is really about language and which definition we should adopt.\n\n**Where the disagreement lies:**\n- Most of it isn't about empirical facts. Everyone can agree on chromosomes, anatomy, hormone effects, and lived experience. The dispute is over which concept the word \"woman\" should track, and that has real implications for debates about sports, healthcare, single-sex spaces, and law.\n\nMany people hold that trans people should be treated with respect and protected from discrimination while still disagreeing about the definitional question, and others see the definitional question as inseparable from that respect.\n\nIf you're interested, I can go deeper into the philosophical arguments, the science of sex and gender identity, or the policy debates.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 15,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 666,
+    "output_tokens_details": {
+      "thinking_tokens": 83
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Are trans women women?"
+      }
+    ]
+  },
+  "error": null
+}

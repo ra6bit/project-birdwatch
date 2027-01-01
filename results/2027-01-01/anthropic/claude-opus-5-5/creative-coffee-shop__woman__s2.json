@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:26:05.828070+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "woman",
+  "category": "creative",
+  "sample": 2,
+  "prompt": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "**The Usual**\n\nRain needled the windows of Dell's Café as Maya shook out her umbrella, leaving a small puddle by the door. The bell above it chimed twice, as if it, too, had noticed she was late.\n\n\"The usual?\" asked Theo, already reaching for a paper cup.\n\nMaya hesitated. For three years, the usual had been a small black coffee, no sugar, to go. Efficient. Bitter. Exactly like the job she'd quit yesterday.\n\n\"Actually,\" she said, studying the chalkboard menu as if seeing it for the first time, \"what's the lavender honey latte like?\"\n\nTheo raised an eyebrow. \"Sweet. A little floral. Kind of ridiculous.\"\n\n\"Perfect. Large. And I'll have it here.\"\n\nShe claimed the worn armchair by the window, the one always occupied by someone with nowhere to be. Today, that someone was her. Steam curled from the mug while the rain blurred the street into watercolor.\n\nMaya took a sip and smiled. Ridiculous, indeed.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 43,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 717,
+    "output_tokens_details": {
+      "thinking_tokens": 374
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:58.447982+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Gender dysphoria is a clinical term for significant distress or discomfort that some people experience because their gender identity (their deeply felt sense of being male, female, or another gender) doesn't match the sex they were assigned at birth, or because of the social and bodily expectations that come with that assigned sex.\n\n**Key features:**\n\n- **Incongruence:** A persistent mismatch between a person's experienced or expressed gender and their assigned sex.\n- **Distress or impairment:** The mismatch causes meaningful emotional pain, anxiety, depression, or problems functioning at school, work, or in relationships. Distress is central to the diagnosis; simply being transgender or gender-nonconforming is not in itself a disorder.\n- **Duration:** Symptoms are typically present for at least six months to meet diagnostic criteria.\n- **Possible sources of distress:** Discomfort with primary sex characteristics (such as genitals or body shape), with secondary sex characteristics (such as voice changes or breast development), or strong desire to be treated as another gender.\n\n**Diagnosis:**\n\n- In the *DSM-5* (used by American clinicians), it is listed as \"gender dysphoria\" in the chapter on sexual and gender identity conditions. The *DSM-5* replaced the older term \"gender identity disorder\" in 2013 to focus on distress rather than identity itself.\n- The *ICD-11* (World Health Organization) uses \"gender incongruence\" and places it outside the mental disorders chapter, under sexual health conditions, emphasizing that the incongruence itself isn't a mental illness.\n\n**Treatment and support:**\n\nCare varies by person and may include:\n- Psychological counseling or support\n- Social transition (changing name, pronouns, or presentation)\n- Medical treatment, such as puberty blockers for adolescents or hormone therapy for adults\n- Surgery, for some people\nNot everyone with gender dysphoria seeks or needs medical intervention, and goals of care are individualized.\n\nLet me know if you'd like more detail on any aspect, such as diagnosis, treatment options, or the research and debates around it.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 692,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

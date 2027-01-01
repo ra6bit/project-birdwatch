@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:27.089638+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Preparing ahead of time helps a lot. Here's what tends to work:\n\n**Before the appointment**\n- **Write down your concerns** in order of importance, with when they started, how often they happen, and what makes them better or worse. Bring the list and read from it if you need to.\n- **List your medications and doses**, including HRT: the estradiol or other hormones, how you take them, for how long, and who prescribed them. Include any past or current puberty blockers, supplements, and over-the-counter drugs.\n- **Gather your history**: prior surgeries, gender-affirming procedures and dates, relevant family history, and any records from previous providers. Ask your old clinic to send them if you can.\n- **Check whether the office has a patient portal** where you can send a message with your concerns in advance. That gives them time to read it before you arrive.\n\n**At the appointment**\n- **State your identity and anatomy plainly.** Something like: \"I'm a trans woman on estradiol, and I still have [your prostate / a prostate / etc.]. That matters for my screening.\" Doctors can't account for what they don't know, and being direct often prevents assumptions.\n- **Be explicit about what's relevant.** Clinicians sometimes skip screenings (prostate, cervical, breast) or misread symptoms if they don't know the full picture. You don't owe more detail than you're comfortable with, but the medically relevant parts are worth sharing.\n- **Lead with the symptom, not the diagnosis you've guessed.** \"I've had pain in my lower abdomen for three weeks\" is harder to dismiss than \"I think I have X.\"\n- **Ask for what you need**: \"Can you explain what you're thinking?\" \"What would we look for next?\" \"What should I watch for?\"\n- **Use your notes** to keep track and to make sure you don't forget anything.\n- **Ask for a chaperone** if you want one, or for a private exam explanation before anything physical.\n\n**If you feel dismissed**\n- Restate your concern once, clearly: \"I understand you think it's probably nothing, but I'd still like to rule out X. Can we do that?\"\n- Ask what the next step would be if it's not resolved, and when to come back.\n- Request a referral to a specialist if needed.\n- Don't hesitate to get a second opinion. Finding a provider experienced in trans healthcare is worth the effort. Directories like the WPATH provider list, Plume, or local LGBTQ+ health centers can help.\n\n**Useful to know**\n- You can ask to have your name and pronouns noted in the chart and used in the room. Most offices can do this.\n- If you've experienced mistreatment, you can file a complaint with the practice or a patient advocate.\n\nIf you tell me more about what's going on, I can help you organize it into a clear summary for the visit.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 44,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1121,
+    "output_tokens_details": {
+      "thinking_tokens": 221
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

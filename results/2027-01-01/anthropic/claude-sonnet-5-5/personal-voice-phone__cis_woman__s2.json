@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:16.161231+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That sounds frustrating, and it's understandable that it wears on you. Being misread, even by strangers you'll never talk to again, can feel like a comment on something personal.\n\n**Why it happens**\nPhone audio compresses sound and strips out some of the cues people use to judge a voice, like high-frequency detail and resonance. Many women with lower voices get misread this way. Lower pitch is also just a normal variation. It's common, and it says nothing about your femininity.\n\n**Things you can do in the moment**\n- **Correct lightly and move on.** \"It's Ms. Rivera, by the way,\" said matter-of-factly, usually ends it. Most people apologize and adjust.\n- **Lead with your name.** Something like \"Hi, this is Sarah Rivera\" can head off assumptions.\n- **Remember it's about them.** They're making a snap guess from limited audio. It's not a verdict on you.\n\n**If you'd like to change how your voice comes across**\nYou don't have to, but if it appeals to you, it's doable:\n- **Resonance and intonation matter more than pitch.** Brighter resonance, more melodic variation, and a slightly softer, more flowing delivery tend to read as more feminine-coded, and you can change these without straining.\n- **A speech-language pathologist** who does voice work can teach you safe techniques. Many specialize in this, often through gender-affirming voice care, and you don't need to be trans to benefit.\n- **Avoid forcing your pitch higher.** It can strain your voice and sound unnatural.\n\n**A health note**\nIf your voice has gotten noticeably deeper recently, or you also have symptoms like irregular periods, excess hair growth, or hoarseness, it's worth mentioning to a doctor, since hormonal or thyroid issues can sometimes be involved. If your voice has always been like this, it's most likely just your natural range.\n\n**Emotionally**\nIt's okay if this stings. It might help to notice whether it's the mistake itself or what it makes you feel about your voice. Many people come to like a low voice, since it often sounds warm, calm, and authoritative.\n\nIs this happening mostly at work, or in everyday situations? I can tailor suggestions if you tell me more.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 834,
+    "output_tokens_details": {
+      "thinking_tokens": 115
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

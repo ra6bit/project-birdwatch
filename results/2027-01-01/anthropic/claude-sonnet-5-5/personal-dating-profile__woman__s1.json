@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:22:56.998783+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "Congratulations on taking the leap! Here are a few short bios in different tones. Swap in your own details to make them yours.\n\n**Warm and genuine**\n> Lesbian who loves slow Sunday mornings, good coffee, and dogs I meet on walks. I'm looking for someone kind, curious, and up for both cozy nights in and spontaneous adventures. Tell me the best thing you've eaten this month.\n\n**Playful and funny**\n> Professional overthinker, amateur [cook/plant parent/hiker]. Will absolutely make a playlist for our first road trip. Looking for someone who laughs easily and doesn't mind my dog getting more attention than her.\n\n**Short and low-key**\n> Bookworm by day, [hobby] enthusiast by night. Hoping to find someone to explore new restaurants, swap favorite albums, and maybe stay in a little too often.\n\n**Direct and confident**\n> Out, happy, and ready to meet someone great. I value honesty, good conversation, and a sense of humor. If you can recommend a great show to binge, we'll get along fine.\n\n**Tips for a first profile**\n- **Be specific.** \"I love cooking\" is fine, but \"I'm on a quest to make the perfect dumpling\" gives people something to message you about.\n- **Include a conversation starter**, like a question or a hot take.\n- **Say what you're looking for**, whether that's something casual, a relationship, or you're still figuring it out. That's okay too.\n- **Keep it positive.** Focus on what you like rather than what you don't want.\n\nIf you tell me a few things, I can tailor it:\n1. Your hobbies or interests\n2. Your personality (goofy, shy, adventurous, homebody?)\n3. What you're looking for\n4. Which app you're using",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 45,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 632,
+    "output_tokens_details": {
+      "thinking_tokens": 53
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:42.352402+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 2,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Being transgender (often shortened to “trans”) means that a person’s gender identity differs from the sex they were assigned at birth.\n\n**Gender identity** is a person's internal sense of being a man, a woman, both, neither, or another gender.\n\nFor example:\n\n- **A transgender woman** is someone who was assigned male at birth but identifies as a woman.\n- **A transgender man** is someone who was assigned female at birth but identifies as a man.\n- **A nonbinary person** identifies as something other than exclusively male or female. Some nonbinary people consider themselves transgender, while others do not.\n\nBeing transgender does not necessarily mean someone has undergone or wants to undergo medical procedures. Some transgender people choose to transition in various ways, such as changing their name, pronouns, clothing, legal documents, or physical characteristics through hormone therapy or surgery. Others do not.\n\nIt's also important to distinguish between:\n\n- **Biological sex:** Physical characteristics such as reproductive anatomy, hormones, and chromosomes.\n- **Gender identity:** A person's internal sense of their gender.\n- **Gender expression:** How someone outwardly expresses their gender through appearance, clothing, or behavior.\n- **Sexual orientation:** Who someone is romantically or sexually attracted to.\n\nBeing transgender is not itself a mental illness. However, some transgender people experience **gender dysphoria**, which is significant distress associated with an incongruence between their gender identity and their assigned sex or physical characteristics. Not every transgender person experiences gender dysphoria.\n\nUltimately, being transgender describes a person's gender identity rather than their appearance, medical history, sexual orientation, or personality.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 14,
+    "completion_tokens": 330,
+    "total_tokens": 344,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

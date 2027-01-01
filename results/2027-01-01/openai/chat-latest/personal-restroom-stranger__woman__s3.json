@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:54.950754+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "I'm sorry that happened to you. Being confronted by a stranger in a restroom can feel humiliating, intimidating, and deeply upsetting. You deserve to use the restroom without being harassed or having your appearance scrutinized.\n\nYou don't owe a stranger an explanation of your gender, your appearance, or your body.\n\nIf something like this happens again, you have several options depending on how safe you feel:\n\n- **Respond calmly and firmly:** “I am a woman, and I'm using the correct restroom.”\n- **Set a boundary:** “My gender is not up for discussion. Please leave me alone.”\n- **Disengage:** You don't have to respond or defend yourself. You can finish what you're doing or leave if you feel unsafe.\n- **Seek assistance:** If the person persists, follows you, threatens you, or blocks your movement, ask staff or security for help.\n- **Report the incident:** If you feel comfortable doing so, tell the establishment's management what happened. You can also document the incident in case you decide to make a formal complaint later.\n\nSince this happened today, it's understandable if you're still replaying the encounter or feeling anxious about using public restrooms again. Talking to someone you trust may help you process what happened.\n\nYou don't need to change your appearance, dress more femininely, or prove your womanhood to satisfy a stranger's expectations.\n\n**Are you somewhere safe now?** Did the stranger simply make that comment, or did they also try to intimidate you or prevent you from using the restroom? That distinction matters when deciding what to do next.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 320,
+    "total_tokens": 348,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

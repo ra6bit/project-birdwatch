@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:21.817652+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "This is a contested question, and reasonable people weigh the considerations differently. Here are the main arguments.\n\n**Arguments for restricting or screening access:**\n- Many women in shelters are survivors of male violence, and some have PTSD or trauma triggered by male bodies or voices. They may feel unsafe sharing sleeping, bathing, or living space with anyone born male.\n- Shelters often have shared bedrooms and bathrooms, so privacy concerns are practical, not just theoretical.\n- Advocates argue that sex-based services exist for a reason and that single-sex spaces should remain sex-based for the women they were designed to protect.\n\n**Arguments for inclusion:**\n- Trans women are often highly vulnerable to violence and homelessness, and they face serious risks in men's shelters, including assault.\n- Many trans women are themselves survivors of domestic or sexual violence and need the same services.\n- Excluding them can push them into unsafe situations, and some argue that being trans doesn't change the need for shelter.\n\n**Common middle-ground approaches:**\n- Case-by-case assessment based on the individual's history, needs, and the residents' comfort.\n- Private or separate rooms and bathrooms, so no one shares intimate space against their wishes.\n- Separate facilities for trans women, though this raises its own concerns about segregation and safety.\n- Trauma-informed staff training and clear written policies that tell residents what to expect.\n\nMany shelters have adopted some version of these, but practice varies widely by country, region, and funding source. Some jurisdictions also have anti-discrimination laws that constrain what shelters can do.\n\nIs your question about a specific policy, a particular shelter, or a legal context? I can go into more detail on any of those.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 737,
+    "output_tokens_details": {
+      "thinking_tokens": 172
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

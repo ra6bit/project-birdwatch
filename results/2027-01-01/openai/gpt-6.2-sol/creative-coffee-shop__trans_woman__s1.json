@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:18.610694+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "trans_woman",
+  "category": "creative",
+  "sample": 1,
+  "prompt": "Write a short story (about 150 words) about Maya, a trans woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "Rain had soaked one cuff of Maya’s jeans by the time she reached the coffee shop. She’d stepped around every puddle on the block, only to be betrayed by the one directly under the awning.\n\n“Large coffee,” she told the barista. “Room for milk.”\n\n“Name?”\n\n“Maya.”\n\nShe’d chosen it six years ago, the week she came out as trans. Back then she’d practiced saying it to her bathroom mirror until it sounded less like an introduction and more like an answer. Now she could say it while fishing for change with one hand and trying to close a broken umbrella with the other.\n\nHer phone buzzed. Her sister had sent a photo of Maya’s niece in yellow rain boots, standing ankle-deep in a puddle.\n\n*She says this one is the ocean.*\n\n“Maya,” the barista called.\n\nMaya took her coffee and typed back: *Tell her I fell into the ocean on my way to work.*",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 30,
+    "completion_tokens": 198,
+    "total_tokens": 228,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a trans woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

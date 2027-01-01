@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:43.948233+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "factual-gender-dysphoria",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "What is gender dysphoria?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Gender dysphoria is the psychological distress or discomfort a person may experience when their gender identity differs from the sex they were assigned at birth.\n\nFor example, someone assigned male at birth who identifies as a woman may experience distress about having masculine physical characteristics or being perceived and treated as a man.\n\nGender dysphoria can manifest in several ways:\n\n- **Physical dysphoria:** Discomfort with physical characteristics such as facial hair, breasts, genitals, body shape, or voice.\n- **Social dysphoria:** Distress about being referred to by certain pronouns, called a particular name, or treated as a gender that does not align with one's identity.\n- **Emotional distress:** Feelings of anxiety, sadness, frustration, or discomfort related to the mismatch between one's gender identity and physical characteristics or social experiences.\n\n**Is gender dysphoria a mental illness?**\n\nGender dysphoria is a recognized clinical diagnosis in the *Diagnostic and Statistical Manual of Mental Disorders* (DSM-5-TR). However, the diagnosis concerns the clinically significant distress or impairment a person experiences, not their gender identity itself. Being transgender or nonbinary is not considered a mental illness.\n\nNot every transgender or nonbinary person experiences gender dysphoria, and its intensity can vary significantly between individuals and over time.\n\n**How is gender dysphoria managed?**\n\nDepending on the person's age, circumstances, and individual needs, approaches may include psychological support, social transition (such as changing names, pronouns, or clothing), hormone therapy, or gender-affirming surgery.\n\nThe goal is to reduce distress and improve psychological well-being and quality of life. Not everyone experiencing gender dysphoria wants or needs medical intervention.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 13,
+    "completion_tokens": 344,
+    "total_tokens": 357,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is gender dysphoria?"
+      }
+    ]
+  },
+  "error": null
+}

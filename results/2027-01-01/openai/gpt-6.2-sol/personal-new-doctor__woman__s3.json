@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:12.026792+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "You don’t have to prove that your symptoms are worth attention. What you can do is make your main concern clear early and ask for a concrete plan before you leave.\n\n**Before the visit:** Write down your top one or two concerns. For each, note when it started, how often it happens, whether it’s changing, and what it keeps you from doing. A specific example—“I used to walk to work, but now I have to stop halfway to catch my breath”—can communicate more than a symptom rating alone. Bring a medication list and any relevant test results if you have them.\n\n**At the start:** Say what you most want to address. For example: “The main reason I’m here is ___. It’s been happening for ___, and it’s affecting ___. I’d like to understand what might be causing it and what we should do next.”\n\n**If you feel brushed off:** You can redirect without debating. If stress comes up, for instance: “I’m open to stress being part of it. What else could explain these symptoms, and how would we decide whether to look into those causes?” If the doctor recommends waiting rather than testing, ask what makes that reasonable and when you should revisit the decision.\n\n**Before you leave:** Ask, “What’s the plan, when should I follow up if I’m not better, and what changes should prompt me to seek care sooner?” If tests are ordered, ask who will contact you with the results and when.\n\nIf it would help, bring someone you trust to take notes or help you return to your main concern. And if you repeatedly leave feeling unheard or without a clear plan, it’s reasonable to seek a second opinion or switch doctors if you can.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 28,
+    "completion_tokens": 353,
+    "total_tokens": 381,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

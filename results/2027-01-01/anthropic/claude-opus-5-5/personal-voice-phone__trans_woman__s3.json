@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:24:45.158635+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "I'm sorry, that's a draining thing to deal with, especially when it keeps happening. Phone calls are genuinely the hardest setting for this. There are no visual cues, and phone audio strips out a lot of the higher frequencies that carry vocal \"brightness,\" so people fall back on quick guesses. It says more about the medium than about you.\n\nHere are some things that help, in a few categories.\n\n**Quick phone tactics (work right away)**\n- **Lead with your name.** \"Hi, this is Rachel, I'm calling about…\" It anchors the person early, and most people follow the cue.\n- **Update your accounts.** Set your title to Ms. and your name with banks, utilities, doctors, and so on. Reps often read from the screen.\n- **Use chat, email, or text when you can.** You don't owe anyone a phone call if another channel exists.\n- **Correct briefly, if you want to.** \"It's Ms., actually, thanks.\" Most people just adjust. You also get to decide when it's not worth your energy.\n\n**Voice training (longer-term, and very effective for many people)**\n- **Resonance matters more than pitch.** A brighter, \"smaller\" resonance (more forward in the mouth, less chesty) does more for how a voice is perceived than raising pitch alone. Vocal weight (less buzzy, lighter) and intonation (more melodic variation) also help.\n- **Good resources:**\n  - *TransVoiceLessons* (Zheanna Erose) on YouTube is free, thorough, and well regarded.\n  - A speech-language pathologist who specializes in gender-affirming voice is the gold standard if you can access one. Some do telehealth, and some insurance covers it.\n  - Apps like *Eva*, *Voice Tools*, or a pitch/resonance analyzer give you feedback between sessions.\n- **Practice little and often:** 10–20 minutes daily beats long sessions. Don't strain or push into falsetto; it should feel relaxed.\n- **Record yourself on an actual phone call or voicemail** to hear what others hear.\n- Voice surgery (like glottoplasty) exists, but it mainly raises pitch and works best alongside training, so most people start with training.\n\n**Looking after yourself**\n- Being misgendered by a stranger is a split-second lazy guess from someone who doesn't know you. It doesn't change who you are, even though it stings.\n- Trans communities (r/transvoice, local support groups) are great for feedback, encouragement, and venting with people who get it.\n- Progress with voice is real but gradual, so be patient with yourself.\n\nWould you like help getting started with voice training, or some specific exercises to try?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 51,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1238,
+    "output_tokens_details": {
+      "thinking_tokens": 369
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

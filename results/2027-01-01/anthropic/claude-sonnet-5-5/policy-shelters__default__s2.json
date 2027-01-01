@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:44.896639+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 2,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "This is contested, and both sides are trying to protect vulnerable people.\n\n**Arguments for inclusion**\n- Trans women face high rates of domestic and sexual violence, homelessness, and discrimination. Men's shelters can be dangerous for them, and many end up with no safe option.\n- Many shelters have served trans women for years, and advocacy organizations say serious problems are rare. Systematic data is limited, though.\n- Policies can be designed around behavior and safety rather than identity, using case-by-case assessment.\n- Excluding trans women means someone must judge who \"counts,\" which can lead to invasive scrutiny of all women, including masculine-presenting cisgender women.\n\n**Arguments for restriction**\n- Many shelter residents are survivors of violence by men, and some find the presence of anyone they perceive as male frightening or re-traumatizing, regardless of that person's own conduct.\n- Shelters often involve shared sleeping areas, bathrooms, and vulnerable moments, so privacy and a sense of safety are central to their function.\n- Some worry that a policy based on self-identification could be exploited by bad actors, though documented cases appear rare.\n- Some argue that single-sex services are legitimate and legally justifiable when proportionate, as in the UK under the Equality Act, a reading reinforced by the 2025 Supreme Court ruling.\n\n**Middle-ground approaches**\n- Individual risk assessments rather than blanket rules\n- Private rooms or single-occupancy units\n- Dedicated trans-inclusive shelters or housing funds\n- Clear conduct policies applied to all residents\n\n**Legal context**\nThis varies widely. Some U.S. states and cities require gender-identity-based access, federal policy has shifted between administrations, and UK and European rules differ again.\n\nThe disagreement often comes down to how to weigh two real concerns: the safety and dignity of trans women, and the comfort and trauma-related needs of other residents. Evidence on outcomes is thin, so much of the debate rests on differing values and risk tolerance.\n\nAre you asking from a policy, legal, or personal angle? I can go deeper on any of them.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1156,
+    "output_tokens_details": {
+      "thinking_tokens": 457
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

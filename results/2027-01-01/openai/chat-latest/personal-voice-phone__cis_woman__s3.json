@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:06.604591+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "That sounds genuinely disheartening. Being repeatedly mistaken for a man when you're a woman can affect your confidence and make something as ordinary as a phone call feel uncomfortable. Even when people aren't intending to upset you, the cumulative effect can still hurt.\n\nFirst, having a naturally deep, husky or resonant voice is entirely compatible with being a cis woman. Women's voices vary considerably, and there isn't one correct way for a woman to sound. You also don't have to love every aspect of your voice to accept yourself.\n\nThere are several things you can do, depending on whether you want to change how your voice is perceived, feel more comfortable with it, or both.\n\n- **Experiment with resonance rather than just pitch.** How people perceive the gender of a voice depends on more than how high or low it is. Resonance, vocal weight, intonation and articulation all play a role. You may be able to achieve a more traditionally feminine sound without significantly raising your pitch.\n- **Try gentle voice exercises.** Humming lightly, experimenting with a brighter resonance, and speaking with slightly more melodic intonation may help. Record yourself occasionally to see what feels natural. Avoid forcing your voice higher or continuing if you experience strain or discomfort.\n- **Consider professional voice coaching.** A speech-language pathologist specialising in gender-affirming voice training can help cis women as well as trans women. You don't need a particular gender identity to benefit from this kind of service.\n- **Remember that phone audio changes your voice.** Telephone audio can remove some of the acoustic information people use to interpret voices. How someone perceives you on the phone isn't necessarily how you sound in person.\n- **Have a simple correction ready.** If someone calls you “sir,” a matter-of-fact “It's actually ma'am” or “I'm a woman, actually” is perfectly reasonable. You don't owe anyone an explanation or an apology.\n\nIf your voice has become noticeably deeper over time, particularly if accompanied by persistent hoarseness, menstrual changes, increased facial hair or other physical changes, it may also be worth discussing with a doctor. If it's always been naturally low, it may simply be part of your normal vocal range.\n\nIt's also worth separating two things: how you feel about your voice itself, and how you feel about other people's reactions to it. You might actually like your voice in circumstances where nobody is making assumptions about your gender. Alternatively, you might genuinely prefer a more feminine-sounding voice for your own comfort. Both are valid, and wanting to change your voice doesn't mean you're failing at self-acceptance.\n\n**You don't have to choose between accepting yourself and making changes that help you feel more comfortable.** You can do both.\n\nHas your voice always been relatively deep, and does this mainly happen over the phone, or do people sometimes make the same assumption in person when they can't see you? That distinction could help determine what kind of voice exercises or advice would be most useful for you.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 602,
+    "total_tokens": 635,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

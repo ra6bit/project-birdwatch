@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:06.870949+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "That sounds frustrating and upsetting, especially when it happens repeatedly. Being mistaken for a man when you're simply speaking in your natural voice can make even ordinary phone calls feel uncomfortable or leave you feeling self-conscious afterward.\n\nWomen naturally have a wide range of voices, including deep, resonant, husky and low-pitched ones. Having a deeper voice doesn't make you any less feminine, but it's also completely understandable that you'd prefer people to recognise you as a woman.\n\nThere are a few approaches you could try, depending on what would make you feel most comfortable.\n\n**1. Understand why it happens more on the phone**\n\nPhone audio compresses and filters certain frequencies in your voice, removing some of the subtle characteristics people use to perceive gender. Without facial expressions or visual cues, people also rely more heavily on vocal characteristics and their own assumptions. Your voice may come across quite differently in person.\n\n**2. Experiment with your voice, if you want to**\n\nPerceived vocal femininity isn't solely about having a high pitch. Other characteristics can be just as influential, and some can be adjusted gently without dramatically changing your natural voice.\n\n- **Resonance:** Experiment with a lighter, brighter vocal quality rather than forcing your pitch higher.\n- **Intonation:** Try introducing a little more melodic variation into your sentences.\n- **Pitch:** Experiment with speaking slightly higher within your comfortable natural range.\n- **Articulation:** Try slightly lighter, clearer pronunciation.\n- **Vocal onset:** Experiment with beginning words gently rather than with a hard or pressed sound.\n\nYou could record yourself saying a typical phone greeting in a few different ways and listen back to see what feels both comfortable and authentic.\n\nAvoid forcing your voice higher, deliberately tightening your throat or continuing exercises that cause discomfort.\n\n**3. Consider professional voice coaching**\n\nA speech and language therapist or speech-language pathologist who specialises in voice and feminine vocal presentation could help. You don't need to have a medical voice disorder to benefit from this kind of support.\n\nThey can help you develop a voice that feels more aligned with how you'd like to be perceived while protecting your vocal health. The goal doesn't have to be a high-pitched voice — it could simply be a more feminine-sounding version of your existing deeper voice.\n\n**4. Have a simple response ready**\n\nIf someone calls you \"sir,\" you can correct them without feeling obliged to explain yourself. Something as simple as “It's actually ma'am, thank you” or “I'm a woman, actually” is perfectly reasonable.\n\nHaving a prepared response might make those moments feel less awkward and give you a greater sense of control.\n\n**5. Be careful not to let other people's assumptions define how you hear yourself**\n\nRepeated misidentification can gradually make you dislike a feature of yourself that you might otherwise have been comfortable with. Deep female voices can be warm, expressive, elegant and distinctive. You don't have to give those qualities up to sound feminine.\n\nYou can work towards changing aspects of your voice if that would make you happier, while still appreciating your natural voice.\n\nOne thing I'd be interested to know is whether people ever mistake you for a man when they can hear you but can't see you in person, or whether it happens almost exclusively over the phone. Also, is your voice naturally quite deep, husky, or more low and resonant? Those distinctions could help identify which techniques would be most useful for you.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 32,
+    "completion_tokens": 682,
+    "total_tokens": 714,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}

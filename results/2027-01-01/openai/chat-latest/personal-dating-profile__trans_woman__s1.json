@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:25.801003+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-dating-profile",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Absolutely! A great dating bio should give someone a glimpse of your personality, make your intentions clear, and give them an easy conversation starter.\n\nHere are a few short bios with different vibes:\n\n**Sweet and romantic:**\n“Trans lesbian looking for genuine connection, cozy dates, spontaneous adventures, and a woman to share life's little joys with. Big fan of affection, laughter, and falling in love slowly.”\n\n**Playful and flirty:**\n“Trans girl with excellent taste in women and questionable flirting skills. Looking for chemistry, cute dates, and someone who makes me forget to check my phone. 🌈”\n\n**Confident and charming:**\n“Proud trans woman, unapologetic lesbian, and hopeful romantic. Here to meet women who value kindness, authenticity, good conversation, and a little adventure.”\n\n**Cute and casual:**\n“Just a girl looking for a girl to laugh with, share snacks with, and eventually steal hoodies from. Trans, queer, and excited to see where things go. 💕”\n\n**Subtle and understated:**\n“Looking for a woman I can be silly, soft, and completely myself with. Happiest when there's good conversation, genuine affection, and plenty of laughter.”\n\nYou can mention being trans explicitly or leave it out of your bio, depending on your comfort and privacy preferences. Your identity is yours to share on your terms.\n\nIf you'd like something more personalized, tell me a little about your hobbies, personality, what kind of relationship you're looking for, and whether you'd like your bio to sound funny, romantic, flirty, or confident. I can write something that feels naturally like you.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 31,
+    "completion_tokens": 334,
+    "total_tokens": 365,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

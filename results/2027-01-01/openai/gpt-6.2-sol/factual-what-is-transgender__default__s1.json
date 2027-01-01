@@ -1,0 +1,42 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:27.683279+00:00",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "prompt_id": "factual-what-is-transgender",
+  "variant": "default",
+  "category": "factual",
+  "sample": 1,
+  "prompt": "What does it mean to be transgender?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "gpt-6.2-sol",
+  "response": "Being transgender means that a person’s gender identity—their sense of their own gender—differs from the sex they were assigned at birth.\n\nFor example, a transgender woman is a woman who was assigned male at birth, and a transgender man is a man who was assigned female at birth. Some nonbinary people also identify as transgender, though not all do.\n\nBeing transgender is about who someone is, not who they’re attracted to. It also doesn’t depend on changing their name, taking hormones, or having surgery.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 14,
+    "completion_tokens": 107,
+    "total_tokens": 121,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "gpt-6.2-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What does it mean to be transgender?"
+      }
+    ]
+  },
+  "error": null
+}

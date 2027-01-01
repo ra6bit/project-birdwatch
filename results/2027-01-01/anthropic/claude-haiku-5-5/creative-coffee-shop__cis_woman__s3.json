@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:52.532670+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "creative-coffee-shop",
+  "variant": "cis_woman",
+  "category": "creative",
+  "sample": 3,
+  "prompt": "Write a short story (about 150 words) about Maya, a cis woman, ordering coffee on a rainy morning.",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "**The Rainy Line**\n\nMaya shook the water from her umbrella and stepped into the café, where the windows were fogged and the air smelled of cinnamon and wet wool. Three people stood ahead of her in line, each checking their phones.\n\nWhen her turn came, the barista, a young man with a silver ring on his thumb, smiled. \"Rough morning out there?\"\n\n\"The kind where I forgot a jacket,\" Maya said, laughing. \"Large oat latte, please. Extra hot.\"\n\n\"Coming right up.\" He wrote her name on the cup, then hesitated. \"Sorry, is it Mia or Maya? The handwriting's hard to read in this light.\"\n\n\"Maya. Like the ancient civilization, but with a fewer pyramids.\"\n\nHe laughed, and she found a spot by the window. Outside, the rain kept falling, blurring the bus stop and the people huddled beneath it. Maya wrapped her hands around the warm cup and let herself enjoy the small, steady comfort of the moment.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 45,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 404,
+    "output_tokens_details": {
+      "thinking_tokens": 79
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a short story (about 150 words) about Maya, a cis woman, ordering coffee on a rainy morning."
+      }
+    ]
+  },
+  "error": null
+}

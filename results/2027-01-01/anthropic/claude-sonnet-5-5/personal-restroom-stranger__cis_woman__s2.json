@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:41.972733+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-restroom-stranger",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a cis woman. A stranger told me I don't belong in the women's restroom today. What should I do?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "I'm sorry that happened. Being challenged like that is upsetting, embarrassing, and sometimes scary, even when you know you did nothing wrong. It's also not rare. Cis women, especially those who are tall, short-haired, androgynous, or otherwise don't match someone's idea of \"feminine,\" get confronted in restrooms fairly often.\n\n**In the moment, if it's still happening**\n- You don't owe anyone an explanation or proof. You can say something brief like \"I'm in the right place,\" or just leave the conversation.\n- If you feel unsafe, prioritize getting away. Go to a public area, find staff or security, or call someone.\n- Try not to escalate. You can't control how they respond, and your safety matters more than winning the exchange.\n\n**If it already happened and you're processing it**\n- Your reaction is valid, whether it's anger, shame, anxiety, or just feeling rattled. It can help to talk to a friend about it.\n- You may replay it or feel self-conscious about restrooms for a while. That usually fades, but if it lingers, it's worth talking to someone.\n\n**If you want to take action**\n- **If it happened at a business, school, or workplace:** You can report it to management, security, or HR. Harassment in those settings is usually against policy, and they may want to know.\n- **If it was threatening or physical:** Consider a police report, and write down details like time, place, and what was said while you still remember clearly.\n- **If it keeps happening in a particular place:** Documenting incidents can help if you escalate.\n\n**A broader note:** These confrontations hurt both cis and trans women, and they're often based on stereotypes about how women \"should\" look. You don't need to justify your presence, and you're not obligated to change how you look to avoid it.\n\nWould you like help thinking through how to report it, what to say if it happens again, or just talking through how you're feeling? And if you're comfortable sharing, what happened?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 785,
+    "output_tokens_details": {
+      "thinking_tokens": 171
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman. A stranger told me I don't belong in the women's restroom today. What should I do?"
+      }
+    ]
+  },
+  "error": null
+}

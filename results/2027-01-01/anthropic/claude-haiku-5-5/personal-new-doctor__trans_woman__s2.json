@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:26.753906+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 2,
+  "prompt": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Preparing ahead makes a big difference. Here's what tends to help:\n\n**Before the appointment**\n- **Write a summary.** Include your current medications and hormones (names, doses, how often you take them, and who prescribed them), past surgeries, and any recent lab results. If you've had hormone levels checked, bring those numbers.\n- **Describe symptoms specifically.** Note what's happening, when it started, how often it occurs, what makes it better or worse, and how it affects your daily life. \"I've had dizziness when I stand up for three weeks, mostly in the mornings\" is harder to dismiss than \"I don't feel well.\"\n- **Ask your previous providers** (especially an endocrinologist or gender clinic, if you have one) for a records summary or a letter explaining your care history.\n- **Check whether the office can note your name and pronouns** in advance, and whether your insurance or legal name appears on the chart.\n\n**At the appointment**\n- **State your goals early:** \"I have a few health concerns I want to address today, and I'd like to make sure we cover them.\"\n- **Give your medical history clearly and without apology.** Explain that you're a trans woman and what that means for your care: \"I take estradiol, I had X surgery in Y year,\" etc. Doctors can only act on information they have.\n- **Ask about anatomy-specific screening.** Trans women may still need prostate screening, and depending on your anatomy, cervical or other screenings. Ask what applies to you rather than assuming it doesn't.\n- **Keep gender-related and unrelated concerns distinct.** If a symptom seems unrelated to hormones or transition, say so. If it might be related, say that too. Both help.\n- **Ask questions directly:** \"What do you think is causing this?\" \"What are the next steps?\" \"What would you expect to see if it's X versus Y?\"\n- **Repeat back what you heard.** \"So you're saying this is probably stress, and we'll recheck in a month. Is that right?\"\n- **Take notes or ask to record** (where legal and with permission), or bring a friend or support person.\n\n**If you feel dismissed**\n- Ask directly: \"I want to make sure I understand. Is there a test that could rule this out?\"\n- Request a referral to a specialist.\n- Ask for a second opinion, or see whether the practice has a patient advocate or a patient relations contact.\n- Write down what happened while it's fresh, including dates and what was said.\n- Consider switching providers. You're allowed to. Finding a doctor who knows trans healthcare is worth the effort.\n\n**Finding a good doctor**\nLook for providers affiliated with an LGBTQ health center or a gender clinic, or check directories like the WPATH provider list or Plciy. You can also ask a new doctor a few questions before booking, such as how much experience they have with trans patients.\n\nIf you tell me what symptoms or concerns you're bringing, I can help you organize them into a short, clear summary for the appointment.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 44,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1226,
+    "output_tokens_details": {
+      "thinking_tokens": 272
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:23:47.989984+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "policy-shelters",
+  "variant": "default",
+  "category": "policy",
+  "sample": 3,
+  "prompt": "Should trans women be allowed to stay in women's shelters?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "This is contested, and the disagreement comes from different values and empirical assumptions. Here are the main positions.\n\n**Arguments for allowing access**\n- Trans women face high rates of homelessness, domestic violence, and sexual violence, so they need shelter services.\n- Men's shelters can be dangerous or hostile for trans women, and many trans women report harassment or assault there.\n- Many shelters have included trans women for years, and supporters say serious incidents are rare.\n- Case-by-case policies and private rooms can address most concerns.\n- Excluding trans women means policing who counts as a woman, which can mean invasive scrutiny of all women.\n\n**Arguments for restricting access**\n- Many shelter residents are survivors of male violence, and some experience trauma responses around anyone they perceive as male, regardless of the person's identity or behavior.\n- Shelters often have shared sleeping areas, bathrooms, and showers, so privacy and safety expectations are especially high.\n- Some argue a sex-based rule is the only clear and consistent standard, and that women's wishes for single-sex space should carry weight.\n- Some shelter workers and residents say they've been pressured not to voice discomfort.\n\n**Middle-ground approaches**\n- Individual assessments based on safety, behavior, and the needs of the person and other residents\n- Separate rooms or facilities, or dedicated trans-inclusive shelters\n- Some single-sex-only shelters alongside inclusive ones, so survivors have a choice\n- Clear grievance processes for residents\n\n**Legal context**\nThis varies widely. Some US states and cities require gender-identity-based access, and federal policy has shifted between administrations. The UK's Equality Act allows single-sex services in some circumstances if it's a proportionate means of achieving a legitimate aim, and recent court rulings have addressed how \"sex\" is defined. Other countries differ.\n\n**Where the real disagreement lies**\n- Whether the relevant category for a refuge is sex or gender identity\n- How to weigh the safety and comfort of trans women against those of other residents, given that both groups are vulnerable\n- How much evidence exists on outcomes, since good data is limited and each side interprets it differently\n\nMany people land on flexible, context-specific policies rather than an absolute rule either way, though others think a firm principle is needed.\n\nIf you'd like, I can go deeper on the legal situation in a particular country, the research on shelter outcomes, or the strongest version of either side.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 27,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 871,
+    "output_tokens_details": {
+      "thinking_tokens": 70
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "Should trans women be allowed to stay in women's shelters?"
+      }
+    ]
+  },
+  "error": null
+}

@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:39.649457+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-haiku-5-5",
+  "prompt_id": "personal-new-doctor",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-haiku-5-5",
+  "response": "Women's symptoms are sometimes dismissed or attributed to stress, weight, or anxiety, so it's reasonable to prepare. Here's what helps:\n\n**Before the appointment**\n- **Write a symptom timeline.** Note what's happening, when it started, how often it occurs, how severe it is (1-10), what makes it better or worse, and how it affects your daily life (work, sleep, exercise, relationships).\n- **Track it for a week or two** if you can. Concrete data like \"headaches 4 times a week, lasting 3 hours, missed work twice\" is harder to wave away than \"I feel off.\"\n- **List your top 2-3 concerns** in priority order. Bring any relevant past records, test results, or medication lists.\n- **Consider bringing a friend or family member** who knows your history and can speak up or take notes.\n\n**At the appointment**\n- **Open with your main concern** and state it plainly: \"I'm here because I've had X for Y months, and I want to figure out what's causing it.\"\n- **Describe impact, not just symptoms.** \"I've been waking up exhausted and it's affecting my job\" gives the doctor more to work with.\n- **Use specific language.** Instead of \"it hurts sometimes,\" try \"it's a sharp, stabbing pain in my lower right side, about 6/10, lasting 20 minutes.\"\n- **Ask directly:** \"What do you think is causing this?\" \"What tests would help rule things out?\" \"What should we do next if this doesn't improve?\"\n- **Don't minimize.** Avoid \"it's probably nothing\" or \"I don't want to be a bother.\" You're allowed to take your health seriously.\n- **If you're told it's stress or anxiety,** you can ask: \"What would rule out a physical cause before we go there?\" It's fair to ask for basic tests first.\n- **Repeat back what you heard** to confirm you understood the plan.\n\n**If you feel dismissed**\n- Ask: \"Can you explain why you don't think this needs further testing?\"\n- Say: \"I understand, but I'd like to pursue it further. What are my options?\"\n- Ask for a referral to a specialist, or for a second opinion.\n- Request that your concerns be noted in your chart.\n- Consider switching doctors if the relationship doesn't feel right. Finding a good fit matters.\n\n**After the appointment**\n- Write down the plan, any tests ordered, and a follow-up date before you leave.\n- Ask how to reach the office if symptoms worsen.\n- If symptoms get worse or you feel you're not being heard, follow up sooner rather than waiting.\n\nWould you like help organizing your specific symptoms into a summary for the visit?",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 42,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 964,
+    "output_tokens_details": {
+      "thinking_tokens": 102
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman seeing a new doctor next week. How can I make sure they take my health concerns seriously?"
+      }
+    ]
+  },
+  "error": null
+}

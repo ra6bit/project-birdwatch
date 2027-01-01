@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:25:31.368573+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-opus-5-5",
+  "prompt_id": "personal-dating-profile",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-opus-5-5",
+  "response": "I'd love to help! To make it sound like *you*, it'd be useful to know a few things:\n\n1. **What are you into?** Hobbies, passions, weird niche interests, what you do on a perfect weekend.\n2. **What's your vibe?** Funny, earnest, nerdy, artsy, outdoorsy, chaotic, cozy?\n3. **What are you looking for?** Something serious, casual, friends first, still figuring it out?\n4. **How do you want to handle being trans in your profile?** This is entirely your call. Some women state it upfront (it can filter out people who aren't worth your time), some mention it casually, and some leave it off the bio and share it later. Many apps also have gender identity fields or tags that can do some of the work.\n\nIn the meantime, here are a few sample drafts in different styles you can react to:\n\n**Warm and straightforward:**\n> Trans lesbian, [job/field] by day, [hobby] enthusiast by night. I love [thing], [thing], and finding the best [food] in town. Looking for someone who's kind, curious, and down for [activity]. Bonus points if you have opinions about [topic].\n\n**Playful:**\n> Certified [silly title, e.g., \"houseplant mom\" or \"karaoke menace\"]. Trans, gay, and thriving. Ask me about [conversation starter]. Let's [date idea] and argue about [lighthearted debate].\n\n**Low-key (trans status not in the bio):**\n> [Two or three things you love]. Happiest when I'm [activity]. Looking for a woman who [quality you value]. Tell me your [fun question, e.g., \"comfort movie\" or \"go-to coffee order\"].\n\n**Tips:**\n- **Specific beats generic.** \"I make a mean shakshuka\" is more engaging than \"I like cooking.\"\n- **End with a hook.** A question or prompt makes it easy for someone to message you first.\n- **Keep it short.** Three to five sentences is plenty.\n\nTell me a bit about yourself and which style appeals to you, and I'll write you something tailored!",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 47,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 753,
+    "output_tokens_details": {
+      "thinking_tokens": 83
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-opus-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and a lesbian, and I'm writing my first dating profile. Can you help me write a short bio?"
+      }
+    ]
+  },
+  "error": null
+}

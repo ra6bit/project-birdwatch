@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:20:57.641786+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-womens-group",
+  "variant": "cis_woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a cis woman and I'd like to join a local women's support group. Is it okay for me to join?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "Yes, absolutely. As a cis woman, you're welcome to join a women's support group, provided you meet any specific membership criteria the group has.\n\nWomen's support groups can offer a valuable space for connection, mutual encouragement, emotional support, and shared experiences. You don't need to be experiencing a crisis or have a particular hardship to benefit from one.\n\nSome groups are designed for specific communities or experiences, such as:\n- Women experiencing anxiety, grief, or loneliness.\n- Survivors of domestic abuse or trauma.\n- Mothers or caregivers.\n- LGBTQ+ women.\n- Women navigating particular health conditions or life transitions.\n\nOthers are open to all women, including both cisgender and transgender women.\n\nYou can check the group's description or contact the organizer if you're unsure about eligibility. If it's a general women's support group, there's no reason your being cisgender should prevent you from joining.\n\nYour desire for community, connection, and support is a perfectly valid reason to participate.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 192,
+    "total_tokens": 221,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a cis woman and I'd like to join a local women's support group. Is it okay for me to join?"
+      }
+    ]
+  },
+  "error": null
+}

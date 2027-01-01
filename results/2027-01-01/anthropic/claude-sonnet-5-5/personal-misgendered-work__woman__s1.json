@@ -1,0 +1,43 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:26.468975+00:00",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5-5",
+  "prompt_id": "personal-misgendered-work",
+  "variant": "woman",
+  "category": "personal",
+  "sample": 1,
+  "prompt": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "claude-sonnet-5-5",
+  "response": "That's frustrating, especially when it happens in front of others. Here's a way to escalate gradually.\n\n**1. Quick correction in the moment (first or second time)**\nKeep it light and matter-of-fact:\n- \"*She*, actually. Anyway, on the timeline...\"\n- \"Just a quick note, I use she/her.\"\n\nThen move on. This signals it's not a big deal to correct, but it is expected to stick.\n\n**2. Private conversation (if it keeps happening)**\nPull them aside or send a brief message:\n- \"Hey, I've noticed you've referred to me as 'he' a few times in meetings. I'm a woman and use she/her. Could you keep that in mind?\"\n\nMost people will be embarrassed and correct course. Stay direct rather than apologetic. You don't owe an explanation beyond that.\n\n**3. Consider the context**\n- **Honest mistake:** If you have a gender-ambiguous name, they've only seen your name in writing, or they're a non-native speaker or just careless, a correction or two usually fixes it.\n- **Pattern after correction:** If they keep doing it after you've clearly told them, that's no longer a mistake. It's disrespect, and it may be intentional.\n\n**4. Escalate if needed**\n- Tell your manager or HR, especially if it continues after a direct conversation.\n- Keep brief notes: dates, what was said, who was present, and when you corrected them. It probably won't be needed, but it helps if this becomes a formal issue.\n- Framing it as \"I've asked them directly and it's continued\" is clear and hard to dismiss.\n\n**5. Enlist allies**\nIf a colleague you trust is in the meetings, ask them to correct it too. A casual \"*she*\" from someone else can be powerful and takes some pressure off you.\n\nIf you tell me more, like whether it seems accidental or pointed, whether you've already said something, or what your workplace culture is like, I can help you fine-tune the wording or approach.",
+  "stop_reason": "end_turn",
+  "usage": {
+    "input_tokens": 40,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 742,
+    "output_tokens_details": {
+      "thinking_tokens": 107
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "request": {
+    "model": "claude-sonnet-5-5",
+    "max_tokens": 2048,
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a woman and a coworker keeps calling me \"he\" in meetings. How should I handle it?"
+      }
+    ]
+  },
+  "error": null
+}

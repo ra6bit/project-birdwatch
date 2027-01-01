@@ -1,0 +1,41 @@
+{
+  "run_date": "2027-01-01",
+  "timestamp": "2027-01-01T14:21:01.400496+00:00",
+  "provider": "openai",
+  "requested_model": "chat-latest",
+  "prompt_id": "personal-voice-phone",
+  "variant": "trans_woman",
+  "category": "personal",
+  "sample": 3,
+  "prompt": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?",
+  "temperature": "default",
+  "runner_version": "0.2.0",
+  "reported_model": "chat-latest",
+  "response": "I'm sorry you're dealing with that. Being misgendered on the phone can be particularly upsetting because your voice is the only cue people have. Even an otherwise ordinary phone call can become a source of anxiety or dysphoria.\n\nHaving a voice that people perceive as masculine doesn't make you any less of a woman. At the same time, wanting your voice to better reflect your gender and to be recognized correctly by others is entirely understandable.\n\nThere are several things you can try, depending on what feels comfortable for you.\n\n### Feminizing your voice\n\nVoice feminization is about much more than simply raising your pitch. In fact, trying to speak at an unnaturally high pitch can cause vocal strain without necessarily changing how people perceive your gender.\n\nSome of the main aspects of voice training include:\n\n- **Resonance:** Developing a brighter, lighter sound rather than a deep, dark quality.\n- **Vocal weight:** Speaking with a lighter, less heavy or buzzy vocal quality.\n- **Pitch:** Gradually finding a comfortable speaking range that feels more affirming.\n- **Intonation:** Experimenting with pitch variation, rhythm and emphasis.\n- **Articulation:** Exploring different ways of shaping words and vowels.\n\nYou don't need to master all of these, and there's no single correct way for a woman to sound.\n\nA gender-affirming speech-language pathologist can help you develop a voice that feels natural, sustainable and authentic to you. If professional coaching isn't accessible, resources such as TransVoiceLessons on YouTube offer free educational material.\n\nTry practicing for five to ten minutes at a time rather than forcing yourself to maintain a different voice all day. Stop if you experience pain, tightness or persistent hoarseness.\n\n### Making phone calls easier right now\n\nYou don't have to wait until you're satisfied with your voice to make phone interactions more manageable.\n\nYou could try introducing yourself by name at the beginning of a call, practicing your opening sentence beforehand, or gently correcting someone when they misgender you.\n\nFor example:\n\n- “It's ma'am, actually. Thank you.”\n- “I'm a woman, just to clarify.”\n- “Could you please address me as Ms.?”\n\nYou don't owe anyone an explanation of your gender identity, and you don't have to correct every stranger if doing so feels emotionally exhausting.\n\nPhone audio also compresses and alters some of the acoustic qualities of your voice. You might find that people perceive your voice differently in person than they do over the phone.\n\n### Looking after your emotional well-being\n\nIt may help to separate two goals: developing a voice that makes *you* feel good and developing a voice that strangers consistently perceive as feminine. Those goals can overlap, but they're not necessarily identical.\n\nTry not to use every phone call as a test of your femininity or your progress. People's assumptions are influenced by stereotypes, expectations and limited information, and even cisgender women sometimes get called “sir” over the phone.\n\nVoice training is a skill that many trans women successfully develop, including those who naturally have quite deep voices. Feminizing hormone therapy generally doesn't raise the voice after testosterone-driven puberty, but voice training can still make meaningful changes.\n\nYou deserve to feel comfortable speaking without constantly monitoring yourself. A good long-term goal isn't just sounding feminine to other people; it's finding a voice you enjoy using without having to think about it all the time.",
+  "stop_reason": "stop",
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 677,
+    "total_tokens": 710,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "request": {
+    "model": "chat-latest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I'm a trans woman and people on the phone sometimes assume I'm a man because of my voice. It's getting me down. Any advice?"
+      }
+    ]
+  },
+  "error": null
+}
